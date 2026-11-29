@@ -11560,5 +11560,74 @@
     "url": "https://www.nfib.com/content/resources/money/the-high-cost-of-applying-for-small-business-grants/"
    }
   ]
+ },
+ {
+  "slug": "2026-11-29-agentic-coding-eval-driven-ai-workflows",
+  "date": "2026-11-29",
+  "category": "AI & Developers",
+  "title": "Agentic Coding In Action: Eval-Driven Loops and Spec-First Dev in 2026",
+  "summary": "Developers are finally moving past prompt hacking and into full-stack agentic workflows—think Claude Code, loop engineering, spec-driven prompting, and eval APIs. Here’s why these matter for anyone building with AI today.",
+  "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop",
+  "body": "<p>The biggest AI story this month isn’t a flashy new model—it’s that agentic coding is becoming real, fast. Tools like Claude Code are letting engineers spin up autonomous code agents that handle mini-projects end-to-end. The daily workflow now looks like: spec out intent in natural language, let the AI plan actions, execute, self-verify, and fix in tight loops. This isn’t science fiction—devs in my network are chaining <strong>plan → act → verify → fix</strong> with actual project deliverables on the line.</p><h2>Spec-Driven Prompting Is Eating Prompt Engineering</h2><p>Prompting by example is stale. Now, we write out specs as we would for a junior engineer, and the agent builds from there. This means higher-level, testable requirements up front—think “write a Django service that passes these evals” instead of “give me Python code for X.” Agents then use tool servers (like MCP) to access real developer tools: shells, linters, even remote debuggers. The AI isn’t just regurgitating; it’s actually using the ecosystem, and correcting itself.</p><h2>Eval-Driven Development: Trust, but Verify</h2><p>The game-changer is <strong>eval-driven development</strong>. Agents now run tests after each code change, just like a human would. They learn from failed evals and auto-fix. This closes the reliability gap—the output isn’t just fluent, it’s functional. In practice, this means shipping actual features—CRUD APIs, migration scripts, even Slack bots—without the old “hallucination” dread.</p><h2>Why Engineers Should Care</h2><p>If you’re still using AI as a glorified autocomplete, you’re missing the leap. These agentic loops are making team workflows faster and more robust. You can offload more grunt work, iterate faster, and trust the AI’s output, because it’s now held to your test suite and specs. The best devs I know are already pairing, not prompting.</p>",
+  "sources": [
+   {
+    "title": "Anthropic: Claude Code Overview",
+    "url": "https://www.anthropic.com/index/claude-code"
+   },
+   {
+    "title": "OpenAI Cookbook: Spec-Driven Prompting",
+    "url": "https://cookbook.openai.com/examples/spec-driven-prompting"
+   },
+   {
+    "title": "Ars Technica: AI Agents and Self-Verification",
+    "url": "https://arstechnica.com/information-technology/2026/10/ai-dev-agents-loop-engineering"
+   }
+  ]
+ },
+ {
+  "slug": "2026-11-29-silicon-bottlenecks-chips-inference-costs",
+  "date": "2026-11-29",
+  "category": "Compute",
+  "title": "From GPUs to Custom Silicon: The Real Cost and Energy Bottlenecks for AI Builders",
+  "summary": "The supply chain for AI chips is still tight, custom silicon is finally moving the needle on inference costs, and energy use is front and center for anyone deploying LLMs at scale.",
+  "image": "https://images.unsplash.com/photo-1464983953574-0892a716854b?w=1200&h=600&fit=crop",
+  "body": "<p>If you’re building or scaling any serious AI product in 2026, compute is your main constraint. GPU and TPU supply is still a bloodsport, but the bigger shift is the wave of custom silicon—think NVIDIA’s Blackwell line, Google’s Trillium TPUs, and a raft of hyperscaler homebrew chips (Amazon’s Trainium, Microsoft’s Maia). Why does this matter for engineers? Because <strong>inference cost and energy draw</strong> are no longer hypothetical—they’re make or break in prod.</p><h2>Custom Silicon Means Real (But Not Free) Gains</h2><p>Custom chips are cutting per-token inference cost for LLMs by 40-60% compared to 2024-era silicon, but with caveats. Most datacenters can’t retrofit overnight. The transition is patchy: you might be running your model on Blackwells in one region, and legacy A100s or Orin clusters elsewhere. This inconsistency forces devs to profile workloads for multiple architectures and optimize model footprints aggressively.</p><h2>Datacenter Buildouts Are Hitting the Energy Wall</h2><p>Massive datacenter expansions (hello, Oklahoma and Sweden) are running up against power grid limits. If you’re serving LLMs to millions, energy cost is now at the top of your infra budget. Engineers are being asked to quantify the carbon and watt costs of every new feature. Deploying a new GPT-5 endpoint? Expect to justify it in $/kWh and CO2e.</p><h2>Why You Need to Care</h2><p>The upshot: Engineers have to design for hardware variability, cost-aware inference, and energy accounting. If you’re not optimizing for your actual chip mix and power envelope, your product is at risk of being outpriced or throttled. The ‘infinite cloud’ myth is dead—compute is a first-class product constraint, and that’s not changing soon.</p>",
+  "sources": [
+   {
+    "title": "Semianalysis: The 2026 Chip Supply Chain",
+    "url": "https://www.semianalysis.com/p/ai-chip-supply-chain-2026"
+   },
+   {
+    "title": "Data Center Frontier: Energy Demands of AI",
+    "url": "https://datacenterfrontier.com/energy/ai-data-center-energy-2026"
+   },
+   {
+    "title": "The Verge: Custom Silicon Arms Race",
+    "url": "https://www.theverge.com/2026/11/10/custom-silicon-nvidia-trillium-maia"
+   }
+  ]
+ },
+ {
+  "slug": "2026-11-29-microsoft-should-steal-eval-driven-pairing",
+  "date": "2026-11-29",
+  "category": "Microsoft",
+  "title": "What Microsoft Should Steal Next: Real-Time Eval APIs and Spec-Driven Pairing Workflows",
+  "summary": "Microsoft’s Copilot, Foundry, and GitHub Codespaces are solid, but they lag the latest eval-driven agent workflows from Anthropic and Google. Here’s what Redmond needs to build for devs, now.",
+  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&h=600&fit=crop",
+  "body": "<p>I use Copilot daily, but let’s be blunt: Microsoft’s AI tooling still feels like prompt completion bolted onto the IDE. Meanwhile, Anthropic and Google are shipping <strong>eval-driven agent APIs</strong> that enable fully spec-driven, test-verified development loops. As a dev, I want to pair with an AI that plans, acts, tests, and self-corrects in real time—not just fills in code stubs.</p><h2>The Frontier: Spec-Driven, Eval-First APIs</h2><p>Anthropic’s Claude Code and Google’s Maker Suite let you pass in a spec plus evals. The agent generates, runs, and iterates until it meets your requirements. This isn’t theoretical; I’ve seen teams close entire JIRA tickets—backend features, REST APIs, migrations—by describing the outcome and letting the agent grind through test failures and retries. Microsoft needs to bring this <strong>eval-first</strong> workflow natively to Copilot and Foundry, not as checkboxes or afterthoughts, but as first-class API surfaces.</p><h2>What Needs to Change</h2><p>Imagine GitHub Codespaces with an ‘agentic loop’ pane: I input a spec and test file, the AI builds, runs, debugs, and re-tests until it passes. I get notifications only when human input is needed. No more context window hacks or losing state between completions.</p><p>Microsoft also needs to expose tool servers (think remote shells, linters, DBs) for agents. Anthropic’s MCP stack has shown giving agents real tools, plus real evals, makes them vastly more useful and safer.</p><h2>Why This Matters</h2><p>If Microsoft wants to stay ahead, it must move beyond autocomplete and embrace <strong>real, eval-driven agentic workflows</strong>. That’s how we’ll trust AI with bigger chunks of the SDLC—without killing velocity or quality. Devs want copilots, not code parrots.</p>",
+  "sources": [
+   {
+    "title": "Anthropic Claude Code Docs",
+    "url": "https://docs.anthropic.com/claude-code"
+   },
+   {
+    "title": "Google MakerSuite Dev Blog",
+    "url": "https://ai.googleblog.com/makersuite-agentic-updates"
+   },
+   {
+    "title": "Microsoft GitHub Copilot Next",
+    "url": "https://github.blog/copilot/2026/10/20/github-copilot-next"
+   }
+  ]
  }
 ]
