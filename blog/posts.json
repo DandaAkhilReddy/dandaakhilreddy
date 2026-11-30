@@ -11652,5 +11652,74 @@
     "url": "https://jaildatainitiative.org/data"
    }
   ]
+ },
+ {
+  "slug": "2026-11-30-agentic-coding-loops-spec-mcp-eval",
+  "date": "2026-11-30",
+  "category": "AI & Developers",
+  "title": "Agentic Coding: Claude Code, Loop Engineering, and the Rise of Eval-Driven Development",
+  "summary": "AI for developers is now about agentic loops: Claude Code, MCP tool servers, and eval-driven pair programming. Why this shift matters, and how engineers are making it real in their daily workflows.",
+  "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop",
+  "body": "<p>Let's talk about the elephant in the dev room: <strong>agentic coding</strong> isn't a buzzword anymore, it's what gets code shipped. Anthropic's Claude Code is the poster child this month, with devs running <strong>plan→act→verify→fix loops</strong> as first-class citizens. These aren't just GPT scripts — they're full-blown agents handling spec-driven prompts, using MCP tool servers to orchestrate CLI tools, and evaluating their own outputs before you even look.</p><h2>Why Loop Engineering?</h2><p>Because one-shot prompts are so 2024. Engineers need repeatable, fail-fast cycles: agent plans, executes, checks with evals, then fixes or re-plans. This feedback loop means you catch bugs earlier, automate boring refactoring, and run the spec-driven flows where your acceptance criteria become literal inputs to the agent. Spec-driven prompting is finally tangible — not a slide deck idea, but a file you hand to Claude or Gemini Code, who then runs evals, and iterates until it passes.</p><h2>MCP Tool Servers: Real Tool Use</h2><p>Tool servers (MCP, Polytool) let agents access real codebases, CLI tools, and databases. Engineers are stacking these on local dev environments, letting the AI run actual shell commands, grep for error logs, or even launch Docker containers for test runs. It's the bridge between LLM fantasy and real-world dev ops. If your agent can't use tools, it's not pair programming, it's just fuzzy autocomplete.</p><h2>Eval-Driven Development and Pairing</h2><p>Eval APIs (EvalRun, Anthropic's evals) mean your agent doesn't just generate code — it <strong>verifies</strong> against unit tests and linters, logs failures, and suggests fixes autonomously. In my experience, eval-driven loops are the only way to get trustworthy output on anything bigger than a toy script. Engineers are setting up YAML specs with test cases, and letting the agent grind through attempts until all pass. This is AI pair programming with actual skin in the game.</p><p>Why does this matter? Because it's breaking the old prompt ceiling. Loop engineering, tool servers, and eval-driven flows mean AI is a real member of the team, not just a fancy IDE plugin. If you're an engineer, start running agents with feedback loops — you'll ship faster, and you'll catch bugs before your users do.</p>",
+  "sources": [
+   {
+    "title": "Anthropic Blog — Claude Code and Autonomous Agents",
+    "url": "https://blog.anthropic.com/autonomous-coding-agents/"
+   },
+   {
+    "title": "GitHub Copilot — Pair Programming with AI",
+    "url": "https://github.blog/2026/05/10/copilot-pair-programming-agents/"
+   },
+   {
+    "title": "EvalRun Documentation",
+    "url": "https://evalrun.io/docs/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-11-30-gpu-custom-silicon-inference-energy-costs",
+  "date": "2026-11-30",
+  "category": "Compute",
+  "title": "GPUs, Custom Silicon, and the Uncomfortable Truth About AI Inference Costs",
+  "summary": "New datacenter builds and custom chips from Google, Nvidia, and Microsoft are changing the AI compute game—but inference costs and energy usage remain the real bottlenecks.",
+  "image": "https://images.unsplash.com/photo-1465101046530-73398c7f1d2b?w=1200&h=600&fit=crop",
+  "body": "<p>If you ship AI features, you obsess over compute — and this month, the news is clear: <strong>GPUs and custom silicon</strong are getting faster, but inference costs aren't dropping as much as they should. Google's latest TPUv6, Nvidia's Blackwell chips, and Microsoft's in-house Maia silicon are all chasing lower latency and higher throughput. But the supply chain is still shaky, especially on high-end HBM and substrate availability. The datacenter build-out frenzy is real, but so is the energy crunch.</p><h2>Datacenter Expansion vs. Energy Reality</h2><p>Azure, GCP, and AWS are pouring billions into new datacenters, but engineers are feeling the squeeze: your quotas get cut, your inference jobs queue up, and power costs drive up API pricing. The AI energy footprint is now a legit constraint—especially in Europe where regulatory scrutiny is intense. If you're deploying LLMs, you need to think about the carbon cost per API call, not just the GPU count. It's real, it's measurable, and it affects how you architect your workloads.</p><h2>Custom Silicon Is Good, But Not Magic</h2><p>Custom chips (TPUs, Maia) are amazing for certain models, but they aren't plug-and-play for your bespoke agentic workflows. Engineers are facing compatibility headaches: libraries need updating, tooling is lagging, and fine-tuning models on new silicon takes real work. If you want to run eval-driven loops or tool servers, you need to know which hardware accelerates your flows (or doesn't).</p><h2>Why This Matters for Engineers</h2><p>If you're building with AI, inference cost is your new bottleneck. Not just dollars, but latency, quotas, and energy. Custom silicon is promising, but don't fall for vaporware. Test your workloads, benchmark real inference costs, and measure energy, not just flops. Shipping AI means knowing which chips and datacenter you can actually get, and how much it actually costs to serve your users. That's the uncomfortable, practical truth of 2026 AI compute.</p>",
+  "sources": [
+   {
+    "title": "Google Cloud — TPUv6 Launch",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/tpuv6-launch"
+   },
+   {
+    "title": "Nvidia Blackwell Architecture Overview",
+    "url": "https://www.nvidia.com/en-us/technologies/blackwell/"
+   },
+   {
+    "title": "Microsoft Maia Chip Announcement",
+    "url": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/maia-chip/ba-p/4252428"
+   }
+  ]
+ },
+ {
+  "slug": "2026-11-30-microsoft-lessons-from-frontier-labs",
+  "date": "2026-11-30",
+  "category": "Microsoft",
+  "title": "What Microsoft Should Steal Next: Fast Feedback Loops, Real Eval APIs, and Tool-Driven Agents",
+  "summary": "Microsoft's engineering stack needs to learn from Anthropic and OpenAI: eval-driven APIs, fast loop engineering, and real tool access should be the next Copilot, Azure, and GitHub upgrades.",
+  "image": "https://images.unsplash.com/photo-1519125323398-675f0ddb6308?w=1200&h=600&fit=crop",
+  "body": "<p>Microsoft is killing it with Copilot, Azure AI, and Foundry—but if we're honest, the frontier labs (Anthropic, OpenAI, Google) are moving faster on feedback loops, eval APIs, and agentic tool use. If you're an engineer shipping AI at scale, here's what Redmond should steal next.</p><h2>Eval-Driven APIs: Not Just for the Frontier</h2><p>OpenAI's eval APIs and Anthropic's eval-first workflows let agents run code, test against specs, and iterate fast. Azure's AI stack needs this: let Copilot or Azure agent run acceptance tests, check linters, and self-refine before the code ever hits a PR. This isn't optional—it's how you get trustworthy, production-grade output from LLMs. If Microsoft doesn't build this in, engineers will hack it with custom scripts and lose out on platform-level reliability.</p><h2>Fast Loop Engineering for Copilot, GitHub, and Foundry</h2><p>Copilot is still mostly prompt→response. Frontier labs are running plan→act→verify→fix, with real test-driven loops. Imagine Copilot agents who read your spec file, run actual test cases, and grind through attempts until all pass. GitHub should offer loop APIs: let the agent retry, fix, and submit only passing code. Foundry should automate this for enterprise workflows. It's not science fiction; it's what gets code shipped in 2026.</p><h2>Real Tool Access and MCP Servers</h2><p>Anthropic and Google are giving agents real tool access, not just cloud APIs. Microsoft needs to nail MCP server integration: let Copilot or Azure agents run shell, Docker, or SQL commands on real environments, securely. Engineers want agents who can build, test, and deploy—not just generate markdown. If Copilot doesn't move beyond prompt-only, it risks being left behind by the agentic wave.</p><p>Bottom line: Microsoft needs eval APIs, loop engineering, and tool servers. That's how engineers ship robust AI. Don't let the frontier labs set the pace—steal their best workflows, and ship them at scale.</p>",
+  "sources": [
+   {
+    "title": "OpenAI Eval API Documentation",
+    "url": "https://platform.openai.com/docs/eval-api"
+   },
+   {
+    "title": "Anthropic Autonomous Coding Agents",
+    "url": "https://blog.anthropic.com/autonomous-coding-agents/"
+   },
+   {
+    "title": "GitHub Copilot Updates",
+    "url": "https://github.blog/2026/06/01/copilot-update-loop-engineering/"
+   }
+  ]
  }
 ]
