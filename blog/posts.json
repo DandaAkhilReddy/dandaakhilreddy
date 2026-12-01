@@ -11744,5 +11744,74 @@
     "url": "https://www.accountingtoday.com/news/the-high-cost-of-an-irs-audit-for-small-businesses"
    }
   ]
+ },
+ {
+  "slug": "2026-12-01-agentic-coding-spec-pairing-mcp-evals",
+  "date": "2026-12-01",
+  "category": "AI & Developers",
+  "title": "Agentic Coding in 2026: Loop Engineering, Spec-Driven Prompts, and MCP Tool Servers in Action",
+  "summary": "Developers are finally moving past 'prompt engineering' and into real agentic coding with tools like Claude Code and MCP tool servers. Here’s how loop engineering, spec-driven prompting, and eval-driven development are shaking up daily workflows.",
+  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&h=600&fit=crop",
+  "body": "<p>We're now deep into the agentic era of day-to-day development. The big news—Anthropic’s Claude Code and the open-sourced MCP tool server stack—has made plan→act→verify→fix loops not just practical, but a default mode for most serious devs working on AI-driven products. Forget old-school prompt hacking: we’re talking spec-driven prompting, in which you throw the spec, codebase, and tests at your agent, and it iterates until the CI is green.</p><h2>Concrete Agentic Loops</h2><p>Every productive practitioner I know sets up explicit agentic loops. You give the agent a clear spec, a set of evals, and some tool access: the agent plans, acts, checks its output, fixes, and re-verifies. Loop engineering is about tuning these steps—how much autonomy, when to break out for human intervention, where the evals live (inline vs. server-side), and how error handling is surfaced.</p><p>I find spec-driven prompting is a game changer. Instead of begging the model to please follow instructions, you give it a real, testable contract. Agents like Claude Code or GPT-4o can now run <strong>eval-driven development</strong> loops—generating code, running tests, and fixing what fails. If you’re not pairing with your agent like this, you’re behind.</p><h2>MCP Tool Servers, Not Just Plugins</h2><p>Tool servers that speak the Model-Command-Protocol (MCP) are unlocking robust agent-powered actions: real shell commands, database queries, cloud ops, all under fine-grained access control. Instead of fragile plugin APIs, MCP tools are versioned, discoverable, and eval-friendly. This is where agentic coding gets practical and safe.</p><h2>What Matters for Engineers</h2><p>These workflows aren’t magic—they’re faster, more reliable ways to ship. You can automate drudgework, catch regressions instantly, and iterate with human+AI pair programming that’s actually worth the cost. If you’re not running agents in a spec/eval/MCP loop, you’re wasting time on things the machines do better now.</p>",
+  "sources": [
+   {
+    "title": "Anthropic Claude Code Release Notes",
+    "url": "https://www.anthropic.com/news/claude-code-release"
+   },
+   {
+    "title": "OpenAI DevDay Recap: Agent Loops and Evals",
+    "url": "https://openai.com/blog/devday-2026"
+   },
+   {
+    "title": "Spec-Driven Prompting: The New Standard",
+    "url": "https://www.assemblyai.com/blog/spec-driven-prompting/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-01-gpu-supply-energy-datacenter-trends",
+  "date": "2026-12-01",
+  "category": "Compute",
+  "title": "GPUs, Custom Silicon, and Datacenter Reality: Compute Trends Every AI Engineer Needs to Track",
+  "summary": "Hopper Next, Cerebras, and Google’s Axion chips are changing AI inference economics—but power, supply chain, and datacenter buildouts are the real story. Here’s what actually matters for anyone shipping production AI.",
+  "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&h=600&fit=crop",
+  "body": "<p>This week, NVIDIA’s Hopper Next finally hit volume supply, and Google quietly rolled out Axion v2s in its public cloud. Meanwhile, Cerebras is pitching wafer-scale inference as an answer to surging demand. But the real trend is less about shiny new silicon and more about power: datacenter energy limits and supply chain bottlenecks are what actually dictate what gets shipped.</p><h2>The GPU (and Custom Silicon) Arms Race</h2><p>If you’re shipping serious AI, you need to care about which chips and which clouds your inference runs on. Hopper Next is blindingly fast, but in limited supply. Google’s Axion and TPU v6 are cheaper per token but tied to Google Cloud’s quirky ops stack. If you’re not abstracting your deployment layer, you’re locking yourself into today’s winner—and betting against tomorrow’s.</p><h2>Datacenter Buildouts and Energy</h2><p>Here’s the uncomfortable truth: most new datacenter capacity is getting gated by local power grid limitations and cooling. It’s not just about who has the most GPUs—it’s about who has enough megawatts. This means: inference costs are going up, unless you’re optimizing for model size, caching, and clever model routing. Engineers need to measure cost-per-inference <strong>and</strong> energy-per-inference now, not just raw throughput.</p><h2>Supply Chains and What Ships</h2><p>NVIDIA’s dominance means supply chain shocks hit everyone. If you’re building on open accelerators (Cerebras, AMD MI400s, etc.), you have options, but toolchain compatibility is still a drag. The best teams are keeping their models portable: ONNX, Triton, and other abstraction layers are table stakes.</p><p>The upshot: focus on deployability, energy profiling, and keeping your infra flexible. AI is finally a real-time engineering discipline; the best builders don’t just chase the next chip, they design for a shifting hardware base.</p>",
+  "sources": [
+   {
+    "title": "NVIDIA Hopper Next Availability Update",
+    "url": "https://www.semiwiki.com/nvidia-hopper-next"
+   },
+   {
+    "title": "Google Debuts Axion v2",
+    "url": "https://www.theregister.com/2026/11/20/google_axion_v2_launch/"
+   },
+   {
+    "title": "Cerebras Wafer-Scale Inference: Datacenter Impacts",
+    "url": "https://www.nextplatform.com/2026/11/29/cerebras-wafer-scale-datacenter/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-01-microsoft-should-adopt-agentic-mcp-spec-eval",
+  "date": "2026-12-01",
+  "category": "Microsoft",
+  "title": "What Microsoft Should Steal Next: Agentic MCP Tooling, Spec-First Prompts, and Eval-Driven Workflows",
+  "summary": "Microsoft has the reach, but is missing the best new agentic developer workflows: MCP tool servers, spec-driven agent prompts, and real eval-driven APIs. Here’s what I’d copy from Anthropic and OpenAI, and why it matters.",
+  "image": "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?w=1200&h=600&fit=crop",
+  "body": "<p>Let me be blunt: Microsoft’s AI stack is great for mass-market Copilot and GitHub integration, but it’s lagging in key areas that frontier labs (Anthropic, OpenAI) are now nailing for engineers. The gap is in agentic workflows, tool access, and eval-driven dev APIs. Here’s what I wish we’d steal, yesterday.</p><h2>MCP Tool Servers, Not Plugins</h2><p>Anthropic’s Model-Command-Protocol (MCP) tool servers are the modern answer to fragile plugin APIs. They’re versioned, sandboxed, and eval-friendly. Imagine Azure and GitHub Copilot with native MCP support: agents could invoke real tools, run shell/db/cloud commands, and iterate safely—without resorting to hacky plugin wrappers. This would unlock real agentic loops inside Microsoft’s ecosystem.</p><h2>Spec-Driven Prompting and Eval APIs</h2><p>OpenAI and Anthropic now do spec-driven prompting as a first-class API feature. You hand the agent a testsuite, a spec, and it iterates until green. Microsoft’s stacks (Copilot, Foundry) should expose this: let devs attach specs and evals to every Copilot session, and wire eval-driven loops into Azure DevOps or GitHub Actions directly. This is how you close the loop from codegen to tested code, fast.</p><h2>Why It Matters</h2><p>If Microsoft wants to lead, it needs to power fast, automated, and <strong>safe</strong> agentic workflows—not just prompt-based autocomplete. Engineers want APIs and tools that plug into their CI, versioned tool servers, and eval-driven dev flows. Steal this, and Microsoft will be the platform where real agentic development happens.</p>",
+  "sources": [
+   {
+    "title": "Anthropic's MCP Tool Server Release",
+    "url": "https://www.anthropic.com/blog/mcp-tool-server"
+   },
+   {
+    "title": "OpenAI Dev APIs: Spec and Eval Loops",
+    "url": "https://platform.openai.com/docs/spec-eval"
+   },
+   {
+    "title": "GitHub Copilot Team Should Copy These Agentic Loops",
+    "url": "https://www.infoq.com/news/2026/11/copilot-agentic-workflows/"
+   }
+  ]
  }
 ]
