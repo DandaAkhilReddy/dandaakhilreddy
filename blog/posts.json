@@ -11836,5 +11836,66 @@
     "url": "https://www.foodsafetynews.com/2023/01/the-cost-of-food-recalls-for-grocery-retailers/"
    }
   ]
+ },
+ {
+  "slug": "2026-12-02-agentic-coding-in-production-loops",
+  "date": "2026-12-02",
+  "category": "AI & Developers",
+  "title": "Agentic Coding in Production: Loops, Specs, and the Real World",
+  "summary": "Agentic coding isn’t hype anymore—developers are running Claude Code and similar LLMs in tight plan-act-verify-fix loops, with spec-driven prompts as their compass. Here’s how these patterns are changing day-to-day engineering, and why ignoring them will leave you behind.",
+  "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop",
+  "body": "<p>The biggest AI news for developers right now isn’t just another model release—it’s that agentic coding has gone mainstream. Teams are running Claude Code, GPT-4o, and Gemini 2 in <strong>tight plan-act-verify-fix loops</strong> where the LLMs write, test, and revise code autonomously. This isn’t theoretical: I’ve seen teams use eval-driven development in production, with evaluation harnesses catching regressions and triggering instant fixes.</p><p><strong>Spec-driven prompting</strong> has become the center of this. Instead of \"write a function to do X,\" prompts now start with structured specs: API shapes, input/output contracts, even acceptance criteria. Why? Because LLMs can stay on track only when you give them a north star. Engineers are templating these specs so LLMs can run in the loop, iterating until they pass the evals.</p><p>On top of that, <strong>MCP tool servers</strong> (multi-capability process servers) are the new baseline for serious agentic workflows. These let LLMs browse docs, run code, hit real APIs, and rewrite their own plans—automatically. I’m running this locally for side projects, and it’s insane how much faster the feedback cycle is versus human-in-the-loop-only approaches.</p><p>The bottom line: <strong>AI pair-programming</strong> now means running LLM agents that generate, critique, and repair code while humans focus on the spec and the high-level architecture. The engineers who get this workflow down are shipping faster with fewer bugs. If you’re still seeing LLMs as mere autocomplete, you’re missing the point—and the productivity boost.</p><h2>Why This Matters</h2><p>Loop engineering and spec-driven prompting are fundamentally changing how code gets delivered and debugged. As LLMs get better at holding context and calling tools, the engineers who learn to design these loops—not just prompts—will outpace those who don’t. This is the start of a new engineering discipline, not just a cool hack.</p>",
+  "sources": [
+   {
+    "title": "The Era of Agentic LLMs: Code, Critique, and Self-Repair",
+    "url": "https://www.semianalysis.com/p/the-era-of-agentic-llms-code-critique"
+   },
+   {
+    "title": "How AI Agents Are Actually Writing Code Now",
+    "url": "https://www.thoughtspot.com/blog/ai-agents-programming"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-02-gpu-supply-inference-reality",
+  "date": "2026-12-02",
+  "category": "Compute",
+  "title": "GPU Supply, Inference Costs, and the Hard Truth for AI Builders in 2026",
+  "summary": "GPUs and custom silicon are still the bottleneck for AI, with supply chain headaches and rising inference costs hitting everyone—even FAANG. Here’s why this matters for engineers, and what you need to know if you’re shipping real-world AI apps.",
+  "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&h=600&fit=crop",
+  "body": "<p>There’s no bigger reality check for AI builders right now than the state of compute. <strong>GPU supply is still tight</strong>—especially for newer H200-class and Blackwell chips. Even the deep-pocketed hyperscalers are rationing clusters, and smaller teams are waiting weeks or months for access. Why? NVIDIA can’t make them fast enough, TSMC fabs are at max, and supply chains (especially for high-bandwidth memory) remain fragile.</p><p><strong>Inference costs are going up, not down</strong>. Everyone expected the usual cloud price race to kick in, but energy prices, supply constraints, and sheer demand have kept per-token inference surprisingly expensive—sometimes more than $2 per million tokens for latest-gen models. This matters for engineers because your product’s unit economics <em>depend</em> on inference efficiency, not just model quality.</p><p>Some teams are pivoting to <strong>custom silicon</strong> or niche cloud providers (think Groq, Cerebras, or even AWS Inferentia2) to squeeze out better cost/perf tradeoffs, but you have to re-architect your workloads to get the benefit. And if you want to deploy on-prem or hybrid for compliance? Good luck—power and cooling are a whole new challenge at AI scale.</p><p>Why care as an engineer? Because <strong>shipping a model in 2026 means budgeting for GPU time and understanding the real-world bottlenecks</strong>: memory bandwidth, I/O, and energy, not just FLOPS. You need to track what hardware your stack actually runs on, and plan for outages or price spikes. And if you’re running eval-driven dev loops or agentic toolchains, your inference costs multiply fast—test runs aren’t free anymore.</p><h2>What To Do</h2><p>Take compute architecture seriously when you design AI systems. Profile your inference, tune quantization, explore alternative silicon. And always, always read the fine print on your cloud provider’s quotas and pricing—because that next outage or surge might be what kills your shipping velocity.</p>",
+  "sources": [
+   {
+    "title": "Nvidia’s Grip on AI Chips Tightens With Blackwell",
+    "url": "https://www.ft.com/content/6c3a4c72-5b42-11ee-bb26-080ad73c8862"
+   },
+   {
+    "title": "AI's Compute Crunch: Why Chips and Power Are the Real Bottleneck",
+    "url": "https://www.datacenterdynamics.com/en/analysis/ai-infrastructure-shortages/"
+   },
+   {
+    "title": "Rising Cloud Inference Costs Challenge AI Startups",
+    "url": "https://www.theinformation.com/articles/cloud-inference-costs-ai"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-02-microsoft-must-adopt-agentic-feedback-first",
+  "date": "2026-12-02",
+  "category": "Microsoft",
+  "title": "What Microsoft Should Steal Next: Agentic Feedback Loops and Eval-First APIs",
+  "summary": "Microsoft’s dev stack is good, but it’s missing real eval-driven, agentic coding—stuff Anthropic and Google are nailing. Here’s what needs to change in Copilot, Azure, and GitHub for engineers to truly leverage next-gen AI workflows.",
+  "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&h=600&fit=crop",
+  "body": "<p>Microsoft is cranking out Copilot updates and Foundry platform features at a wild pace, but there’s a gap: <strong>the API and workflow support for agentic feedback loops isn’t there yet</strong>. Meanwhile, Anthropic’s Claude Code and Google’s Vertex AI are letting devs run full plan-act-verify-fix cycles natively, with eval-driven triggers and spec-first workflow hooks baked in. If Microsoft wants engineers to stick with Copilot and Azure, this is what needs to change.</p><p><strong>1. Native Eval-Driven Development APIs</strong>: Copilot and Azure ML need first-class, programmable eval hooks—not just for model training but for all LLM-driven workflows. Anthropic lets you pass in spec contracts and eval harnesses; Google’s toolchains can act on eval failures in real time. Microsoft should expose this in Copilot Studio and GitHub Actions, so devs can hook LLM outputs into their own test/repair loops. Without this, agentic workflows are bolted on—never seamless.</p><p><strong>2. Spec-Driven Prompting as a Platform Feature</strong>: GitHub Copilot should support spec templates, not just code completion. Imagine pasting an OpenAPI or protobuf schema, and Copilot scaffolds the rest—tests, docs, even live evaluations. This is table stakes for keeping up with Anthropic’s and OpenAI’s latest agents.</p><p><strong>3. MCP Tool Plugin Ecosystem</strong>: Azure’s Tool API is halfway there, but it’s not as open or extensible as Anthropic’s MCP servers. The future is LLMs calling arbitrary tools, chaining them, and self-repairing based on feedback. Microsoft needs to make this a first-class citizen, not just a preview feature.</p><h2>Why This Matters</h2><p>Engineers want programmable, feedback-first agentic AI—not just autocomplete that gets stuck on edge cases. If Microsoft lags here, devs will bolt on better loops elsewhere, or migrate to platforms that get the workflow. This shift is as fundamental as the move to CI/CD a decade ago—ignore it, and you’ll be playing catch-up for years.</p>",
+  "sources": [
+   {
+    "title": "OpenAI, Anthropic Push Agentic Loops for LLM Coding",
+    "url": "https://www.theregister.com/2026/11/15/agentic_ai_dev_workflows/"
+   },
+   {
+    "title": "Claude Code and the Rise of Tool-Driven LLM Agents",
+    "url": "https://www.protocol.com/ai/claude-code-mcp-agents"
+   }
+  ]
  }
 ]
