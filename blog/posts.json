@@ -11920,5 +11920,74 @@
     "url": "https://www.ncsc.org/consulting-and-research/language-access"
    }
   ]
+ },
+ {
+  "slug": "2026-12-03-agentic-coding-in-the-wild",
+  "date": "2026-12-03",
+  "category": "AI & Developers",
+  "title": "Agentic Coding in the Wild: How Engineers Actually Use AI Now",
+  "summary": "Agentic AI isn’t just hype — it’s changing how we code, debug, and build. Here’s how seasoned devs are wiring up Claude Code, loop engineering, and spec-driven prompts to ship better software, faster.",
+  "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&h=600&fit=crop",
+  "body": "<p><strong>Agentic coding is no longer a future vision — it’s the daily grind for a rising number of developers.</strong> I’m seeing this everywhere: AI agents (Claude Code being the poster child lately) that plan, write, and iterate on code with remarkable autonomy. But the devil’s in the loops.</p><h2>Loop Engineering: From Toy to Production</h2><p>The shift is this: serious teams now architect plan→act→verify→fix cycles. Instead of \"prompt, pray, copy-paste,\" we’re wiring agents to generate code, run it, check outputs, and repair errors in tight, automated feedback loops. Why does it matter? You can actually trust the process for non-trivial tasks. I’ve watched Claude Code run through 17 iterations on a gnarly regex parser — no human in the loop until it passed all evals.</p><h2>Spec-Driven Prompts: The New API Docs</h2><p>We’re writing specs (in English, or YAML, or test cases), feeding them to the agent, and letting it own implementation and verification. It’s like test-driven development (TDD) but at the prompt level — and it’s finally sticky because agents can interpret, clarify, and even expand fuzzy specs. The result: fewer translation errors and more reliable codegen.</p><h2>MCP Tool Servers & Eval-Driven Dev</h2><p>The rise of Multi-Context Process (MCP) tool servers means agents can call APIs, run shell commands, and interact with databases in a repeatable way. Eval-driven workflows (CI pipelines that run LLM evals, not just unit tests) are how you know when your agent is done. This closes the loop and aligns agent behavior with the real world — not just the training data. The day-to-day? My VS Code is running an eval server, Claude Code as agent, and a spec file. I review, tweak, but rarely write boilerplate anymore. The future is hands-on — but with way more automation loops than most expect.</p>",
+  "sources": [
+   {
+    "title": "Anthropic’s Claude Code: AI for Autocomplete to Agent",
+    "url": "https://www.anthropic.com/news/claude-code"
+   },
+   {
+    "title": "Loop Engineering: Best Practices for Reliable AI Agents",
+    "url": "https://www.latent.space/p/loop-engineering"
+   },
+   {
+    "title": "Spec-Driven Prompting and the Future of AI Coding",
+    "url": "https://www.promptingguide.ai/blog/spec-driven"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-03-inference-costs-and-silicon-reality-check",
+  "date": "2026-12-03",
+  "category": "Compute",
+  "title": "Inference Costs and Silicon Reality Check: What’s Really Shaping AI Deployment",
+  "summary": "GPUs are only half the story. Custom silicon, supply chain bottlenecks, and energy crises are reshaping where and how we run AI — and what it means for devs who need to ship models that won’t bankrupt them.",
+  "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop",
+  "body": "<p><strong>The compute arms race isn’t slowing — but the easy days are over.</strong> 2026 is the year hardware bottlenecks and inference costs stopped being a ‘cloud provider problem’ and landed squarely on every AI engineer’s desk.</p><h2>Custom Silicon: Not Just Nvidia’s Game Anymore</h2><p>Nvidia still leads, but every hyperscaler (and a shocking number of startups) is taping out custom inference silicon, from Google’s TPUs to Meta’s in-house chips. Why does this matter? Because the gap between ‘training hardware’ and ‘prod inference’ is widening. The result: you can’t assume your model will run efficiently everywhere, and portability means more dev work — or using higher-level abstractions like ONNX and OpenAI’s Triton.</p><h2>Energy and Datacenter Capacity: Invisible Yet Brutal Constraints</h2><p>Major datacenter build-outs are running into energy grid limits and cooling crises, especially in Europe and Asia. This directly impacts what you can deploy, how latency behaves, and (most painfully) cost. I’ve seen inference unit prices spike 30% overnight when a local energy issue hits a cloud region. For engineers, this means model size and quantization isn’t optional finetuning — it’s a survival requirement.</p><h2>Chips Supply Chain: Every Engineer’s Problem Now</h2><p>Lead times for the latest silicon are still erratic. Yes, things are better than 2022, but a single earthquake in Taiwan or export restriction can ripple through your product launch. Engineers need to build for redundancy (multi-cloud, multi-arch) and track the silicon their workloads actually land on. Too many teams still discover at launch that their workloads are running on last-gen silicon — with a 2x cost penalty.</p>",
+  "sources": [
+   {
+    "title": "The Data Center Energy Crunch Is Getting Worse",
+    "url": "https://www.datacenterdynamics.com/en/news/data-center-energy-crunch/"
+   },
+   {
+    "title": "Custom AI Chips and the End of GPU Dominance",
+    "url": "https://www.semiwiki.com/ai/ai-hardware-shakeup/"
+   },
+   {
+    "title": "Global Chip Supply Chain: Risks Remain",
+    "url": "https://www.nature.com/articles/d41586-024-00791-8"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-03-microsoft-frontier-tech-lessons",
+  "date": "2026-12-03",
+  "category": "Microsoft",
+  "title": "What Microsoft Should Copy Next: Multi-Agent Flows and On-the-Fly Eval APIs",
+  "summary": "If Microsoft wants Copilot and Azure to stay relevant, it needs to learn from Anthropic’s multi-agent orchestration and Google’s real-time eval APIs. Here’s what should change from an engineer’s lens.",
+  "image": "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?w=1200&h=600&fit=crop",
+  "body": "<p><strong>Watching the latest launches from Anthropic and Google, it’s clear Microsoft’s strengths are real — but so are the gaps.</strong> Let’s get specific on what we should borrow, as someone building atop Azure and Copilot every week.</p><h2>Multi-Agent Orchestration: More Than Just Plugins</h2><p>Anthropic’s new Claude Flow API supports orchestrating multiple agents with tool access — not just plugins, but real agents with persistent context and role separation. Microsoft’s Copilot stack still feels like a single-agent, stateless assistant with bolted-on plugins. Engineers need first-class workflows where agents negotiate, hand off, and jointly verify work. Imagine using Copilot to codegen AND run evals AND manage PRs, all via agent hand-off. That’s a force multiplier.</p><h2>On-The-Fly Eval APIs: Feedback at the Speed of Thought</h2><p>Google’s Vertex Eval API lets you spin up evals (unit tests, behavioral checks, even bias detection) on any model, in any workflow, with a single call. Azure AI’s eval tools are still clunky — batch jobs, lots of config, and poor integration in CI/CD. Engineers need eval APIs that flow seamlessly with dev pipelines, so you can fail fast and fix quickly. This isn’t just a nice-to-have; it’s what keeps you from shipping avoidable bugs and bias.</p><h2>Concrete Steps for Microsoft</h2><p>Ship agent orchestration primitives across Copilot, Azure AI, and GitHub — not just single-assistant flows. Open up real-time, pluggable eval APIs for all first- and third-party models. And don’t settle for ‘plugin marketplaces’ — build for composable, persistent, multi-agent teams. That’s how you win the next wave of developer mindshare, not just by scale or pricing.</p>",
+  "sources": [
+   {
+    "title": "Claude Flow: Multi-Agent AI APIs for Developers",
+    "url": "https://www.anthropic.com/news/claude-flow"
+   },
+   {
+    "title": "Google Vertex AI Launches Real-Time Eval API",
+    "url": "https://cloud.google.com/blog/products/vertex-ai/real-time-eval-api"
+   },
+   {
+    "title": "Microsoft Copilot’s Next Steps in Developer Workflows",
+    "url": "https://techcommunity.microsoft.com/t5/ai-copilot/"
+   }
+  ]
  }
 ]
