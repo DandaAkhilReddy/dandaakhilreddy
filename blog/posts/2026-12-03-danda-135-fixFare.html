@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DANDA #135 — FixFare: AI Agents to End Taxi Fare Overcharge and Payment Chaos for Riders and Drivers | Reddy Pulse</title>
+<meta name="description" content="Millions of taxi rides are plagued by fare calculation errors, hidden surcharges, and payment disputes. FixFare is an agentic AI platform that instantly audits, reconciles, and resolves taxi fare and payment issues — before they ruin the ride.">
+<meta property="og:title" content="DANDA #135 — FixFare: AI Agents to End Taxi Fare Overcharge and Payment Chaos for Riders and Drivers">
+<meta property="og:description" content="Millions of taxi rides are plagued by fare calculation errors, hidden surcharges, and payment disputes. FixFare is an agentic AI platform that instantly audits, reconciles, and resolves taxi fare and payment issues — before they ruin the ride.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../blog.css?v=3">
+</head>
+<body>
+<nav class="pnav"><span class="brandmark">⚡ Reddy<b>Pulse</b></span><a href="../../browse.html">Portfolio</a><a href="../index.html">All Posts</a><a href="../feed.xml">RSS</a></nav>
+<article>
+  <span class="cat cat-danda">Project DANDA</span>
+  <h1>DANDA #135 — FixFare: AI Agents to End Taxi Fare Overcharge and Payment Chaos for Riders and Drivers</h1>
+  <div class="byline"><span class="avatar">AR</span> Akhil Reddy Danda · 3rd December, 2026 · 4 min read</div>
+  <img class="hero" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop" alt="DANDA #135 — FixFare: AI Agents to End Taxi Fare Overcharge and Payment Chaos for Riders and Drivers">
+  <p>Every day, tens of millions of taxi rides end with an argument, a confusion, or a feeling of being ripped off. Riders encounter fare calculation errors, unexpected surcharges, or malfunctioning payment systems. Drivers are left frustrated by unclear pricing rules, payment delays, and disputed transactions. Legacy meter hardware, complex city fare structures, and the rise of digital and cashless payments have only amplified the chaos. The taxi industry — serving over 10 billion rides globally each year — is overdue for agentic automation that protects the interests of both rider and driver.</p>
+
+<h2>The problem</h2>
+<ul>
+<li>Taxi fare disputes affect 12-18% of rides in major cities, leading to lost trust, wasted time, and lost income for drivers and operators.</li>
+<li>City audits uncover fare overcharges as high as 15% of transactions due to meter errors, surcharges, and misapplied rates.</li>
+<li>Payment failures and delays cost U.S. drivers over $200M annually; riders face hidden fees or failed payment processing in ~8% of transactions.</li>
+<li>Regulators struggle with legacy meter hardware, manual reconciliation, and fragmented reporting — creating blind spots for fraud, errors, and abuse.</li>
+</ul>
+
+<h2>The idea: FixFare</h2>
+<p>FixFare is a real-time AI agent platform that audits, reconciles, and resolves taxi fare and payment issues. Riders scan their fare receipt or enter trip details; drivers sync meter or app data. FixFare instantly checks fare calculations against city rules, detects errors, surcharges, or fraud, and mediates disputes. The agent orchestrates payment reconciliation, issues instant refunds or adjustments, and reports anomalies to regulators and operators. All while learning from city fare updates, meter integrations, and real-world outcomes — slashing fare chaos before it happens.</p>
+
+<h2>Architecture</h2>
+<svg viewBox='0 0 760 440' style='background:#111;border-radius:8px;'>
+  <defs>
+    <marker id='arrow' viewBox='0 0 10 10' refX='7' refY='5' markerWidth='7' markerHeight='7' orient='auto'>
+      <polygon points='0,0 10,5 0,10' fill='#f5c518'/>
+    </marker>
+  </defs>
+  <!-- Inputs -->
+  <rect x='40' y='100' width='120' height='80' fill='#191919' stroke='#f5c518' stroke-width='2'/>
+  <text x='100' y='145' fill='#f5c518' font-size='18' text-anchor='middle'>Rider/Driver Inputs</text>
+  <text x='100' y='170' fill='#bbb' font-size='14' text-anchor='middle'>Receipts, Meters, Apps</text>
+
+  <!-- Ingestion -->
+  <rect x='180' y='100' width='120' height='80' fill='#222' stroke='#f5c518' stroke-width='2'/>
+  <text x='240' y='145' fill='#f5c518' font-size='18' text-anchor='middle'>Ingestion</text>
+  <text x='240' y='170' fill='#bbb' font-size='14' text-anchor='middle'>Data Normalizer</text>
+
+  <!-- Memory/Graph -->
+  <rect x='320' y='70' width='120' height='80' fill='#282828' stroke='#f5c518' stroke-width='2'/>
+  <text x='380' y='115' fill='#f5c518' font-size='18' text-anchor='middle'>Fare Rules DB</text>
+  <text x='380' y='135' fill='#bbb' font-size='14' text-anchor='middle'>City Rates, History</text>
+
+  <!-- Agent Orchestrator -->
+  <rect x='460' y='100' width='120' height='80' fill='#333' stroke='#f5c518' stroke-width='2'/>
+  <text x='520' y='145' fill='#f5c518' font-size='18' text-anchor='middle'>Agent Orchestrator</text>
+  <text x='520' y='170' fill='#bbb' font-size='14' text-anchor='middle'>Audit, Detect, Mediate</text>
+
+  <!-- Human Gate -->
+  <rect x='600' y='100' width='80' height='80' fill='#444' stroke='#f5c518' stroke-width='2'/>
+  <text x='640' y='145' fill='#f5c518' font-size='16' text-anchor='middle'>Human Gate</text>
+  <text x='640' y='170' fill='#bbb' font-size='12' text-anchor='middle'>Approval</text>
+
+  <!-- Action Layer -->
+  <rect x='520' y='220' width='120' height='80' fill='#191919' stroke='#f5c518' stroke-width='2'/>
+  <text x='580' y='265' fill='#f5c518' font-size='18' text-anchor='middle'>Action Layer</text>
+  <text x='580' y='285' fill='#bbb' font-size='14' text-anchor='middle'>Refunds, Reporting</text>
+
+  <!-- Arrows -->
+  <line x1='160' y1='140' x2='180' y2='140' stroke='#f5c518' stroke-width='3' marker-end='url(#arrow)'/>
+  <line x1='300' y1='140' x2='320' y2='110' stroke='#f5c518' stroke-width='3' marker-end='url(#arrow)'/>
+  <line x1='300' y1='140' x2='320' y2='140' stroke='#f5c518' stroke-width='3' marker-end='url(#arrow)'/>
+  <line x1='440' y1='140' x2='460' y2='140' stroke='#f5c518' stroke-width='3' marker-end='url(#arrow)'/>
+  <line x1='580' y1='140' x2='600' y2='140' stroke='#f5c518' stroke-width='3' marker-end='url(#arrow)'/>
+  <line x1='640' y1='180' x2='580' y2='220' stroke='#f5c518' stroke-width='3' marker-end='url(#arrow)'/>
+  <line x1='520' y1='180' x2='580' y2='220' stroke='#f5c518' stroke-width='3' marker-end='url(#arrow)'/>
+</svg>
+<p>The flow starts with rider and driver inputs — receipts (photo or code), meter/app data — sent to the Ingestion layer which normalizes and parses trip information. This data is matched against the Fare Rules DB (city rates, surcharges, meter rules). The Agent Orchestrator audits fare calculations, detects anomalies, and mediates disputes. When needed, the Human Gate brings in operator/regulator for approval. The Action Layer instantly triggers refunds, fee adjustments, or reports bad actors to city authorities and operators. Gold accents highlight real-time fare rulechecks, dispute mediation, and seamless refund/reporting actions.</p>
+
+<h2>Build plan (90 days)</h2>
+<ul>
+<li><b>Wedge:</b> Launch in a single major city (e.g., New York or London) with integration to taxi meter APIs and digital receipts; target rider-facing fare dispute resolution as the entry wedge.</li>
+<li><b>Stack:</b> Expand to driver/operator dashboards, API integrations with city fare databases and payment processors, multi-city fare rules, and regulator tools.</li>
+<li><b>Pricing:</b> Free for riders; monthly SaaS fee for drivers/operators ($12-$25/mo), citywide integration licensing, and transaction fees on resolved disputes.</li>
+</ul>
+
+<h2>Why now</h2>
+<p>Legacy taxi payment hardware and fare rules are increasingly outpaced by digital, app-based rides — but millions still rely on traditional taxis. Cities are raising transparency requirements and launching fare audits; riders demand instant dispute resolution and trust. AI agent orchestration enables real-time fare validation, instant refunds, and actionable reporting that regulators, drivers, and riders all crave. FixFare brings agentic automation to the heart of urban mobility, slashing fare chaos before it ruins the ride.</p>
+  <div class="sharebar">
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-03-danda-135-fixFare.html" target="_blank">in Share on LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-03-danda-135-fixFare.html&text=DANDA%20%23135%20%E2%80%94%20FixFare%3A%20AI%20Agents%20to%20End%20Taxi%20Fare%20Overcharge%20and%20Payment%20Chaos%20for%20Riders%20and%20Drivers" target="_blank">𝕏 Post</a>
+  </div>
+  <div class="sources"><strong>Sources I read for this:</strong><ul><li><a href="https://www.nyc.gov/assets/tlc/downloads/pdf/tlc_annual_report_2023.pdf" target="_blank" rel="noopener">NYC Taxi &amp; Limousine Commission Annual Report</a></li><li><a href="https://data.london.gov.uk/dataset/taxi-and-private-hire-audit-reports" target="_blank" rel="noopener">London Transport Data: Taxi Fare Audits</a></li><li><a href="https://www.statista.com/topics/2702/taxi-industry/" target="_blank" rel="noopener">Statista: Global Taxi Market and Revenue</a></li></ul></div>
+  <a class="backlink" href="../index.html">← More from Reddy Pulse</a>
+</article>
+<footer>© Akhil Reddy Danda · <a href="../index.html">Reddy Pulse</a> · <a href="../feed.xml">Follow via RSS</a></footer>
+</body></html>
