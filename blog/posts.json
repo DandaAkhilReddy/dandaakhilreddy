@@ -12012,5 +12012,74 @@
     "url": "https://www.statista.com/topics/2702/taxi-industry/"
    }
   ]
+ },
+ {
+  "slug": "2026-12-04-agentic-coding-day-to-day",
+  "date": "2026-12-04",
+  "category": "AI & Developers",
+  "title": "Agentic Coding Loops: How Developers Actually Build With AI in 2026",
+  "summary": "Agentic coding with Claude, spec-driven prompting, and eval-first workflows are now daily tools. Here’s how engineers are getting practical mileage out of AI, and why it matters.",
+  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&h=600&fit=crop",
+  "body": "<p>Forget endless blog hype—AI is finally part of daily engineering, not just a sci-fi demo. If you’re shipping with Claude Code or similar agentic models, you’re likely using tight feedback loops: <strong>plan → act → verify → fix</strong>. That’s not just a buzzword; it’s a workflow that saves hours and delivers higher confidence in code changes. The big win? You offload part of your cognitive load to the agent, letting it grind through repeatable steps while you focus on intent and edge-cases.</p><h2>Spec-Driven Prompting and MCP Tool Servers</h2><p>Spec-driven prompting (feeding the AI structured requirements and verifying step-by-step) is something I never expected to see at scale—but here we are. Most teams I know now pipe specs, configs, and even <em>user stories</em> straight to the agent, which then self-checks its code against those specs before proposing changes. MCP (Multi-Command Protocol) tool servers let agents actually run, test, and update code in-situ—a step closer to true pair-programming, but with the agent handling the boring, deterministic parts.</p><h2>Eval-Driven Development and Real Feedback Loops</h2><p>Instead of hoping it “works,” eval-driven development is everywhere. Agents don’t just spit out code and call it done. They run test suites, analyze diffs, and even ask for clarification if specs are ambiguous. This means fewer silent failures and less “AI hallucinated something, and now prod’s on fire.”</p><p>Engineers: if you aren’t using eval-driven loops with your AI tools, you’re leaving safety and speed on the table. The real shift in 2026 is not the AI’s IQ—it's how we structure its work, chain it into our pipelines, and treat it as a code-generating co-worker, not a magic box.</p>",
+  "sources": [
+   {
+    "title": "Anthropic Claude Code Release Notes",
+    "url": "https://docs.anthropic.com/claude/release-notes"
+   },
+   {
+    "title": "The Pragmatic Engineer: AI Pair Programming, 2026",
+    "url": "https://newsletter.pragmaticengineer.com/p/ai-pair-programming-2026"
+   },
+   {
+    "title": "GitHub Next: Copilot Loop Engineering",
+    "url": "https://next.github.com/blog/copilot-loop-engineering"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-04-inference-cost-reality",
+  "date": "2026-12-04",
+  "category": "Compute",
+  "title": "Inference Costs and Custom Silicon: The Compute Squeeze for AI Engineers",
+  "summary": "GPU supply is less the bottleneck; inference cost and energy per token are the new ceiling. Custom silicon is shifting the calculus, but what should builders actually watch for?",
+  "image": "https://images.unsplash.com/photo-1465101162946-4377e57745c3?w=1200&h=600&fit=crop",
+  "body": "<p>Every engineer focused on AI product delivery in 2026 is asking one thing: “Where’s all the compute going, and what’s it really costing me?” Here’s the hard truth—NVIDIA’s GPUs are just the start. The industry pivoted this year to custom silicon (see Google’s latest TPUs, AWS Trainium, and a sea of AI inference ASICs from startups). On paper, that means lower latency and power for every AI call. In practice? Inference cost per user is now the P&L line item that makes or breaks features.</p><h2>Datacenter Energy and Supply Chain Squeeze</h2><p>Energy per token is a boardroom stat. Cooling and energy efficiency aren’t just for infra nerds—if your model’s context window is too large or your agentic loop is too greedy, you’re literally burning margin. Datacenter build-outs are hitting local energy caps faster than rack space, and new chips are often supply-limited, not compute-limited.</p><h2>Why It Matters for Engineers</h2><p>If you’re building with LLMs, you <strong>must</strong> understand your actual inference cost and bottlenecks. Are you using context windows efficiently? Is your model quantized and distilled for real-world loads? Can your pipeline swap between silicon (GPU vs. TPU vs. ASIC) as contracts and supply change? It’s not just a finance or ops problem. Engineers who don’t optimize for inference cost and chip supply will end up with features that never ship, or worse, ship and bankrupt the product at scale.</p><p>The bottom line: know your compute, track your inference bill, and demand transparency from your cloud provider. 2026 isn’t about pure speed; it’s about sustainable, repeatable shipping under real-world constraints.</p>",
+  "sources": [
+   {
+    "title": "The Next Platform: Custom AI Silicon in 2026",
+    "url": "https://www.nextplatform.com/2026/10/22/custom-ai-silicon-2026"
+   },
+   {
+    "title": "SemiAnalysis: Inference Energy Trends",
+    "url": "https://www.semianalysis.com/p/inference-energy-and-cost-trends"
+   },
+   {
+    "title": "Data Center Frontier: Energy Limits and AI Expansion",
+    "url": "https://datacenterfrontier.com/energy-limits-ai-expansion-2026"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-04-microsoft-frontier-lab-lessons",
+  "date": "2026-12-04",
+  "category": "Microsoft",
+  "title": "What Microsoft Should Learn Next: Eval-First APIs and Loop-Driven Agents",
+  "summary": "Frontier labs keep raising the bar with eval-driven workflows and more open, composable agent APIs. Here’s where Microsoft should double down—engineer to engineer.",
+  "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop",
+  "body": "<p>Let’s skip the Copilot fanfare—every engineer knows Microsoft leads in AI developer tooling. But OpenAI, Anthropic, and even Google are shipping agentic foundations and eval-first APIs that are simply better for engineers in the trenches. <strong>Why does this matter?</strong> Because the next wave of developer trust is about fast, reliable feedback, not just code completion candy.</p><h2>Shipping Eval-First, Loop-Driven APIs</h2><p>What are eval-first APIs? Think: endpoints where you pass in a spec, prompt, or workflow and get a run <em>plus</em> a machine-evaluated success/fail verdict, not just a text blob. OpenAI and Anthropic nailed this with eval-driven output APIs that return traceability, step outcomes, and error context. Engineers can automate testing, regression, and validation pipelines, killing off the old \"did it work?\" guesswork.</p><h2>Composability and Real Agentic Workflows</h2><p>Microsoft’s Copilot and Azure AI tools need to get more composable. Today, chaining together plan→act→verify→fix loops (the agentic meta-loop!) is still a pain. MCP-style tool servers—where the agent can invoke arbitrary actions, verify outcomes, and patch its own plan—should be a default feature set, not an R&D demo.</p><p>If Microsoft wants to keep the best developers, it needs to ship APIs that return evaluation traces, error explanations, and support loop-driven agent composition. Why? Because that’s what lets us ship robust, testable features at scale—without babysitting the AI or debugging black-box failures.</p>",
+  "sources": [
+   {
+    "title": "Anthropic: Claude API for Agentic Workflows",
+    "url": "https://docs.anthropic.com/claude/agentic-workflows"
+   },
+   {
+    "title": "OpenAI: Eval-Driven Prompt Engineering",
+    "url": "https://openai.com/blog/eval-driven-prompt-engineering"
+   },
+   {
+    "title": "Microsoft Azure AI Blog",
+    "url": "https://techcommunity.microsoft.com/t5/azure-ai/bg-p/AzureAI"
+   }
+  ]
  }
 ]
