@@ -12104,5 +12104,74 @@
     "url": "https://www.ala.org/tools/libfactsheets/cataloging"
    }
   ]
+ },
+ {
+  "slug": "2026-12-05-agentic-coding-spec-prompt-mcp-eval-workflows",
+  "date": "2026-12-05",
+  "category": "AI & Developers",
+  "title": "Agentic Coding, Spec Prompts, and Eval Workflows: How We’re Actually Using AI Right Now",
+  "summary": "The big news isn’t a single model drop—it’s how engineers are wielding agentic AI tools like Claude Code and loop-driven workflows. Let’s get concrete about day-to-day developer practice.",
+  "image": "https://images.unsplash.com/photo-1465101046530-73398c7c7fbc?w=1200&h=600&fit=crop",
+  "body": "<p>There’s a lot of noise about new AI models, but developers on the ground care much more about <strong>how</strong> AI is changing their workflow. The real story is agentic coding and tooling: we’re using Claude Code, Gemini Pro, and OpenAI’s new agents not just as autocomplete, but as <strong>active collaborators</strong>—generating, refactoring, and even verifying code in production loops.</p><h2>Loop Engineering: Plan → Act → Verify → Fix</h2><p>Loop-driven workflows are everywhere now. Instead of a single prompt-and-pray, we’re spinning up persistent agent loops (often on MCP tool servers) that plan tasks, execute code, check outputs against specs, and iterate until the job is done. The loop is the new IDE: it’s where bugs get surfaced and fixed, specs are enforced, and agents can even run evals to grade their own output. This matters because it shifts AI from being a passive assistant to an <strong>autonomous teammate</strong>.</p><h2>Spec-Driven Prompting</h2><p>Prompts aren’t just fuzzy requests anymore—they’re structured specs. Teams are embedding YAML/JSON specs directly in prompts, so agents know exactly what’s expected. This makes outputs more deterministic and easier to evaluate (and fix), which is crucial if you want AI to work reliably in production. I see this everywhere: from internal toolchains to GitHub Actions, AI is being forced to play by the same rules as human engineers.</p><h2>Eval-Driven Development & Pair Programming</h2><p>Eval-driven development is quietly becoming standard. You define a suite of tests, let the agent code, and grade its output automatically. This is how AI is actually trusted in CI/CD now. And yes, pair-programming with AI agents is real: some teams are even spinning up two Claude agents, having them cross-review each other, then surfacing the final output for the human. The upshot? AI is moving closer to “junior engineer” status day-to-day—<strong>not</strong> replacing devs, but accelerating them, especially where specs and repetitive code are involved.</p><h2>Why It Matters</h2><p>The hype is right: AI is changing developer workflows. But the real magic is in loops, specs, and evals—<strong>not</strong> just raw model power. Engineers who embrace these patterns are shipping faster and with fewer bugs. Ignore the prompt-only crowd: agentic, loop-driven workflows are where the value’s at.</p>",
+  "sources": [
+   {
+    "title": "Anthropic Claude Code release notes",
+    "url": "https://www.anthropic.com/news/claude-code"
+   },
+   {
+    "title": "GitHub Blog: AI Pair Programming in 2026",
+    "url": "https://github.blog/2026/11/15/ai-pair-programming-workflows/"
+   },
+   {
+    "title": "OpenAI DevDay Recap: Spec-Driven Prompts",
+    "url": "https://openai.com/blog/devday-2026"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-05-inference-costs-silicon-energy-supply-chain-impact",
+  "date": "2026-12-05",
+  "category": "Compute",
+  "title": "Inference Costs, Custom Silicon, and Energy: The Hidden Constraints for AI Engineers",
+  "summary": "GPUs aren’t getting cheaper, datacenter build-outs are hitting energy walls, and custom silicon is morphing the supply chain. Here’s what compute realities mean for anyone shipping AI in December 2026.",
+  "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop",
+  "body": "<p>Everyone wants to talk about new models, but the compute bottleneck is shaping what developers can actually ship. We’re not in 2021 anymore: inference costs are <strong>still rising</strong>, especially for production-scale deployments. Nvidia’s GB200s are scarce, and even Google’s custom TPUs are being locked down for internal use. The result? Engineers are being forced to optimize both code and their AI architectures for <strong>cost and energy</strong>.</p><h2>Datacenter Reality: Energy and Location</h2><p>Datacenter build-outs are hitting real walls—not just in GPU supply, but in electricity and cooling. Regions with cheap, clean power (Nordics, Canada) are seeing massive investment, while US/EU urban datacenters are being squeezed by local energy constraints. Engineers need to know: your model’s location directly affects your inference cost, latency, and even uptime. This is why “geo-aware” deployment strategies are a must now.</p><h2>Custom Silicon & Supply Chain Squeeze</h2><p>Big players (Google, Meta, Amazon) are doubling down on custom silicon for inference, not just training. The supply chain for AI chips is still fragile—Taiwan and Korea bottlenecks, ongoing export controls—and every engineer needs a backup plan for when hardware is delayed or prices spike. Expect more open-source frameworks that let you swap between GPU, TPU, and custom ASICs with minimal friction. If you’re not tracking silicon compatibility, you’re already behind.</p><h2>Why It Matters for Engineers</h2><p>The constraints aren’t just financial—they’re technical. If you want to deploy at scale, you need to optimize your models (smaller, faster, less memory), know your energy and supply chain risks, and build for hardware flexibility. Ignoring this means product delays and ballooning costs. The winners in 2026 are the teams that engineer for compute reality, not just for model hype.</p>",
+  "sources": [
+   {
+    "title": "SemiAnalysis: Datacenter Energy Crunch",
+    "url": "https://www.semianalysis.com/p/datacenter-energy-crunch-2026"
+   },
+   {
+    "title": "The Information: GPU Supply Chain Update",
+    "url": "https://www.theinformation.com/articles/gpu-silicon-supply-chain-2026"
+   },
+   {
+    "title": "Google Cloud: TPU and Custom Silicon News",
+    "url": "https://cloud.google.com/blog/products/ai-ml/custom-silicon-for-inference-2026"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-05-microsoft-copilot-foundry-openai-anthropic-learn",
+  "date": "2026-12-05",
+  "category": "Microsoft",
+  "title": "What Microsoft Needs to Learn Next: Live Spec Prompts, Agent-Eval APIs, and Multi-Agent Pair Flows",
+  "summary": "Microsoft’s Copilot, Foundry, and GitHub are strong, but need to adopt frontier-lab best practices: spec-first prompts, live eval APIs, and multi-agent pair programming. Engineers would ship faster—here’s why.",
+  "image": "https://images.unsplash.com/photo-1519125323398-675f0ddb6308?w=1200&h=600&fit=crop",
+  "body": "<p>Let’s be blunt: Microsoft’s AI stack (Copilot, Foundry, GitHub) is solid, but it’s lagging behind the best practices that OpenAI and Anthropic are rolling out. If we want engineers to ship faster and more reliably, here’s what needs to change.</p><h2>Spec-First, Live Prompts</h2><p>Anthropic and OpenAI have nailed <strong>spec-driven prompting</strong>: you embed the full task spec (often structured in YAML/JSON) alongside your prompt, and the agent conforms. Microsoft’s tools are still too fuzzy—prompts are freeform, and output quality varies. Copilot should expose more structured prompt APIs and let devs attach rich specs live. This would boost determinism and make pair-programming with AI less error-prone.</p><h2>Agent-Eval APIs: Live Grading and Feedback</h2><p>The newest frontier labs are exposing <strong>eval APIs</strong>: you submit AI-generated code, and get live test results and output grades back. GitHub Actions, Foundry, and Copilot should let developers submit code to a built-in eval endpoint—ideally, configurable for custom test suites. This would close the loop: AI writes, eval grades, AI fixes. Teams using these APIs are already seeing fewer regressions and faster PR merges.</p><h2>Multi-Agent Pair Programming Flows</h2><p>Anthropic is showing that multi-agent flows (two agents cross-reviewing, arguing, and merging code) work in real production. Microsoft’s pair-programming is still “single agent, single suggestion.” Imagine GitHub Copilot spinning up two agents, letting them debate, and surfacing the result—much safer and closer to how engineers really work. This is a must for any codebase where reliability matters.</p><h2>Why It Matters</h2><p>Engineers don’t need more model drops—they need <strong>better workflows</strong>. If Microsoft moves fast on spec-first prompts, eval APIs, and multi-agent flows, Copilot and Foundry will actually accelerate developers. Otherwise, we’ll keep cobbling together our own workarounds, or just use what Anthropic and OpenAI ship next.</p>",
+  "sources": [
+   {
+    "title": "Anthropic Blog: Multi-Agent Flows",
+    "url": "https://www.anthropic.com/blog/multi-agent-coding-2026"
+   },
+   {
+    "title": "OpenAI Developer Docs: Eval APIs",
+    "url": "https://platform.openai.com/docs/eval-apis"
+   },
+   {
+    "title": "GitHub Copilot Engineering",
+    "url": "https://github.blog/engineering/copilot-2026-roadmap/"
+   }
+  ]
  }
 ]
