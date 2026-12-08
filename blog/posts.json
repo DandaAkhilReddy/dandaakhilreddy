@@ -12380,5 +12380,74 @@
     "url": "https://www.cdc.gov/niosh/topics/asbestos/"
    }
   ]
+ },
+ {
+  "slug": "2026-12-08-agentic-coding-claude-mcp-eval-workflows",
+  "date": "2026-12-08",
+  "category": "AI & Developers",
+  "title": "Agentic Coding Goes Mainstream: Claude, Loop Flows, and MCP Tool Servers in Practice",
+  "summary": "AI is moving from novelty to necessity for developers, especially with agentic coding workflows using Claude. Here’s how practitioners are building with plan-act-verify loops, spec-driven prompting, and tool servers—and why these patterns matter now.",
+  "image": "https://images.unsplash.com/photo-1535223288316-1f7b07b5d7bb?w=1200&h=600&fit=crop",
+  "body": "<p>It’s official: agentic coding is no longer a fringe experiment. With Claude Code now supporting spec-driven loops and live eval APIs, engineers are treating AI as a real pair programmer—one that iterates, verifies, and fixes without babysitting. The tool servers (MCPs) are the hidden hero: these let you expose local or remote tools to your agent, so it can call ‘lint’, ‘test’, or even ‘deploy’ as part of its loop. Why does this matter? Because AI is finally running the full dev cycle, not just spitting out starter snippets.</p><h2>Loop Engineering: Plan, Act, Verify, Fix</h2><p>We’re replacing the classic write-run-debug with <strong>loop engineering</strong>: the agent plans a change, acts by writing code, verifies by running tests, and fixes based on eval outcomes. This closes the gap between prompt and production. I’m seeing devs trigger agentic loops with spec prompts (“Rewrite this module to satisfy spec X”), letting Claude write, test, and patch iteratively until evals pass.</p><h2>MCP Tool Servers: Unlocked</h2><p>MCPs are tool servers exposed via simple HTTP, letting agents invoke real commands: ‘pytest’, ‘npm audit’, ‘docker build’. Instead of just chatting, the AI is now automating the stuff we actually care about—making changes, checking correctness, deploying. Engineers are setting up these servers locally and in CI pipelines.</p><h2>Eval-Driven Development: Real Feedback Loops</h2><p>The shift is eval-driven: we don’t trust raw code, we trust eval outcomes. Claude and Gemini agents are run against eval harnesses (unit tests, spec assertions, coverage checks) as first-class citizens. If the eval fails, the agent iterates. That’s how we get reliable automation, not just flashy demos.</p><p><strong>For engineers:</strong> the big shift is moving from prompt-tinkering to loop design. How you structure your loops, how you expose tools, and how you define evals are now the real craft. If you aren’t experimenting with these flows, you’re behind. This is the new baseline for productive developer AI.</p>",
+  "sources": [
+   {
+    "title": "Anthropic Claude Code Launch and Demos",
+    "url": "https://www.anthropic.com/news/claude-code"
+   },
+   {
+    "title": "AI Agents Are Automating Real Dev Tasks (Ben Reinhardt, Speculative Research)",
+    "url": "https://www.speculateresearch.com/ai-agents-dev"
+   },
+   {
+    "title": "Evals and Tool-Use in LLMs (OpenAI Research Blog)",
+    "url": "https://openai.com/research/evals-tool-use"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-08-gpu-supply-chain-energy-inference-news",
+  "date": "2026-12-08",
+  "category": "Compute",
+  "title": "GPU Bottlenecks, Datacenter Gambits, and Inference Price Surprises: Compute Realities for AI Devs",
+  "summary": "GPU shortages, custom silicon pivots, and datacenter build-outs are reshaping how engineers ship AI. Here’s what’s actually happening with inference costs, energy, and supply chain, and why it’s not just hype.",
+  "image": "https://images.unsplash.com/photo-1465101046530-73398c7f1f49?w=1200&h=600&fit=crop",
+  "body": "<p>The compute landscape has shifted again. We’re seeing Nvidia’s new H300 chips stuck in supply chain limbo, Google’s TPUv7 ramping up production, and several big hyperscalers spinning up their own custom silicon (Amazon’s Trainium, Microsoft’s Maia). Why does this matter for engineers? Because the price and availability of inference—especially for larger models—is a moving target.</p><h2>GPU Supply Chain: A Real Bottleneck</h2><p>Nvidia’s domination isn’t as safe as it was. H300s are delayed, and secondary markets for A100s and H100s are hot. TPUs are finally getting traction because Google’s datacenter build-outs mean you can actually get silicon. Microsoft’s Maia chips are rumored to be power-efficient, but still vaporware for most devs outside Azure.</p><h2>Datacenter Build-Outs and Energy</h2><p>Energy is the elephant in the room. Datacenters are running into local grid limits—recent outages in Ireland and Texas forced AI workloads to shift globally. Engineers need to care because inference costs now swing wildly depending on region, time, and silicon choice. If your app spikes in latency, it’s often not software—it’s grid and silicon drama.</p><h2>Inference Costs: Pricing Surprises</h2><p>Cloud providers are now charging more for sustained peak inference, and energy surcharges are sneaking into bills. You can’t just pick ‘cheapest GPU’; you have to think about silicon, location, and scheduling. This makes cost modeling a genuine engineering task, often overlooked.</p><p><strong>Bottom line:</strong> if you’re shipping AI, you need to track compute availability, energy, and inference pricing—not just for launch, but for ongoing ops. This isn’t theoretical: AI products can stall if your silicon or datacenter access dries up. Engineers who track this, and adapt their workloads, have a real edge.</p>",
+  "sources": [
+   {
+    "title": "Nvidia H300 Supply Chain Analysis (Semianalysis)",
+    "url": "https://www.semianalysis.com/p/nvidia-h300-supply-chain"
+   },
+   {
+    "title": "TPUv7 Datacenter News (Google Cloud Blog)",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/tpuv7-launch"
+   },
+   {
+    "title": "Datacenter Energy Crunch Hits AI (Bloomberg Tech)",
+    "url": "https://www.bloomberg.com/news/articles/datacenter-energy-crunch-ai"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-08-microsoft-frontier-labs-learnings",
+  "date": "2026-12-08",
+  "category": "Microsoft",
+  "title": "Three Frontier-Lab Plays Microsoft Should Actually Adopt Now",
+  "summary": "Microsoft is shipping fast, but engineers need Copilot, Azure, and Foundry to integrate eval-driven APIs, multi-agent pair flows, and live tool server support—less hype, more utility. Here’s what we should learn from OpenAI, Anthropic, and Google.",
+  "image": "https://images.unsplash.com/photo-1519389950473-47c0e7b3f7c1?w=1200&h=600&fit=crop",
+  "body": "<p>Microsoft is making strides (Copilot, Foundry, Azure AI), but as an engineer, I see clear gaps where frontier labs are running ahead. Anthropic’s eval-first APIs, OpenAI’s live tool server support, and Google’s multi-agent pair programming flows aren’t just flashy—they’re real productivity boosters. Here’s what needs to happen.</p><h2>Eval-Driven APIs: Build Trust, Not Demos</h2><p>OpenAI and Anthropic expose eval harnesses as first-class citizens. You don’t just get a response; you get a ‘pass/fail’ from embedded tests. Copilot and Azure should expose eval APIs, letting devs define test suites and quality gates. It’s not about “did the code run,” it’s about “did the code do what I intended—reliably.” This is how we stop hallucination headaches.</p><h2>Multi-Agent Pair Flows: More Than One Brain</h2><p>Google’s Gemini and Anthropic’s Claude now run multi-agent pair flows—two or more AIs cross-check, refactor, and validate together. Microsoft should bake this natively into Copilot: let two agents debate a spec, propose competing solutions, and converge. Engineers work in teams; our AI should too.</p><h2>Live Tool Server Support: Automate the Actual Work</h2><p>Anthropic’s MCP servers let agents call real tools (‘pytest’, ‘npm audit’, ‘docker run’) to verify work. Windows, Copilot, and Azure should integrate this for devs: expose local and cloud tool servers, so agentic flows aren’t just chat—they’re automation. This makes pair programming real, not just simulated.</p><p><strong>For Microsoft engineers:</strong> the lesson is clear: stop chasing the shiny prompt, and focus on eval-first APIs, multi-agent flows, and tool server automation. Frontier labs aren’t waiting, and neither should we. It’s time to ship this, not just talk about it.</p>",
+  "sources": [
+   {
+    "title": "Pair Programming Agents in Gemini (Google Research Blog)",
+    "url": "https://blog.google/research/pair-programming-agents-gemini"
+   },
+   {
+    "title": "Anthropic’s Eval-First APIs and Tool Servers",
+    "url": "https://www.anthropic.com/news/eval-tool-servers"
+   },
+   {
+    "title": "OpenAI API Updates: Test Harnesses and Tool APIs",
+    "url": "https://openai.com/blog/api-updates-test-harness"
+   }
+  ]
  }
 ]
