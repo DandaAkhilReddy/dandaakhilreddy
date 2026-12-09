@@ -12472,5 +12472,74 @@
     "url": "https://www.antiquestradegazette.com/news/2023/provenance-disputes-and-fraud-in-art-and-antiques/"
    }
   ]
+ },
+ {
+  "slug": "2026-12-09-agentic-spec-loops-in-the-wild",
+  "date": "2026-12-09",
+  "category": "AI & Developers",
+  "title": "Agentic Spec Loops in the Wild: How AI Is Actually Coding in 2026",
+  "summary": "Agentic coding isn’t a research paper fantasy anymore—developers from startups to bigcos are chaining Claude 3, GPT-5, and custom eval servers into real, tight feedback loops. Here’s what the workflows look like on the ground, and why every engineer should care.",
+  "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&h=600&fit=crop",
+  "body": "<p>Let’s cut through the AI hype. The real news: agentic coding flows are landing in developer toolkits, and the gap between “AI pair programmer” and “AI junior dev” is closing fast. This isn’t just about writing a function from a prompt (that’s 2023 thinking); now it’s about getting AI to <strong>plan, act, verify, and fix</strong>—all in semi-automated cycles, with devs at the helm.</p><h2>What’s Actually Happening?</h2><p>Developers are using Claude Code and similar models as <strong>multi-step agents</strong>. You start with a spec (often written in markdown or as acceptance tests). The agent drafts code, runs targeted evals (not just unit tests, but property or integration tests), and—crucially—<strong>fixes its own mistakes</strong>. The whole loop is orchestrated by simple local MCP tool servers (think: lightweight langchain, but for workflows, not chatbots).</p><p>What’s new? <strong>Spec-driven prompting</strong> is the norm. You give LLMs structured specs, and let them plan code generation in stages. Eval-driven development means every PR has evals attached—no more “hope it runs.” And devs are chaining tools like <em>eval-runner</em> and <em>agentic-lab</em> to orchestrate flows: plan → code → test → fix → doc, all in real time.</p><h2>Why Does This Matter?</h2><p>This loop matters because it <strong>compresses iteration time</strong>. Instead of you hand-holding the AI through every build-run-debug, the agent learns from eval failures and closes the gap fast. For engineers, it’s less tedium, more leverage: you can prototype, refactor, and test at the speed of thought. The bottleneck shifts from writing code to <strong>writing clear specs and evals</strong>.</p><p>Bottom line: if you’re not already looping agents with evals and specs, you’re behind. The productivity delta is real—and the teams using these flows are shipping faster and breaking less.</p>",
+  "sources": [
+   {
+    "title": "Anthropic launches Claude 3.5 Sonnet",
+    "url": "https://www.anthropic.com/news/claude-3-5-sonnet"
+   },
+   {
+    "title": "AI Agents in Practice: The Road From Copilot to Autonomous Coding",
+    "url": "https://www.oreilly.com/radar/ai-agents-in-practice/"
+   },
+   {
+    "title": "Eval-Driven Development with LLMs",
+    "url": "https://beyondai.substack.com/p/eval-driven-development"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-09-chips-inference-cost-and-energy-wars",
+  "date": "2026-12-09",
+  "category": "Compute",
+  "title": "Chips, Inference Cost, and Energy Wars: The 2026 Compute Reality",
+  "summary": "The scramble for GPUs and AI silicon is far from over. Supply chains are tight, inference costs are volatile, and energy efficiency is the name of the game. Here’s what matters for engineers trying to ship scaled AI in 2026.",
+  "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop",
+  "body": "<p>Shipping AI at scale in 2026 is about the <strong>hard realities of chips, costs, and kilowatts</strong>. The news cycle is full of new GPU launches—NVIDIA Blackwell, AMD MI400—but the real battle is fought in datacenter contracts and power bills.</p><h2>GPUs, TPUs, or Custom?</h2><p>It’s not just about grabbing A100s or H100s anymore. Every hyperscaler (and serious startup) is rolling custom inference silicon: <strong>TPUv6, Groq LPUv2, Meta Axion</strong>. Why? Cost per token and energy per query are now existential. Engineers need to think: <em>Where does my workload actually get run, and at what marginal cost?</em> Forget abstract \"cloud\"—think silicon affinity, placement, and <strong>hardware-aware partitioning</strong>.</p><h2>Datacenters and Energy</h2><p>The biggest bottleneck isn’t chips—it’s <strong>power and cooling</strong>. Top-tier DCs in North America and Europe are oversubscribed. Grid constraints mean you might wait months for new racks. That’s why we see a surge in <em>liquid cooling retrofits</em> and <em>on-site renewables</em> (solar, even experimental small modular reactors). For engineers, this means <strong>deployments are architectural</strong>: you can’t just \"throw it on the cloud\" and expect instant scale.</p><h2>Inference Cost = Product Constraint</h2><p>Inference isn’t cheap anymore: costs swing by 4x based on silicon, region, and time of day. This hits every AI product’s margin and pricing. Practical upshot: you need <strong>cost-aware architectures</strong> (batching, quantization, model distillation) baked in up front. LLM deploys that ignore this are DOA.</p><p>The bottom line: as an engineer, you need to know your chips, your power, and your inference math—or your AI won’t make it to prod.</p>",
+  "sources": [
+   {
+    "title": "The New Arms Race for AI Chips",
+    "url": "https://www.semianalysis.com/p/the-arms-race-for-ai-chips"
+   },
+   {
+    "title": "How Much Power Does AI Really Need?",
+    "url": "https://www.datacenterdynamics.com/en/analysis/how-much-power-does-ai-need/"
+   },
+   {
+    "title": "Datacenter Gridlock: AI’s Energy Problem",
+    "url": "https://www.ft.com/content/ai-energy-gridlock"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-09-microsoft-must-go-agentic-and-eval-first",
+  "date": "2026-12-09",
+  "category": "Microsoft",
+  "title": "Microsoft Must Go Agentic and Eval-First—Or Miss the Next Wave",
+  "summary": "Frontier labs are doubling down on agentic APIs and eval-driven workflows—Microsoft needs to adopt these natively in Azure, Copilot, and GitHub. Here’s what to build, and why it matters for real engineers, not just PMs.",
+  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&h=600&fit=crop",
+  "body": "<p>Satya says Microsoft is all-in on AI. That’s great—but if Azure, Copilot, and GitHub want to stay relevant to hardcore devs, they need to <strong>embed agentic, eval-first workflows natively</strong>. Look at what OpenAI, Anthropic, and Google are shipping: APIs that let you run full <em>plan-act-verify loops</em>, not just single-shot completions.</p><h2>What Should Microsoft Actually Build?</h2><p>First, <strong>agentic execution APIs</strong>: let devs chain tasks (spec → code → eval → fix) within Copilot or directly in the Azure SDKs. Right now, gluing this together is hacky—compare that to Anthropic’s new Workflow API or Google’s Gemini Orchestrator. Next, <strong>eval servers as a service</strong>: give every GitHub repo (and Azure ML workspace) a native \"eval runner\" for LLM PRs. Not just CI for code, but for LLM outputs—tests, safety, even style. Make evals programmable and composable.</p><p>Finally, <strong>spec-driven prompting</strong> in the IDE: Copilot should let you drive by spec artifacts, not vague prompts. That means tight integration with markdown specs, test suites, and docs—so AI output is always grounded in what actually matters to the product, not just \"guess what I mean\".</p><h2>Why This Matters (For Real Devs)</h2><p>If Microsoft doesn’t move, every serious team will hack together these flows on their own, or worse, migrate to tools from Anthropic, OpenAI, or Google. Engineers want <strong>reproducible, eval-able AI flows</strong>—not magic black boxes. Ship the primitives, not just the UI. Otherwise, Microsoft risks becoming “just another platform” for AI, not the default toolchain for builders.</p>",
+  "sources": [
+   {
+    "title": "GitHub Copilot Gets Smarter With AI Workflows",
+    "url": "https://techcrunch.com/2026/11/12/github-copilot-workflows/"
+   },
+   {
+    "title": "Anthropic’s Claude Workflow API: The Next Step for Agentic AI",
+    "url": "https://www.anthropic.com/news/workflow-api"
+   },
+   {
+    "title": "Google Orchestrator: Building Multi-Stage AI Agents",
+    "url": "https://ai.googleblog.com/2026/10/orchestrator-multi-stage-ai-agents.html"
+   }
+  ]
  }
 ]
