@@ -12748,5 +12748,62 @@
     "url": "https://candid.org/explore-data/maps"
    }
   ]
+ },
+ {
+  "slug": "2026-12-12-agentic-coding-in-the-wild",
+  "date": "2026-12-12",
+  "category": "AI & Developers",
+  "title": "Agentic Coding in the Wild: Real Workflows, Real Wins, Real Headaches",
+  "summary": "Agentic coding with tools like Claude Code and loop engineering has shifted from hype to daily reality for developers. Here’s what I’m actually seeing (and wrestling with) in spec-driven, evaluation-centered workflows.",
+  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&h=600&fit=crop",
+  "body": "<p>If you’re building with AI in late 2026, chances are you aren’t just copy-pasting from ChatGPT anymore. The ground truth: agentic coding tooling is now table stakes. Claude Code, in particular, has become the default IDE for anyone doing serious prototyping—its plan→act→verify→fix loops aren’t just clever, they’re essential for writing nontrivial software at speed.</p>\n<h2>Loop Engineering and Spec-Driven Prompts</h2>\n<p>What’s blowing my mind is how devs are treating LLMs as junior devs on a leash. We hand them specs (in natural and formal language), let them plan, code, self-evaluate, and then iterate. The real discipline? Setting up robust “MCP” tool servers: isolated sandboxes where agents can run code, hit APIs, and get real feedback. If the agent chokes, the loop self-corrects—because it expects to fail, and that’s built in. The lesson: specify what you want, but design for multiple verification passes.</p>\n<h2>Eval-Driven Development, For Real</h2>\n<p>Eval-driven development is what actually makes this work. You want a new feature? The eval comes first. The agent builds to pass the eval. I’ve watched teams save days by going eval-first, and lose days when they don’t. And yes, there’s a new pain: writing good evals is now a specialized skill (your weakest engineer will bottleneck you here).</p>\n<p>Is AI pair programming dead? Not exactly—now it’s less about line-by-line, more about letting the agent own the solution, while you architect the spec and the eval. You still need a human in the loop, but the shape of the loop’s changed.</p>\n<p>Why does this matter? Because if you’re still treating LLMs as fancy autocomplete, you’re getting lapped by teams who treat them as eager, error-prone juniors—working inside robust, looped systems. The next wave of productivity is all about how you set up and manage these agentic feedback loops. Ignore that, and you’ll be left behind.</p>",
+  "sources": [
+   {
+    "title": "Anthropic's Claude Code Launches New Agentic Coding Paradigm",
+    "url": "https://www.anthropic.com/news/claude-code-launch"
+   },
+   {
+    "title": "Eval-Driven Development: The New Standard for AI Teams",
+    "url": "https://www.stackoverflow.blog/2026/10/eval-driven-development-ai"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-12-silicon-squeeze-and-ai-shipping",
+  "date": "2026-12-12",
+  "category": "Compute",
+  "title": "Silicon Squeeze: Custom Chips, Inference Costs, and What Actually Matters for AI Shipping",
+  "summary": "GPU/TPU shortages and custom silicon hype are reshaping how engineers build and deploy AI—again. Here’s why the new supply chain chaos and datacenter economics are engineering issues, not just exec ones.",
+  "image": "https://images.unsplash.com/photo-1464983953574-0892a716854b?w=1200&h=600&fit=crop",
+  "body": "<p>Forget the headlines: the real compute story isn’t just about Nvidia’s latest GPU. It’s the silicon squeeze—supply chain drama, sky-high inference bills, and a wave of new, purpose-built chips that are supposed to save us (maybe).</p>\n<h2>The Custom Silicon Wave</h2>\n<p>Every hyperscaler is now touting their own ‘AI-optimized’ silicon: Google’s TPUv7, Azure Maia, AWS Trainium2. All promise cheaper, greener inference, but here’s the rub: nothing is cross-compatible and the best models require tuning for each. For engineers, that means real portability headaches and longer onboarding for every new chip. Your infra-as-code has to get a lot smarter—fast.</p>\n<h2>Inference Costs: The New Bottleneck</h2>\n<p>Even with fancy new chips, inference costs haven’t dropped as fast as usage has spiked. We’re seeing cases where serving costs now dwarf training costs, especially for commercializable agents and code-gen workloads. Teams are pushing quantization, distillation, even model sharding just to keep the lights on. And don’t forget: energy costs are biting hard, especially in regions with spiky renewables supply (I’m seeing teams re-architect to burst during grid surplus, pause otherwise).</p>\n<h2>Supply Chain Chaos</h2>\n<p>2026 is still battered by supply chain aftershocks. Lead times are months, not weeks. If you aren’t factoring chip availability into your delivery estimates, you will miss deadlines. For me, the lesson is clear: as engineers, we now need to care about hardware abstraction, multi-backend support, and ops flexibility like never before. The edge you get from a slick model can vanish if you can’t ship it at scale and cost.</p>\n<p>Bottom line: compute realities aren’t just a procurement headache—they’re core to your engineering velocity and business survival. Ignore them at your peril.</p>",
+  "sources": [
+   {
+    "title": "Custom Silicon Arms Race: What It Means for AI Workloads",
+    "url": "https://www.nextplatform.com/2026/11/custom-silicon-ai"
+   },
+   {
+    "title": "Datacenter Costs Soar as AI Inference Demand Outpaces Supply",
+    "url": "https://www.theregister.com/2026/10/ai-inference-datacenter-costs/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-12-microsoft-must-go-open-tool-loop",
+  "date": "2026-12-12",
+  "category": "Microsoft",
+  "title": "Microsoft Needs Open Tool Loops, Not Walled Gardens—What to Learn from Anthropic and Google",
+  "summary": "Microsoft’s closed Copilot and Foundry loops risk falling behind Anthropic and Google’s open, pluggable agent tool architectures. Here’s why engineers need true open APIs and eval hooks—yesterday.",
+  "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop",
+  "body": "<p>Let’s cut to it: Microsoft’s Copilot and Foundry offerings are powerful, but the closed-loop design is bottlenecking engineering speed. While Anthropic’s Claude and Google’s Gemini agents let you wire up arbitrary tool servers, run custom evals, and own the whole feedback loop, Copilot’s APIs are still too opaque.</p>\n<h2>Open Tool Servers: Why They Matter</h2>\n<p>Anthropic and Google both get it: serious teams want to bring their own agent tools, test harnesses, and eval frameworks. Their APIs let you register external tool endpoints, spin up isolated sandboxes, and route agent plans through custom code. Microsoft’s Copilot ecosystem? Way too locked down—if you want to plug in your own agentic workflow, you usually end up fighting the platform.</p>\n<h2>Eval Hooks and Loop Transparency</h2>\n<p>Anthropic’s native support for user-written evals and plan-act loops lets engineers directly verify and steer agent outputs. Google’s Gemini suite exposes similar hooks. With Copilot, eval and verification are mostly black boxes—meaning you can’t close the loop on risky features, nor guarantee compliance and reproducibility. For shipping anything beyond toy projects, this is a dealbreaker.</p>\n<p>Why does this matter? Engineering velocity depends on how well you can tune the feedback loop, automate evals, and bring your own tools. If Microsoft doesn’t unlock Copilot’s agentic APIs and expose full loop control—fast—they’ll lose the hardcore devs to platforms that do.</p>\n<p>The ask: Open up the tool server API. Expose eval/verify hooks. Let us run our own agent loops. If Anthropic and Google can do it, so can we. Engineers—inside and outside Microsoft—won’t wait forever.</p>",
+  "sources": [
+   {
+    "title": "Anthropic Launches Open MCP Tool Server API",
+    "url": "https://www.anthropic.com/blog/open-tool-server-api"
+   },
+   {
+    "title": "Why Agent APIs Are the Next Big Platform Battleground",
+    "url": "https://www.protocol.com/2026/12/open-agent-apis"
+   }
+  ]
  }
 ]
