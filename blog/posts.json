@@ -12828,5 +12828,74 @@
     "url": "https://www.dsireusa.org/"
    }
   ]
+ },
+ {
+  "slug": "2026-12-13-agentic-loops-spec-prompts-ai-pair",
+  "date": "2026-12-13",
+  "category": "AI & Developers",
+  "title": "Agentic Loops and Spec Prompts: The New Normal for Everyday Coding",
+  "summary": "AI news is dominated by the rise of agentic coding—engineers are now using Claude Code, eval-driven loops, and spec prompts to ship production features. Here’s how these workflows *actually* look in practice, and why they’re changing engineering for good.",
+  "image": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=1200&h=600&fit=crop",
+  "body": "<p>If you think AI coding is just autocomplete and code suggestions, you’re missing the plot. The real shift is agentic coding—where models like Claude Code (Anthropic’s dev-focused agent) run a tight plan→act→verify→fix loop, often with explicit tool calls and built-in evals. Engineers aren’t just getting “help”—they’re orchestrating machines that can actually reason through a spec, try things, verify, and fix.</p><h2>Loop Engineering: Why It’s the Only Way to Ship</h2><p>Every day, I see devs running multi-step loops: they feed a prompt that includes a test spec, trigger an agentic tool (Claude or GPT-4o), and watch as it plans code, implements, runs partial tests, reports gaps, then iterates. The loop isn’t a gimmick. Why? Because it catches the subtle edge cases that static LLM code rarely does. Agentic loops mean fewer “it works in dev but explodes in prod” moments.</p><h2>Spec-Driven Prompting: No More Guessing Requirements</h2><p>Spec-driven prompting is finally mainstream. Instead of vague “build a login page” prompts, we’re feeding agents full API contracts, user stories, and acceptance criteria. The result: code that aligns with the actual business logic, not the hallucinated intent of a generic LLM. This is huge for reducing miscommunication and rework.</p><h2>MCP Tool Servers & Eval-First Dev</h2><p>Most teams I know are running MCP (Model-Controlled-Process) tool servers—basically routers that let agents call tools (linters, test runners, infra scripts) as part of their loop. Eval-driven development takes this further: agents don’t just write code, they run evals against real datasets, report failures, and auto-fix. AI pair programming isn’t about “suggestions”—it’s about collaborative loops where the agent is a true code partner.</p><strong>Why It Matters:</strong><p>If you’re not running agentic loops, you’re missing systematic quality, speed, and the confidence to ship complex features with a single engineer (plus a tireless agent). This isn’t hype—it’s how features actually land in prod in 2026. Ignore at your own risk.</p>",
+  "sources": [
+   {
+    "title": "Anthropic Claude Code Launch",
+    "url": "https://www.anthropic.com/news/claude-code-announcement"
+   },
+   {
+    "title": "AI Pair Programming in Production",
+    "url": "https://www.thoughtworks.com/insights/blog/ai-pair-programming-real-world-use"
+   },
+   {
+    "title": "Spec-Driven Prompting: The New Standard",
+    "url": "https://www.practicalai.dev/posts/spec-driven-prompts"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-13-gpu-supply-inference-cost-energy-wars",
+  "date": "2026-12-13",
+  "category": "Compute",
+  "title": "GPU Shortages, Inference Costs, and the Energy Reality for AI Teams",
+  "summary": "GPUs and custom silicon are in tighter supply than ever, driving up inference costs and creating new energy headaches. Engineers shipping AI must grasp the supply chain squeeze—and rethink how and where they deploy models.",
+  "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop",
+  "body": "<p>The compute news isn’t just about new chips dropping—it’s about whether you can actually get them, and what they cost to run at scale. Nvidia’s H200s and Google’s Axion TPUs are booked months out, especially as frontier labs and cloud giants gobble up inventory for mega-train and inference workloads.</p><h2>Inference Cost: The Real Bottleneck</h2><p>For engineers, it’s not training that bites—it’s inference. The price per million tokens is creeping up as supply gets squeezed. When you ship an AI-powered feature, you’re now looking at a fluctuating cost curve, not a fixed price menu. Why does this matter? Because product margins and user experience are tightly coupled to how fast and cheap your inference runs. Slow, expensive inference means unhappy users and features that get quietly retired.</p><h2>Energy & Datacenter Build-Outs</h2><p>Datacenter build-outs are booming, but so is the energy bill. Chips are power-hungry, and more regions (Europe, East Asia) are seeing grid stress. Engineers need to factor in energy efficiency when choosing models—sometimes smaller, quantized models are better for local deployment due to lower power requirements.</p><h2>What Engineers Should Do</h2><p>If you’re shipping AI, you need to track chip supply and model inference costs like a hawk. Don’t just wait for your cloud provider to “scale for you”—ask for real-time cost and availability info. Architect your features to degrade gracefully if inference slows or spikes in cost. And yes, learn to deploy on smaller silicon when possible—sometimes the best feature is one that works at the edge, not just in the cloud.</p><strong>Bottom Line:</strong><p>The silicon squeeze isn’t about hype—it’s about whether your AI features can ship reliably, cheaply, and sustainably. Don’t be caught off guard.</p>",
+  "sources": [
+   {
+    "title": "Nvidia H200 GPU Availability",
+    "url": "https://www.semianalysis.com/p/nvidia-h200-supply-chain-analysis"
+   },
+   {
+    "title": "Google Axion Custom TPU Launch",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-google-axion-tpu"
+   },
+   {
+    "title": "Datacenter Energy Crunch",
+    "url": "https://www.datacenterdynamics.com/en/news/datacenter-energy-demand-2026/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-13-microsoft-open-spec-eval-agentic",
+  "date": "2026-12-13",
+  "category": "Microsoft",
+  "title": "What Microsoft Should Learn Next: Open Spec Loops and Eval-Driven Agentics",
+  "summary": "Microsoft’s Copilot and Azure AI are solid, but frontier labs are racing ahead with open agentic APIs, spec-driven tools, and self-eval loops. Here’s what Redmond should steal—and why engineers need it now.",
+  "image": "https://images.unsplash.com/photo-1461749280684-dccba051f5c6?w=1200&h=600&fit=crop",
+  "body": "<p>Microsoft has made big strides: Copilot everywhere, Azure’s AI toolkits, and GitHub Actions for agentic workflows. But Anthropic, OpenAI, and Google are pushing a new paradigm—open agentic APIs where models run multi-step loops, call tools, and self-eval against explicit specs.</p><h2>Open Spec Loops: No More Black-Box Prompts</h2><p>Frontier labs are letting devs feed full specs (API contracts, acceptance test suites) directly into their agentic APIs. The agent then runs plan→act→verify→fix loops with full transparency. Microsoft’s tool interfaces are still a bit walled-garden; Copilot plugins work, but don’t expose the raw loop or let devs inject validation specs on the fly.</p><h2>Eval-Driven Agentics: No More “Suggest and Pray”</h2><p>The best new workflows let agents self-evaluate: after generating code, they run test cases, report gaps, and auto-fix. Azure AI does have eval features, but they’re still not as easy to wire up with the actual business logic as, say, Anthropic’s Claude Code APIs. Engineers want to see eval results, not just code suggestions—and to customize these evals for their domain.</p><h2>What Microsoft Should Do</h2><p>If Microsoft wants to stay ahead, it should: (1) open up Copilot and Azure APIs to accept full specs and expose the agentic loop’s internals; (2) make eval-driven workflows first-class, so agents self-test and report before humans review; (3) let engineers inject custom tools and validation logic with minimal friction. Why? Because this is how real features ship now—engineers don’t want black-box magic, they want controlled, testable agentics.</p><strong>Takeaway:</strong><p>Engineers need open loops, not walled gardens. Microsoft must adapt, or risk losing developer mindshare to more transparent, self-testing agentics.</p>",
+  "sources": [
+   {
+    "title": "Anthropic Claude Code API Docs",
+    "url": "https://docs.anthropic.com/claude-code"
+   },
+   {
+    "title": "Azure AI Toolkits Overview",
+    "url": "https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/azure-ai/"
+   },
+   {
+    "title": "OpenAI Agentic API Launch",
+    "url": "https://openai.com/blog/agentic-api-release"
+   }
+  ]
  }
 ]
