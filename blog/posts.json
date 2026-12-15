@@ -13012,5 +13012,74 @@
     "url": "https://www.boundless.com/blog/employment-based-green-cards-us-costs/"
    }
   ]
+ },
+ {
+  "slug": "2026-12-15-clause-loops-spec-prompts-eval-dev-ai-workflows",
+  "date": "2026-12-15",
+  "category": "AI & Developers",
+  "title": "Clause, Loops, Specs, Evals: How AI Workflows Actually Look in 2026",
+  "summary": "AI dev workflows are now dominated by agentic coding with powerful models like Claude, closed-loop engineering, and eval-driven iteration. Here’s what’s working for engineers—and where the headaches remain.",
+  "image": "https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=1200&h=600&fit=crop",
+  "body": "<p><strong>If you’re writing code with AI in 2026, you’re probably doing it with a loop, not just a prompt.</strong> The headline from this week’s AI news is Claude 4.5’s all-in-one agentic coding stack finally hitting open beta, but honestly, it just formalizes what engineers have been quietly hacking: plan→act→verify→fix loops, wired up to their own tools and test suites.</p><h2>Agentic Coding Is Real—And Useful (But Not Magic)</h2><p>Using Claude Code, I watched a Python web backend spec get auto-broken into implementation plans, then passed through a loop: code generated, tests run, failures fixed. This isn’t hands-free automation; I still step in for ambiguous logic or gnarly edge cases. <strong>But the time-to-first-draft is minutes, not hours.</strong> Spec-driven prompting is the backbone—clear, machine-readable specs yield much more reliable results than chatty, open-ended prompts. Engineers are writing YAML spec files as their new API contract, then watching the agent chew through with impressive fidelity.</p><h2>MCP Tool Servers: Your AI’s Swiss Army Knife</h2><p>Another practical trend is the rise of MCP (Multi-Context Protocol) tool servers. Instead of stuffing tools into the LLM context window, devs wire up a local server (think Flask or FastAPI) exposing custom API endpoints. The agent calls out for file I/O, HTTP fetch, or database queries—meaning it’s not boxed in by the LLM’s native toolset. This flexibility matters: it lets you run agents against real infrastructure, not just toy tasks.</p><h2>Eval-Driven Development: Trust, But Verify</h2><p>Finally, eval-driven development is everywhere. I see teams writing custom eval scripts (Python, JS, even bash) that run after every agentic code attempt, flagging regressions or hallucinations. <strong>This is critical—AI codegen is probabilistic, so you need a second, deterministic judge.</strong></p><p>The bottom line: modern AI coding is looping, spec-first, and eval-obsessed. It’s not a replacement for engineering skill—but it’s a serious force multiplier if you wield it right.</p>",
+  "sources": [
+   {
+    "title": "Anthropic: Introducing Claude 4.5",
+    "url": "https://www.anthropic.com/news/claude-4-5"
+   },
+   {
+    "title": "Ben Kuhn: How to use LLMs better",
+    "url": "https://www.benkuhn.net/llms/"
+   },
+   {
+    "title": "Simon Willison: LLM tool use in the wild",
+    "url": "https://simonwillison.net/2026/dec/claude-code-beta/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-15-nvidia-cuda-alternatives-costs-supply-reality",
+  "date": "2026-12-15",
+  "category": "Compute",
+  "title": "Beyond CUDA: The Compute Crunch and What It Means for Engineers",
+  "summary": "GPU demand keeps outpacing supply—even as Nvidia faces new competition and custom silicon goes mainstream. Here’s what engineers actually need to know about cost, availability, and the future of deploying AI.",
+  "image": "https://images.unsplash.com/photo-1464983953574-0892a716854b?w=1200&h=600&fit=crop",
+  "body": "<p><strong>This week in compute: Nvidia’s quarterly report shows record GPU demand, but it’s not just green logos anymore.</strong> Between Google’s Axion chips, Amazon’s Trainium2, and the new wave of open-source CUDA alternatives (hello, ROCm3 and OneAPI actually getting traction), the AI chip landscape is finally diversifying. But for engineers, the real questions remain: can you actually get chips, and what will it cost to ship your product?</p><h2>GPUs Are Still Bottlenecked—And It’s Getting Political</h2><p>Even with the glitzy custom silicon, most inference and training still happens on Nvidia A100/H100/H200s. Supply is patchy: <strong>the big clouds are hoarding, and startups are fighting for scraps</strong>. US export controls just tightened again on high-end silicon to China and the Middle East, meaning even more of a squeeze. If you’re shipping a new model, this means unpredictable wait times and spiky pricing—unless you’re friends with your cloud provider’s sales team.</p><h2>Inference Cost: Still the Only Metric That Matters</h2><p>Energy is the new villain. Every engineer I know is now thinking in terms of tokens per watt, not just milliseconds per token. If your model runs 10x cheaper on a trimmed-down Llama variant on Trainium2 or an AMD Instinct, that’s a huge edge—if you’re not locked to CUDA. <strong>This is why moving to open inference frameworks (vLLM, ROCm3, OneAPI) matters: portability means bargaining power.</strong></p><h2>What to Do as an Engineer?</h2><p>You can’t control geopolitics or wafer fabs. But you can architect for flexibility: write your serving code against standard APIs, bake in support for multiple runtimes, and always request cost breakdowns from your infra team. Hardware is now a core part of your software stack’s risk profile. Don’t pretend otherwise.</p>",
+  "sources": [
+   {
+    "title": "Nvidia Q4 2026 Earnings",
+    "url": "https://www.nvidia.com/en-us/about-nvidia/investor-relations/"
+   },
+   {
+    "title": "Google Axion Custom Silicon",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-axion"
+   },
+   {
+    "title": "The Information: GPU Shortages Persist",
+    "url": "https://www.theinformation.com/articles/gpu-shortages-2026"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-15-azure-copilot-open-specs-tool-evals",
+  "date": "2026-12-15",
+  "category": "Microsoft",
+  "title": "Azure, Copilot, and the Case for Open Specs and Toolable Evals",
+  "summary": "Microsoft’s AI platforms are powerful, but too closed. Engineers need open spec interfaces and eval hooks—here’s what Microsoft should take from Anthropic and Google.",
+  "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop",
+  "body": "<p>Microsoft has made Copilot and Azure the default AI stack for millions, but the platforms are still too much of a black box for serious engineering. <strong>If you’re building agentic workflows, you want two things: open spec interfaces and programmable evals. Right now, Azure OpenAI and Copilot Studio don’t offer enough of either.</strong></p><h2>What Anthropic and Google Get Right</h2><p>Anthropic’s Claude 4.5 lets you define explicit, machine-readable task specs—YAML or JSON structures that serve as the agent’s north star. Google’s Vertex AI has pluggable eval harnesses that let you run your own tests after every LLM action. Both of these features let engineers trust, verify, and iterate—no more ‘guess what the model just did’ mystery.</p><h2>The Problem with Microsoft’s Current Approach</h2><p>Today, Copilot and Azure AI use proprietary hooks and closed toolchains. You can barely inject your own tool servers, and running custom evals means hacking together Azure Functions or wiring up extra CI jobs. <strong>This slows down real-world workflows and puts Microsoft at risk of losing power users to more open competitors.</strong></p><h2>What Microsoft Needs to Do Now</h2><p>First, Azure should ship a standardized, open spec schema for all agentic and Copilot tasks—let engineers define APIs and expectations in JSON/YAML, not a magic GUI. Second, every LLM workflow should allow user-supplied eval scripts, with proper logging and override support. <strong>These aren’t ‘nice to haves’; they’re table stakes for credible AI engineering at scale.</strong></p><p>If Microsoft wants to stay ahead, it can’t just chase model quality—it must open up the platform’s plumbing, or risk losing the engineers who matter most.</p>",
+  "sources": [
+   {
+    "title": "Anthropic Claude 4.5 API Docs",
+    "url": "https://docs.anthropic.com/claude/reference/overview"
+   },
+   {
+    "title": "Google: Vertex AI Extensions and Eval",
+    "url": "https://cloud.google.com/vertex-ai/docs/evaluation/overview"
+   },
+   {
+    "title": "Microsoft: Copilot Studio Roadmap",
+    "url": "https://learn.microsoft.com/en-us/copilot-studio/roadmap"
+   }
+  ]
  }
 ]
