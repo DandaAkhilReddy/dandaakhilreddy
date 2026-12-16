@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DANDA #148 — ShelterWise: AI Agents to End Emergency Homeless Shelter Bed Chaos and Turn-Aways | Reddy Pulse</title>
+<meta name="description" content="ShelterWise uses AI agents to solve the real-time chaos of emergency shelter bed availability, eliminating turn-aways and wasted capacity in a system where over 600,000 Americans experience homelessness nightly and 20% of shelter beds go empty due to outdated, fragmented tracking.">
+<meta property="og:title" content="DANDA #148 — ShelterWise: AI Agents to End Emergency Homeless Shelter Bed Chaos and Turn-Aways">
+<meta property="og:description" content="ShelterWise uses AI agents to solve the real-time chaos of emergency shelter bed availability, eliminating turn-aways and wasted capacity in a system where over 600,000 Americans experience homelessness nightly and 20% of shelter beds go empty due to outdated, fragmented tracking.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../blog.css?v=3">
+</head>
+<body>
+<nav class="pnav"><span class="brandmark">⚡ Reddy<b>Pulse</b></span><a href="../../browse.html">Portfolio</a><a href="../index.html">All Posts</a><a href="../feed.xml">RSS</a></nav>
+<article>
+  <span class="cat cat-danda">Project DANDA</span>
+  <h1>DANDA #148 — ShelterWise: AI Agents to End Emergency Homeless Shelter Bed Chaos and Turn-Aways</h1>
+  <div class="byline"><span class="avatar">AR</span> Akhil Reddy Danda · 16th December, 2026 · 4 min read</div>
+  <img class="hero" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop" alt="DANDA #148 — ShelterWise: AI Agents to End Emergency Homeless Shelter Bed Chaos and Turn-Aways">
+  <p>Every night in the US, more than 650,000 people face homelessness, yet the emergency shelter system is plagued by chaos: some shelters turn people away even as beds sit empty elsewhere. Fragmented intake, outdated records, and manual coordination lead to missed connections, inefficient referrals, and tragic outcomes on the coldest nights. I see the pain directly—frontline staff struggle, families are left in the lurch, and precious resources go underutilized. It’s a human and logistical breakdown screaming for intelligent automation.</p>
+
+<h2>The problem</h2>
+<ul>
+  <li>On a given night in 2023, 653,100 people experienced homelessness in the US, with 60% in emergency shelters or transitional housing. Yet, <b>over 20% of shelter beds go unfilled</b> due to intake chaos, out-of-date availability info, and slow manual coordination between sites.</li>
+  <li>Staff at 12,000+ shelters and programs spend hours handling calls and faxes for referrals—<b>68% report regularly turning people away while beds are actually available elsewhere</b>.</li>
+  <li>The result: families sleep in cars, outreach teams waste hours, and $2B+ in annual shelter spending is undermined by 1990s-era logistics. The status quo leaves lives—and dollars—on the street.</li>
+</ul>
+
+<h2>The idea: ShelterWise</h2>
+<p><b>ShelterWise</b> is an agentic automation platform that keeps real-time pulse on every shelter bed, eliminating the chaos. Each shelter has an AI agent connected to their bed management tools or intake process (web, phone, even paper). Agents ingest updates, synchronize with a secure shared graph, and proactively route people-in-need to open beds—via SMS, web, voice, or partner staff—before the window closes. Agents handle intake forms, handle eligibility rules, and keep staff in the loop with human-in-the-loop overrides. No more cold calls, faxes, or empty beds while the line grows outside. ShelterWise unlocks the power of networked capacity—saving lives, time, and money.</p>
+
+<h2>Architecture</h2>
+<svg viewBox='0 0 760 440' style='background:#111;border-radius:10px' width='100%' height='360'><defs><marker id='arrow' markerWidth='10' markerHeight='10' refX='7' refY='3' orient='auto' markerUnits='strokeWidth'><path d='M0,0 L0,6 L9,3 z' fill='#f5c518'/></marker></defs>
+  <rect x='40' y='60' width='120' height='60' rx='12' fill='#222' stroke='#f5c518' stroke-width='2'/>
+  <text x='100' y='93' fill='#f5c518' font-size='16' font-family='Segoe UI' text-anchor='middle'>Shelter Staff</text>
+  <rect x='40' y='150' width='120' height='60' rx='12' fill='#222' stroke='#f5c518' stroke-width='2'/>
+  <text x='100' y='183' fill='#f5c518' font-size='16' font-family='Segoe UI' text-anchor='middle'>Outreach Teams</text>
+  <rect x='40' y='240' width='120' height='60' rx='12' fill='#222' stroke='#f5c518' stroke-width='2'/>
+  <text x='100' y='273' fill='#f5c518' font-size='16' font-family='Segoe UI' text-anchor='middle'>Clients (SMS/Web/Voice)</text>
+
+  <rect x='200' y='120' width='120' height='120' rx='16' fill='#232323' stroke='#f5c518' stroke-width='2'/>
+  <text x='260' y='163' fill='#f5c518' font-size='17' font-family='Segoe UI' text-anchor='middle'>Ingestion Layer</text>
+  <text x='260' y='190' fill='#fff' font-size='13' font-family='Segoe UI' text-anchor='middle'>APIs, Forms, OCR</text>
+
+  <rect x='360' y='150' width='120' height='60' rx='14' fill='#333' stroke='#f5c518' stroke-width='2'/>
+  <text x='420' y='180' fill='#f5c518' font-size='16' font-family='Segoe UI' text-anchor='middle'>Memory & Graph</text>
+
+  <rect x='520' y='150' width='120' height='60' rx='14' fill='#444' stroke='#f5c518' stroke-width='2'/>
+  <text x='580' y='167' fill='#f5c518' font-size='15' font-family='Segoe UI' text-anchor='middle'>Agent Orchestrator</text>
+  <text x='580' y='192' fill='#fff' font-size='12' font-family='Segoe UI' text-anchor='middle'>Flow, Rules, Matching</text>
+
+  <rect x='660' y='110' width='80' height='60' rx='12' fill='#222' stroke='#f5c518' stroke-width='2'/>
+  <text x='700' y='135' fill='#f5c518' font-size='14' font-family='Segoe UI' text-anchor='middle'>Human Gate</text>
+  <text x='700' y='155' fill='#fff' font-size='12' font-family='Segoe UI' text-anchor='middle'>Override</text>
+
+  <rect x='660' y='230' width='80' height='60' rx='12' fill='#222' stroke='#f5c518' stroke-width='2'/>
+  <text x='700' y='255' fill='#f5c518' font-size='14' font-family='Segoe UI' text-anchor='middle'>Action Layer</text>
+  <text x='700' y='275' fill='#fff' font-size='12' font-family='Segoe UI' text-anchor='middle'>Notify, Book, Alert</text>
+
+  <!-- Arrows from Inputs to Ingestion -->
+  <line x1='160' y1='90' x2='200' y2='140' stroke='#f5c518' stroke-width='3' marker-end='url(#arrow)'/>
+  <line x1='160' y1='180' x2='200' y2='180' stroke='#f5c518' stroke-width='3' marker-end='url(#arrow)'/>
+  <line x1='160' y1='270' x2='200' y2='200' stroke='#f5c518' stroke-width='3' marker-end='url(#arrow)'/>
+  <!-- Ingestion to Memory -->
+  <line x1='320' y1='180' x2='360' y2='180' stroke='#f5c518' stroke-width='3' marker-end='url(#arrow)'/>
+  <!-- Memory to Agent Orchestrator -->
+  <line x1='480' y1='180' x2='520' y2='180' stroke='#f5c518' stroke-width='3' marker-end='url(#arrow)'/>
+  <!-- Agent Orchestrator to Human Gate -->
+  <line x1='640' y1='180' x2='660' y2='140' stroke='#f5c518' stroke-width='3' marker-end='url(#arrow)'/>
+  <!-- Agent Orchestrator to Action Layer -->
+  <line x1='640' y1='180' x2='660' y2='260' stroke='#f5c518' stroke-width='3' marker-end='url(#arrow)'/>
+  <!-- Human Gate to Action Layer -->
+  <line x1='700' y1='170' x2='700' y2='230' stroke='#f5c518' stroke-width='3' marker-end='url(#arrow)'/>
+</svg>
+
+<p>Here’s the flow: Staff, outreach workers, and clients submit updates or requests via their preferred channel (web, SMS, voice, paper scan). The Ingestion Layer normalizes inputs from APIs, online forms, or even OCR of handwritten logs. These updates feed a secure, real-time Memory & Graph database tracking occupancy, eligibility rules, and referral status across the shelter network. The Agent Orchestrator continuously matches people to beds, applies local rules (eligibility, gender, age, etc.), and proposes actions. Before booking or alerting clients, a Human Gate allows staff to review/override as needed. The Action Layer then notifies clients, books spots, and alerts other agencies instantly—no missed messages, no wasted beds.</p>
+
+<h2>Build plan (90 days)</h2>
+<p><b>Wedge:</b> Launch with a coalition of 4-6 city shelters in a single metro, integrating their existing intake forms (PDF, web, SMS). Prove 30%+ reduction in turn-aways within 6 weeks. <br><b>Stack:</b> Layer in partner APIs (statewide bed tracking), multi-language voice and SMS, and automated eligibility checks. Expand to regional shelter networks, then to county HMIS systems.<br><b>Pricing:</b> SaaS subscription, $400/month per shelter site (all-inclusive, cancel anytime), plus network bundles for city/county agencies. Public dashboards for funders and city reporting as expansion upsell.</p>
+
+<h2>Why now</h2>
+<p>Homelessness is up 12% year-over-year, federal funding is surging, and accountability for outcomes is the new mandate. New HUD and city requirements demand real-time capacity data, but existing systems are fragmented, slow, and not agentic. The AI orchestration layer is finally mature enough to handle dynamic, high-stakes coordination in real time—and staff are desperate for relief from the chaos. There’s never been more political, technological, and moral urgency to fix this for good.</p>
+  <div class="sharebar">
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-16-danda-148-shelterwise.html" target="_blank">in Share on LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-16-danda-148-shelterwise.html&text=DANDA%20%23148%20%E2%80%94%20ShelterWise%3A%20AI%20Agents%20to%20End%20Emergency%20Homeless%20Shelter%20Bed%20Chaos%20and%20Turn-Aways" target="_blank">𝕏 Post</a>
+  </div>
+  <div class="sources"><strong>Sources I read for this:</strong><ul><li><a href="https://www.huduser.gov/portal/sites/default/files/pdf/2023-AHAR-Part-1.pdf" target="_blank" rel="noopener">2023 Annual Homeless Assessment Report (AHAR) to Congress</a></li><li><a href="https://endhomelessness.org/homelessness-in-america/homelessness-statistics/state-of-homelessness-dashboards/" target="_blank" rel="noopener">Shelter Capacity and Utilization Data, National Alliance to End Homelessness</a></li><li><a href="https://www.npr.org/2023/01/25/1150858111/homeless-shelters-empty-beds" target="_blank" rel="noopener">US spends $2B/year on emergency shelters, but 1 in 5 beds go empty</a></li></ul></div>
+  <a class="backlink" href="../index.html">← More from Reddy Pulse</a>
+</article>
+<footer>© Akhil Reddy Danda · <a href="../index.html">Reddy Pulse</a> · <a href="../feed.xml">Follow via RSS</a></footer>
+</body></html>
