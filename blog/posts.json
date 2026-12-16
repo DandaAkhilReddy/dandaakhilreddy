@@ -13104,5 +13104,74 @@
     "url": "https://www.courts.ca.gov/languageaccess.htm"
    }
   ]
+ },
+ {
+  "slug": "2026-12-16-agentic-coding-eval-loops-claude",
+  "date": "2026-12-16",
+  "category": "AI & Developers",
+  "title": "Agentic Coding and Eval Loops: What’s Actually Sticking in 2026",
+  "summary": "Agentic AI coding isn’t hype anymore—it’s table stakes. Let’s unpack how devs are chaining Claude Code, spec-driven prompting, and eval loops to ship real software, fast.",
+  "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&h=600&fit=crop",
+  "body": "<p><strong>Agentic coding</strong> with tools like Claude Code has quietly become the backbone of modern software teams. I’m seeing shops move past 'one-shot GPT' and into persistent, plan-act-verify-fix loops. It’s not just 'ask the AI for code'—it’s spinning up an agent, giving it a spec, and watching it design, implement, test, and even self-correct in cycles.</p><h2>Spec-Driven Prompting is the Real Leverage</h2><p>If you’re still hand-crafting prompts, you’re missing the meta: teams are feeding models full API contracts, user stories, and test suites up front. The AI iterates, running its own evals (pytest, typechecks, or even custom eval APIs), then adjusts its output without human babysitting. This boosts quality—and more importantly, it slashes the mental overhead of context switching.</p><h2>MCPs and Eval Servers: Not Just for BigCos</h2><p>Multi-Component Process (MCP) tool servers and internal eval APIs aren’t just research toys. Small startups are wiring Claude to tool servers (think: custom linters, domain checkers) and looping outputs through eval daemons. Why? Because prompt+eval means fast iteration and fewer regressions. You spot the real bugs before they hit prod, and your AI learns to fix its own messes.</p><h2>Actual Pair-Programming, Not Just Tab Completion</h2><p>The biggest shift: devs now treat AI as a persistent coding partner, not a code suggester. You define the spec, the AI proposes a plan, writes code, runs self-checks, and flags edge cases. Humans intervene less, review more, and spend energy on architecture or tricky business logic, not boilerplate. This is the closest we’ve come to real AI pair-programming.</p><p><strong>Why it matters:</strong> Engineers who invest in eval-driven loops and spec-first prompts are shipping faster, with fewer bugs and less burnout. You don’t have to wait for the next big LLM—just wire up the loops and let the agents grind out the 80%.</p>",
+  "sources": [
+   {
+    "title": "Anthropic’s Claude Now Supports Code Loops",
+    "url": "https://www.anthropic.com/news/claude-code-loops"
+   },
+   {
+    "title": "Eval-Driven Development: The AI Engineering Shift",
+    "url": "https://www.latent.space/p/eval-driven-development"
+   },
+   {
+    "title": "AI Agents in Software: What Works",
+    "url": "https://www.benjamin.com/post/ai-agents-in-software"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-16-datacenter-expansion-inference-costs",
+  "date": "2026-12-16",
+  "category": "Compute",
+  "title": "Datacenter Buildouts, Inference Price Drops, and What We’re Still Missing",
+  "summary": "GPU and custom silicon news is everywhere, but the real story is the mix of falling inference costs and the hidden gaps in datacenter expansion. Here’s what matters for shipping AI in late 2026.",
+  "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop",
+  "body": "<p>Yes, NVIDIA’s Blackwell line is shipping at scale, and Google/TPU v6 racks are showing up in big AI clouds. But <strong>the key change for engineers</strong> isn’t the raw FLOPS—it’s the continued freefall in inference pricing, especially for small and mid-sized LLMs. This finally means you can afford to run eval loops, agentic chains, and large-batch inference without rerouting your roadmap around GPU bills.</p><h2>Custom Silicon = Power Gains, But Watch The Supply Chain</h2><p>Startups and even some enterprises are jumping onto custom inference ASICs. If you’re deploying models in prod, you can’t ignore the power/latency tradeoffs these chips offer. But the <strong>supply chain</strong> is still brittle: TSMC’s latest node shortages and shipping delays from substrate suppliers mean you can’t always get the hardware your spreadsheet promised. This hits hardest if you’re scaling up a new infra stack rather than piggybacking on Azure or GCP.</p><h2>Datacenter Buildout ≠ Infinite Compute</h2><p>It feels like every week, a hyperscaler announces a new datacenter. But energy (and cooling) is bottlenecking expansion in the US and Europe. Realistically, engineers need to plan for sudden capacity crunches or region-specific slowdowns. If you’re shipping latency-sensitive AI, you’d better have fallback plans: model quantization, on-device inference, or even old-school caching.</p><h2>Why it matters:</h2><p>The compute story is now about <strong>cost predictability and resilience, not just raw power</strong>. Engineers who build with portable, efficient models—and who learn to abstract away from the specifics of today’s silicon—will move faster and pay less when (not if) the next supply squeeze hits.</p>",
+  "sources": [
+   {
+    "title": "Nvidia Blackwell GPUs Ramp Up",
+    "url": "https://www.tomshardware.com/news/nvidia-blackwell-deployments"
+   },
+   {
+    "title": "Data Centers Face New Energy Limits",
+    "url": "https://www.datacenterdynamics.com/en/analysis/energy-scarcity-data-center-growth/"
+   },
+   {
+    "title": "Startups Bet on Custom AI Silicon",
+    "url": "https://www.semianalysis.com/p/ai-silicon-startups-2026"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-16-microsoft-openai-anthropic-lessons",
+  "date": "2026-12-16",
+  "category": "Microsoft",
+  "title": "What Microsoft Should Steal Next: Real Eval APIs, Agent Loops, and Open Specs",
+  "summary": "Microsoft’s AI stack is powerful, but it’s falling behind in open evaluation and agentic loop tooling. Here’s what the Redmond crew should borrow from the latest OpenAI and Anthropic playbooks.",
+  "image": "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?w=1200&h=600&fit=crop",
+  "body": "<p>Azure and Copilot are everywhere, but as an engineer using both Microsoft and frontier lab tools, I’ll say it: <strong>Anthropic and even OpenAI are outpacing Redmond in open, composable eval APIs and agentic coding loops.</strong> Claude’s new agent server lets you wire up custom evals for any code, doc, or workflow—no black-box gating. OpenAI’s plugin and eval frameworks, as clunky as they are, set a public baseline for community-driven improvement. </p><h2>Engineers Need Real Eval APIs, Not Walled Gardens</h2><p>Right now, Copilot and Foundry’s eval stories are closed and opaque. If Microsoft wants to win developer trust (and unlock actual agentic coding at scale), it needs to open up: public, documented eval APIs for custom test suites, integration with MCPs, and exportable result logs. Let devs build their own test drivers, not just click through Studio dashboards.</p><h2>Agent Loops Should Be First-Class (Not Just a Marketing Bullet)</h2><p>Anthropic’s agent loops aren’t perfect, but they’re hackable and scriptable. Microsoft’s agent stack (like Copilot Workspaces) is still too high-level and locked down. If engineers could customize, compose, and self-host loop components—think: prompt plan, act, verify, fix—they’d get actual productivity, not just AI handholding.</p><h2>Specs Need to Flow, Not Hide</h2><p>Google’s Gemini and Claude are pushing spec-driven prompting into the mainstream. Microsoft should make spec-passing and eval integration a seamless part of Azure and GitHub workflows. Give us APIs to inject and retrieve specs, tests, and evals—so we can build, debug, and improve agentic systems straight from our workflows.</p><p><strong>Bottom line:</strong> Engineers want open, programmable loops and evals, not just fancy UI layers. Microsoft needs to get out of the way and let us wire up the workflows ourselves—before we all bolt to more open stacks.</p>",
+  "sources": [
+   {
+    "title": "Anthropic Open-Sources Agent Loops",
+    "url": "https://www.anthropic.com/news/open-agent-loops"
+   },
+   {
+    "title": "OpenAI Model Eval Frameworks",
+    "url": "https://platform.openai.com/docs/evals"
+   },
+   {
+    "title": "Microsoft Copilot Workspaces: The State of Play",
+    "url": "https://www.windowscentral.com/software-apps/microsoft-copilot-workspaces"
+   }
+  ]
  }
 ]
