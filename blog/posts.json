@@ -13288,5 +13288,74 @@
     "url": "https://www.edweek.org/leadership/school-transportation-waste-and-breakdown-data"
    }
   ]
+ },
+ {
+  "slug": "2026-12-18-agentic-coding-spec-prompts-eval-workflows",
+  "date": "2026-12-18",
+  "category": "AI & Developers",
+  "title": "Agentic Coding, Spec-Driven Prompts, and Eval Loops: What’s Actually Working for Engineers",
+  "summary": "The big leap this quarter isn’t a new LLM, it’s how engineers actually wield agentic coding tools: plan→act→verify→fix loops, spec-driven prompting, and always-on eval servers. Here’s what these workflows look like in production and why they matter.",
+  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&h=600&fit=crop",
+  "body": "<p>There’s a lot of noise about ‘AI coding agents’ but most engineers I know aren’t chasing the next hype model, they’re building real stuff using a toolbox of agentic workflows. The real shift lately? Coding isn’t a one-shot prompt anymore, it’s a continuous loop: <strong>plan → act → verify → fix</strong>. And this matters, because it’s the difference between fragile demos and shipped production features.</p><p>Take Claude Code. Instead of just spitting out code, it’s running <strong>spec-driven prompts</strong>—where your spec doc (or test file) guides every coding step. You give it constraints and acceptance criteria, not just ‘build X’. This is practical: it keeps the agent from wandering and makes failures reproducible, since you can rerun the same spec against new code. Engineers are getting used to tweaking prompts as <em>living specs</em>, not throwaway chat inputs.</p><p>Verification is the secret sauce. Agents now run their own evals—unit tests, lints, even fuzzing—after each action. If the eval fails, the loop continues. This isn’t just safety, it’s speed: you get to a working solution faster, and you know where things broke. It also means you can run agents as part of CI, with eval servers flagging regressions like a second set of eyes. The workflow is: you ship a spec, the agent acts, the eval server verifies, and cycles keep going until green.</p><p>What does this mean for us? Agents are moving from toy copilots to actual teammates. But the cost is a mindset shift: you have to be explicit about specs and verification up front. Half-baked prompts don’t cut it. And you start thinking in terms of failure loops and traceability. It’s less ‘AI magic’, more like a new discipline: <strong>agentic software engineering</strong>, where the prompt is a contract and the eval is your CI dashboard.</p>",
+  "sources": [
+   {
+    "title": "Anthropic launches Claude Code",
+    "url": "https://www.anthropic.com/news/claude-code"
+   },
+   {
+    "title": "AI Agents: The Plan–Act–Verify Loop",
+    "url": "https://www.latent.space/p/agent-loop"
+   },
+   {
+    "title": "Spec-Driven Development with AI",
+    "url": "https://a16z.com/ai-specs-code"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-18-custom-silicon-inference-energy-costs",
+  "date": "2026-12-18",
+  "category": "Compute",
+  "title": "Custom Silicon, Inference Energy Costs, and the New Reality Beneath LLMs",
+  "summary": "Underneath every AI workflow is a scramble for efficient silicon and cheap watts. Here’s what the latest custom chips, energy prices, and datacenter shifts mean for anyone trying to ship real AI in 2027.",
+  "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop",
+  "body": "<p>There’s a reason you see so many headlines about custom AI chips and datacenter expansions lately: the LLM and agentic coding boom is straining every link in the compute chain. If you’re shipping real AI products, the stakes are operational, not academic. Inference costs, latency, and even energy contracts are suddenly part of your job.</p><p>The most telling shift is the move away from generic GPUs. Nvidia still dominates, but hyperscalers are buying or building custom silicon (TPU v6, Azure Maia, AWS Trainium/Inferentia) to squeeze out cost and power gains. What matters for engineers? These chips are increasingly exposed as <strong>inference-optimized endpoints</strong>. If your app needs predictable, low-latency responses, you have to understand what chip your provider is running under the hood—it affects both price and performance, sometimes in surprising ways.</p><p>Energy is the new constraint. With huge LLMs, inference energy draw has become a real line item. Datacenters are racing for renewable energy contracts, but most of us just see the pass-through in the form of <strong>per-token pricing volatility</strong> and regional availability gaps. Want to deploy in a region with grid constraints? Expect stricter rate limits or higher bills. This isn’t just a cloud provider problem: every engineer should be thinking about <strong>model size, quantization, and distillation</strong> as part of their cost/latency/energy tradeoff story.</p><p>The takeaway: pay attention to chip and energy news, not just model releases. If you’re running eval loops, agentic workflows, or heavy inference, your costs and SLAs will live or die by which silicon is running where, and how much juice it’s allowed to burn. The days when ‘just scale it’ was enough are over. Now every shipped feature is an implicit bet on the world’s most complex supply chain.</p>",
+  "sources": [
+   {
+    "title": "Nvidia, Google, and Microsoft Race to Build Custom AI Chips",
+    "url": "https://www.semianalysis.com/p/ai-chip-wars-2026"
+   },
+   {
+    "title": "AI’s Energy Bill Is Coming Due",
+    "url": "https://www.ft.com/content/ai-energy-costs"
+   },
+   {
+    "title": "How AI Compute Shapes Model Deployment",
+    "url": "https://arstechnica.com/information-technology/2026/11/ai-inference-costs/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-18-microsoft-should-ship-agent-spec-eval-stack",
+  "date": "2026-12-18",
+  "category": "Microsoft",
+  "title": "Why Microsoft Needs a Unified Agent/Spec/Eval Stack—Yesterday",
+  "summary": "OpenAI and Anthropic are pulling ahead by shipping integrated agent frameworks, spec-driven APIs, and native eval tools. Here’s what Azure, Copilot, and GitHub need to learn—fast—to stay in the game as AI workflows get real.",
+  "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&h=600&fit=crop",
+  "body": "<p>Microsoft’s AI story—Copilot everywhere, Azure AI Studio, GitHub Enterprise Agents—looks strong. But as an engineer, what stands out is what’s <em>missing</em>: there’s no unified, open, composable stack for <strong>agentic workflows, spec-first APIs, and eval integration</strong>. Meanwhile, OpenAI (with the Assistant API and eval toolchains) and Anthropic (with Claude’s agentic and spec-driven interface) are setting the bar higher, and faster.</p><p>Why does this matter? Because real AI engineering is now about <strong>loops, not one-shots</strong>: you want to define a spec (natural language or tests), hook in agentic code generation, and have every action automatically verified by evals. The current Azure/Visual Studio/Copilot stack is a patchwork—Copilot can write code in the IDE, but there’s no first-class API to define a spec, spin up multi-step agent workflows, and get eval results piped directly to your dashboards or PRs. That’s friction that slows teams down, especially as eval-driven, traceable workflows become table stakes.</p><p>What should Microsoft do? First, ship an <strong>open, documented API</strong> for agentic coding tasks that plugs into your own eval servers/tests/specs. Let engineers orchestrate plan→act→verify→fix loops directly in Azure Pipelines, GitHub Actions, and VS Code. Second, build <strong>native support for spec-driven prompting</strong>—treat prompts as versioned, testable assets, not disposable chat. Third, roll out an <strong>eval server standard</strong> (like OpenAI’s Evals) that works across all Microsoft AI surfaces. This isn’t about copying features wholesale—it’s about enabling the next wave of engineering discipline for teams that live and die by traceability, reproducibility, and CI/CD integration.</p><p>If Microsoft wants to lead, it should make agent/spec/eval workflows boringly easy. Otherwise, engineers will keep bolting together third-party tools—or worse, ship less robust AI. Don’t wait for another model race. Ship the agentic stack that lets us build for the long term.</p>",
+  "sources": [
+   {
+    "title": "OpenAI launches Assistant API and Evals",
+    "url": "https://openai.com/blog/assistant-api-evals"
+   },
+   {
+    "title": "Anthropic's Claude Code: Spec and Eval Integration",
+    "url": "https://anthropic.com/news/claude-code"
+   },
+   {
+    "title": "Microsoft Copilot: The Next Steps",
+    "url": "https://www.zdnet.com/article/whats-next-for-microsoft-copilot"
+   }
+  ]
  }
 ]
