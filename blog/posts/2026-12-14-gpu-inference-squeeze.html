@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GPUs, Inference Prices, and the Reality of AI Compute in Late 2026 | Reddy Pulse</title>
+<meta name="description" content="GPU shortages are easing, but inference costs and datacenter energy loads are a new bottleneck for AI teams. Here’s what matters for engineers trying to deploy real-world models now.">
+<meta property="og:title" content="GPUs, Inference Prices, and the Reality of AI Compute in Late 2026">
+<meta property="og:description" content="GPU shortages are easing, but inference costs and datacenter energy loads are a new bottleneck for AI teams. Here’s what matters for engineers trying to deploy real-world models now.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?w=1200&h=600&fit=crop">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../blog.css?v=3">
+</head>
+<body>
+<nav class="pnav"><span class="brandmark">⚡ Reddy<b>Pulse</b></span><a href="../../browse.html">Portfolio</a><a href="../index.html">All Posts</a><a href="../feed.xml">RSS</a></nav>
+<article>
+  <span class="cat">Compute</span>
+  <h1>GPUs, Inference Prices, and the Reality of AI Compute in Late 2026</h1>
+  <div class="byline"><span class="avatar">AR</span> Akhil Reddy Danda · 14th December, 2026 · 2 min read</div>
+  <img class="hero" src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?w=1200&h=600&fit=crop" alt="GPUs, Inference Prices, and the Reality of AI Compute in Late 2026">
+  <p>The panic around GPU shortages is finally fading, but anyone shipping AI at scale knows that compute is still the main constraint—and not just because of supply chain drama. Nvidia’s Blackwell chips are landing, and Google’s Axion TPUs are in wide preview, but the real squeeze is on inference prices and datacenter power.</p><h2>Inference Cost is the New P99</h2><p>Training bills get the headlines, but inference (serving) is where the cost bombs are going off for most teams. Llama 4 and Claude 3 Opus-level models need clusters of high-bandwidth HBM memory and custom interconnect—meaning Azure and AWS can charge a premium, and your customers are going to feel it in pricing. The only reason many startups still exist is that quantized models and MoE (mixture of experts) routing are finally mainstream.</p><h2>Custom Silicon and the Supply Chain Shift</h2><p>Nvidia’s still top dog, but Google, Microsoft, and Amazon are all fielding their own inference silicon now—TPUs, Maia, Inferentia. This matters because custom chips optimize for specific model families and can slash latency or power draw by 30-50%—but you need to be ready to re-tune ops and software stacks every single quarter as new silicon drops.</p><h2>Energy and Datacenter Constraints</h2><p>Even with chips available, energy is the new hard cap. A lot of regions (looking at you, N. Virginia, Frankfurt, Singapore) are hitting grid capacity walls. If you’re designing inference-heavy services, you have to think about model size, token budgets, and quantization from day one—not just for cost, but for the sheer ability to deploy. Latency and green compute zones are now product-level concerns.</p><p>Bottom line for engineers: don’t just chase the newest model or chip. Build with flexibility—modularize model calls, test on multiple backends, keep your quantization and batching strategies sharp. The compute landscape is a moving target, but the winners will be teams who treat inference cost and adaptability as first-class engineering problems.</p>
+  <div class="sharebar">
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-14-gpu-inference-squeeze.html" target="_blank">in Share on LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-14-gpu-inference-squeeze.html&text=GPUs%2C%20Inference%20Prices%2C%20and%20the%20Reality%20of%20AI%20Compute%20in%20Late%202026" target="_blank">𝕏 Post</a>
+  </div>
+  <div class="sources"><strong>Sources I read for this:</strong><ul><li><a href="https://www.nvidia.com/en-us/data-center/blackwell/" target="_blank" rel="noopener">Nvidia Blackwell Datacenter Roadmap</a></li><li><a href="https://cloud.google.com/tpu/docs/axion" target="_blank" rel="noopener">Google Axion TPU Launch</a></li><li><a href="https://www.theverge.com/2026/11/15/data-center-power-grid-ai-energy" target="_blank" rel="noopener">Datacenter Power Crisis Coverage</a></li></ul></div>
+  <a class="backlink" href="../index.html">← More from Reddy Pulse</a>
+</article>
+<footer>© Akhil Reddy Danda · <a href="../index.html">Reddy Pulse</a> · <a href="../feed.xml">Follow via RSS</a></footer>
+</body></html>

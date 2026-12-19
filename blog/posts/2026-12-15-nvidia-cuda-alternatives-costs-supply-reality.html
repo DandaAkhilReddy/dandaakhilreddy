@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beyond CUDA: The Compute Crunch and What It Means for Engineers | Reddy Pulse</title>
+<meta name="description" content="GPU demand keeps outpacing supply—even as Nvidia faces new competition and custom silicon goes mainstream. Here’s what engineers actually need to know about cost, availability, and the future of deploying AI.">
+<meta property="og:title" content="Beyond CUDA: The Compute Crunch and What It Means for Engineers">
+<meta property="og:description" content="GPU demand keeps outpacing supply—even as Nvidia faces new competition and custom silicon goes mainstream. Here’s what engineers actually need to know about cost, availability, and the future of deploying AI.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1464983953574-0892a716854b?w=1200&h=600&fit=crop">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../blog.css?v=3">
+</head>
+<body>
+<nav class="pnav"><span class="brandmark">⚡ Reddy<b>Pulse</b></span><a href="../../browse.html">Portfolio</a><a href="../index.html">All Posts</a><a href="../feed.xml">RSS</a></nav>
+<article>
+  <span class="cat">Compute</span>
+  <h1>Beyond CUDA: The Compute Crunch and What It Means for Engineers</h1>
+  <div class="byline"><span class="avatar">AR</span> Akhil Reddy Danda · 15th December, 2026 · 2 min read</div>
+  <img class="hero" src="https://images.unsplash.com/photo-1464983953574-0892a716854b?w=1200&h=600&fit=crop" alt="Beyond CUDA: The Compute Crunch and What It Means for Engineers">
+  <p><strong>This week in compute: Nvidia’s quarterly report shows record GPU demand, but it’s not just green logos anymore.</strong> Between Google’s Axion chips, Amazon’s Trainium2, and the new wave of open-source CUDA alternatives (hello, ROCm3 and OneAPI actually getting traction), the AI chip landscape is finally diversifying. But for engineers, the real questions remain: can you actually get chips, and what will it cost to ship your product?</p><h2>GPUs Are Still Bottlenecked—And It’s Getting Political</h2><p>Even with the glitzy custom silicon, most inference and training still happens on Nvidia A100/H100/H200s. Supply is patchy: <strong>the big clouds are hoarding, and startups are fighting for scraps</strong>. US export controls just tightened again on high-end silicon to China and the Middle East, meaning even more of a squeeze. If you’re shipping a new model, this means unpredictable wait times and spiky pricing—unless you’re friends with your cloud provider’s sales team.</p><h2>Inference Cost: Still the Only Metric That Matters</h2><p>Energy is the new villain. Every engineer I know is now thinking in terms of tokens per watt, not just milliseconds per token. If your model runs 10x cheaper on a trimmed-down Llama variant on Trainium2 or an AMD Instinct, that’s a huge edge—if you’re not locked to CUDA. <strong>This is why moving to open inference frameworks (vLLM, ROCm3, OneAPI) matters: portability means bargaining power.</strong></p><h2>What to Do as an Engineer?</h2><p>You can’t control geopolitics or wafer fabs. But you can architect for flexibility: write your serving code against standard APIs, bake in support for multiple runtimes, and always request cost breakdowns from your infra team. Hardware is now a core part of your software stack’s risk profile. Don’t pretend otherwise.</p>
+  <div class="sharebar">
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-15-nvidia-cuda-alternatives-costs-supply-reality.html" target="_blank">in Share on LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-15-nvidia-cuda-alternatives-costs-supply-reality.html&text=Beyond%20CUDA%3A%20The%20Compute%20Crunch%20and%20What%20It%20Means%20for%20Engineers" target="_blank">𝕏 Post</a>
+  </div>
+  <div class="sources"><strong>Sources I read for this:</strong><ul><li><a href="https://www.nvidia.com/en-us/about-nvidia/investor-relations/" target="_blank" rel="noopener">Nvidia Q4 2026 Earnings</a></li><li><a href="https://cloud.google.com/blog/products/ai-machine-learning/introducing-axion" target="_blank" rel="noopener">Google Axion Custom Silicon</a></li><li><a href="https://www.theinformation.com/articles/gpu-shortages-2026" target="_blank" rel="noopener">The Information: GPU Shortages Persist</a></li></ul></div>
+  <a class="backlink" href="../index.html">← More from Reddy Pulse</a>
+</article>
+<footer>© Akhil Reddy Danda · <a href="../index.html">Reddy Pulse</a> · <a href="../feed.xml">Follow via RSS</a></footer>
+</body></html>

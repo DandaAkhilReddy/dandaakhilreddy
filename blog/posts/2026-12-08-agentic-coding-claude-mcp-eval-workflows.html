@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agentic Coding Goes Mainstream: Claude, Loop Flows, and MCP Tool Servers in Practice | Reddy Pulse</title>
+<meta name="description" content="AI is moving from novelty to necessity for developers, especially with agentic coding workflows using Claude. Here’s how practitioners are building with plan-act-verify loops, spec-driven prompting, and tool servers—and why these patterns matter now.">
+<meta property="og:title" content="Agentic Coding Goes Mainstream: Claude, Loop Flows, and MCP Tool Servers in Practice">
+<meta property="og:description" content="AI is moving from novelty to necessity for developers, especially with agentic coding workflows using Claude. Here’s how practitioners are building with plan-act-verify loops, spec-driven prompting, and tool servers—and why these patterns matter now.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1535223288316-1f7b07b5d7bb?w=1200&h=600&fit=crop">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../blog.css?v=3">
+</head>
+<body>
+<nav class="pnav"><span class="brandmark">⚡ Reddy<b>Pulse</b></span><a href="../../browse.html">Portfolio</a><a href="../index.html">All Posts</a><a href="../feed.xml">RSS</a></nav>
+<article>
+  <span class="cat">AI &amp; Developers</span>
+  <h1>Agentic Coding Goes Mainstream: Claude, Loop Flows, and MCP Tool Servers in Practice</h1>
+  <div class="byline"><span class="avatar">AR</span> Akhil Reddy Danda · 8th December, 2026 · 2 min read</div>
+  <img class="hero" src="https://images.unsplash.com/photo-1535223288316-1f7b07b5d7bb?w=1200&h=600&fit=crop" alt="Agentic Coding Goes Mainstream: Claude, Loop Flows, and MCP Tool Servers in Practice">
+  <p>It’s official: agentic coding is no longer a fringe experiment. With Claude Code now supporting spec-driven loops and live eval APIs, engineers are treating AI as a real pair programmer—one that iterates, verifies, and fixes without babysitting. The tool servers (MCPs) are the hidden hero: these let you expose local or remote tools to your agent, so it can call ‘lint’, ‘test’, or even ‘deploy’ as part of its loop. Why does this matter? Because AI is finally running the full dev cycle, not just spitting out starter snippets.</p><h2>Loop Engineering: Plan, Act, Verify, Fix</h2><p>We’re replacing the classic write-run-debug with <strong>loop engineering</strong>: the agent plans a change, acts by writing code, verifies by running tests, and fixes based on eval outcomes. This closes the gap between prompt and production. I’m seeing devs trigger agentic loops with spec prompts (“Rewrite this module to satisfy spec X”), letting Claude write, test, and patch iteratively until evals pass.</p><h2>MCP Tool Servers: Unlocked</h2><p>MCPs are tool servers exposed via simple HTTP, letting agents invoke real commands: ‘pytest’, ‘npm audit’, ‘docker build’. Instead of just chatting, the AI is now automating the stuff we actually care about—making changes, checking correctness, deploying. Engineers are setting up these servers locally and in CI pipelines.</p><h2>Eval-Driven Development: Real Feedback Loops</h2><p>The shift is eval-driven: we don’t trust raw code, we trust eval outcomes. Claude and Gemini agents are run against eval harnesses (unit tests, spec assertions, coverage checks) as first-class citizens. If the eval fails, the agent iterates. That’s how we get reliable automation, not just flashy demos.</p><p><strong>For engineers:</strong> the big shift is moving from prompt-tinkering to loop design. How you structure your loops, how you expose tools, and how you define evals are now the real craft. If you aren’t experimenting with these flows, you’re behind. This is the new baseline for productive developer AI.</p>
+  <div class="sharebar">
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-08-agentic-coding-claude-mcp-eval-workflows.html" target="_blank">in Share on LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-08-agentic-coding-claude-mcp-eval-workflows.html&text=Agentic%20Coding%20Goes%20Mainstream%3A%20Claude%2C%20Loop%20Flows%2C%20and%20MCP%20Tool%20Servers%20in%20Practice" target="_blank">𝕏 Post</a>
+  </div>
+  <div class="sources"><strong>Sources I read for this:</strong><ul><li><a href="https://www.anthropic.com/news/claude-code" target="_blank" rel="noopener">Anthropic Claude Code Launch and Demos</a></li><li><a href="https://www.speculateresearch.com/ai-agents-dev" target="_blank" rel="noopener">AI Agents Are Automating Real Dev Tasks (Ben Reinhardt, Speculative Research)</a></li><li><a href="https://openai.com/research/evals-tool-use" target="_blank" rel="noopener">Evals and Tool-Use in LLMs (OpenAI Research Blog)</a></li></ul></div>
+  <a class="backlink" href="../index.html">← More from Reddy Pulse</a>
+</article>
+<footer>© Akhil Reddy Danda · <a href="../index.html">Reddy Pulse</a> · <a href="../feed.xml">Follow via RSS</a></footer>
+</body></html>
