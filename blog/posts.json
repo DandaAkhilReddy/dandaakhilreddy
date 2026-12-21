@@ -13564,5 +13564,74 @@
     "url": "https://brandservices.amazon.com/protection-report"
    }
   ]
+ },
+ {
+  "slug": "2026-12-21-agentic-coding-day-to-day",
+  "date": "2026-12-21",
+  "category": "AI & Developers",
+  "title": "Agentic Coding Daily: How Developers Actually Use AI Loops and Specs Now",
+  "summary": "Agentic coding isn't hype—it's routine for engineers. Let’s talk about day-to-day realities: Claude Code, loop engineering, spec-driven prompts and eval workflows.",
+  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&h=600&fit=crop",
+  "body": "<p>In 2026, AI coding agents aren’t just flashy demos—they’re the backbone of my daily dev work. Claude Code (and its peers) let me hand off gnarly tasks: not just generating boilerplate, but running iterative <strong>plan→act→verify→fix</strong> loops against real specs and code.</p><h2>From Prompt to Production: The New Loop</h2><p>Developers are chaining Claude runs, not for poetry but for software reality. I’ll write a minimal spec (literally a markdown bullet-list), then task Claude with a plan. Instead of just outputting code, it: (1) parses the spec, (2) generates code, (3) runs test cases (real ones, using cloud MCP tool servers), (4) parses outputs, (5) self-corrects.</p><p>This isn’t magic. It’s fast, but debug loops still matter. The difference: I’m not babysitting the AI—I’m verifying outputs and correcting specs. The best devs I know now maintain prompt libraries and <strong>spec templates</strong> as critical project assets, not afterthoughts.</p><h2>Eval-Driven Development: Why It Matters</h2><p>Eval-driven workflows are the real unlock. Build an eval script before code, run Claude in a loop until the eval passes. This tightens feedback, exposes spec holes instantly, and lets me treat the AI less like an intern and more like a junior engineer. I also don’t trust agent outputs blindly—if my eval fails, I know to patch prompt or spec, not just rerun.</p><h2>Tool Servers: The Cloud as a Coding Partner</h2><p>Everyone talks local LLMs, but for real work, I’m leaning on MCP tool servers: cloud-hosted sandboxes that the agent can SSH or HTTP into, run code, and pipe back logs and diffs. This lets the agent actually <strong>see</strong> the real system—not a hallucinated REPL. It’s the difference between toy demos and shipping code.</p><p>Ultimately, these agentic workflows mean I write less code, but what I do write is higher-leverage: specs, evals, and glue. If you want to stay relevant as a dev, sharpen those—don’t wait for the perfect agent, iterate with the ones you have.</p>",
+  "sources": [
+   {
+    "title": "Anthropic Claude Code Technical Overview",
+    "url": "https://www.anthropic.com/research/claude-code"
+   },
+   {
+    "title": "AI Evals: How to Actually Ship LLM Workflows",
+    "url": "https://www.latent.space/p/evals"
+   },
+   {
+    "title": "Spec-Driven Prompting: The Missing Piece",
+    "url": "https://martinfowler.com/articles/spec-driven-prompts.html"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-21-gpu-energy-inference-reality",
+  "date": "2026-12-21",
+  "category": "Compute",
+  "title": "GPUs, Inference Costs, and the Real Energy Crunch for AI Builders",
+  "summary": "GPU supply is stabilizing, but inference costs and datacenter power limits are the new bottlenecks for anyone shipping AI. What this means for everyday engineering.",
+  "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&h=600&fit=crop",
+  "body": "<p>Six months ago, GPU availability ruled every AI conversation. Now? The real constraint is power—literally. Datacenter build-outs in the US and EU are hitting regional energy caps. Even with Nvidia’s latest Blackwell cards and custom silicon (thank you, Qualcomm and Google), every inference run is a negotiation with watts and dollars.</p><h2>What’s Actually Changing for Engineers</h2><p>First, <strong>inference costs</strong> are front-and-center. Running a 70B+ model isn’t just expensive, it’s sometimes impossible if your provider is throttled by the grid. That’s forced teams (mine included) to rearchitect for smart batching, low-precision quantization, and aggressive model distillation. “Just scale it” is dead; now it’s “fit it, shrink it, cache it.”</p><p>Second, custom silicon isn’t a magic bullet. Google’s Trillium TPUs and Microsoft’s Maia/CPUs help, but each brings quirks: unique compilers, new bugs, and optimization overheads. I’ve lost days to “device not supported” errors and silent precision drops. Engineering for heterogenous silicon is now a core skill—if you aren’t profiling for energy and latency on each target, you’re shipping blind.</p><h2>Why Energy Matters More Than Hype</h2><p>Power isn’t just a cost; it’s a velocity limiter. When inference is throttled at the datacenter level, your deployment SLOs crater. That means more failed launches, missed deadlines, and end-user frustration. I now obsess over model cards and infra dashboards, not just my API latency.</p><p>Finally, the chip supply chain is less wild than 2024, but it’s not “solved.” Floods, fires, geopolitics—one hiccup can still domino through your AI roadmap. Have a fallback plan; multi-cloud deployments are insurance, not luxury.</p><p>My advice: treat compute like a first-class citizen. Track every watt, every inference dollar, and don’t trust your vendor’s rosy projections. The new reality is: if you aren’t engineering for energy, you’re not engineering for scale.</p>",
+  "sources": [
+   {
+    "title": "Nvidia Blackwell GPU Launch and Datacenter Impact",
+    "url": "https://www.theregister.com/2026/10/30/nvidia-blackwell-analysis/"
+   },
+   {
+    "title": "The Datacenter Power Crunch Is Here",
+    "url": "https://www.datacenterdynamics.com/en/analysis/us-datacenters-power-shortage-2026/"
+   },
+   {
+    "title": "Custom AI Chips: Trillium, Maia, and the Road Ahead",
+    "url": "https://www.nextplatform.com/2026/11/15/ai-chips-custom-inference/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-21-microsoft-must-steal-agent-eval-stack",
+  "date": "2026-12-21",
+  "category": "Microsoft",
+  "title": "Microsoft Needs to Embrace Eval-First, Agentic Dev Loops—Here’s How",
+  "summary": "Frontier labs are shipping seamless agent/spec/eval stacks. Microsoft’s Copilot and Azure tools must learn from this: more open eval APIs, better spec integration, and unified agent workflows.",
+  "image": "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?w=1200&h=600&fit=crop",
+  "body": "<p>Microsoft is pushing Copilot, Azure AI Studio, and Foundry hard, but the real action is happening in the open: Anthropic, OpenAI, and Google are converging on workflows where agentic loops, eval scripts, and specs are the center of gravity—not just frosting on a prompt cake.</p><h2>What to Steal: Unified Agent-Eval Workflows</h2><p>The best dev experience I’ve seen is where you write a spec, attach an eval script, and the agent loops until it passes. Anthropic’s Claude Code and Google’s Project Gemini now let users wire up custom test harnesses and evals—API-first, not locked to some IDE wizard. Microsoft must open up Copilot’s agent APIs: let us inject custom specs, eval functions, and tool calls directly, not just as VSCode extensions or YAML blobs.</p><h2>Spec Integration: Make It Native</h2><p>Microsoft loves its docs and Playwright tests, but those aren’t specs. Frontier labs are treating the spec—the structured description of what code must do—as a first-class artifact. GitHub and Azure DevOps need dead-simple spec runners: markdown, Gherkin, TOML, whatever, parse and expose it natively, not as a comment or plugin afterthought. If you want devs to trust Copilot for serious work, make specs auditable, diffable, and visible as code assets.</p><h2>Open Eval APIs: Unlock the Ecosystem</h2><p>If you want community adoption, eval APIs must be open and composable. I want to plug my own evals, hook them into Copilot’s agent loop, and get structured pass/fail signals—ideally with hooks for CI and chat-based review. Anthropic’s eval runners are a model here; Microsoft should match or beat this, not just play catch-up.</p><p>Engineers don’t need more chat wrappers; they need glue. If Microsoft gets open agent/spec/eval right, productivity will leap. If not, Copilot risks falling behind the real-world AI workflows devs actually use.</p>",
+  "sources": [
+   {
+    "title": "Claude Code: Agentic Loops and Eval Integration",
+    "url": "https://www.anthropic.com/research/claude-code"
+   },
+   {
+    "title": "OpenAI DevDay Demos: Eval-First AI Development",
+    "url": "https://devday.openai.com/2026-eval-loops"
+   },
+   {
+    "title": "Microsoft Copilot: Where It Excels and Lags",
+    "url": "https://www.zdnet.com/article/microsoft-copilot-deep-dive-2026/"
+   }
+  ]
  }
 ]
