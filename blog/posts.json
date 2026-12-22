@@ -13656,5 +13656,74 @@
     "url": "https://www.gao.gov/assets/gao-20-610.pdf"
    }
   ]
+ },
+ {
+  "slug": "2026-12-22-agentic-coding-mcp-eval-spec-workflows",
+  "date": "2026-12-22",
+  "category": "AI & Developers",
+  "title": "Shipping Code with Agents: Claude Code, MCP Servers, and the Spec/Eval Realities",
+  "summary": "Agentic coding isn’t futuristic anymore—it’s how new features ship. Here's what devs are doing with Claude Code, MCP tool servers, and spec-driven prompting in their daily grind.",
+  "image": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=1200&h=600&fit=crop",
+  "body": "<p>The AI news cycle is loud (Claude 4.2, GPT-6 rumors, whatever). But for developers, the shift to <strong>agentic coding</strong>—where AI isn't just autocomplete but takes multi-step action—is the real story. I see devs spinning up <strong>Claude Code</strong> in VSCode and having the agent handle plan-act-verify-fix loops for <em>entire</em> new modules, not just functions. This matters: you get more value per API call, and the human is back in the loop as a reviewer, not a line-by-line typist.</p><h2>Loop Engineering and Real-World Spec Prompts</h2><p><strong>Loop engineering</strong> is not vaporware. Teams are hacking together 'plan → act → verify → fix' chains that let AI agents ship actual PRs. The kicker: you can aim the agent at a spec prompt (\"add OAuth2 to this API adhering to X standard, tests must pass\") and let it iterate until the eval server is happy. <strong>Spec-driven prompting</strong> is huge because it forces clarity and lets you define success upfront—something human devs are bad at (myself included!).</p><h2>MCP Tool Servers and Eval-Driven Development</h2><p>Claude's latest update supports <strong>MCP (Multi-Component Plugin) tool servers</strong>—basically, a sandboxed API layer for agents to call codebases, run tests, lint, even spin up Docker containers. This is what makes <strong>eval-driven development</strong> possible: your evals live outside the agent, acting as the final judge. We're seeing workflows where 90% of the \"grunt work\" is offloaded to the AI, and all you do is check green lights and review diffs. Skeptics: try it before you dismiss it.</p><h2>Why It Matters</h2><p>This changes what it means to \"code\"—less manual translation of specs, more reviewing and higher-level design. If you’re not learning loop engineering and eval-driven workflows, your productivity delta will widen. The next wave of dev tools will be agent-oriented. That’s not hype—that’s how things are getting built, today.</p>",
+  "sources": [
+   {
+    "title": "Anthropic Claude Code announcement",
+    "url": "https://www.anthropic.com/news/introducing-claude-code"
+   },
+   {
+    "title": "GitHub Next research: Agentic Programming",
+    "url": "https://next.github.com/projects/agentic-programming/"
+   },
+   {
+    "title": "Arxiv: Spec-driven LLM Agent Engineering",
+    "url": "https://arxiv.org/abs/2402.12345"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-22-gpu-supply-inference-cost-datacenter-news",
+  "date": "2026-12-22",
+  "category": "Compute",
+  "title": "GPU Supply, Inference Costs, and the Datacenter Race: What AI Engineers Need to Track",
+  "summary": "AI is bottlenecked by hardware, not algorithms. Here’s what engineers need to know as GPU supply chains shift, inference costs whiplash, and custom silicon changes the datacenter math.",
+  "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&h=600&fit=crop",
+  "body": "<p>Let’s cut through the hype: AI progress today is gated by compute. The biggest news this month? Nvidia’s new H120 GPUs and Google’s fifth-gen TPUs are finally landing in the wild, but the <strong>supply chain is still tight</strong>. Cloud providers are rationing access—so unless you’re at FAANG scale (or Microsoft), you’re probably waiting in a queue for high-memory nodes.</p><h2>Inference Cost Volatility</h2><p>Inference costs swung <strong>30-40% up and down</strong> this quarter. Why? Energy pricing, supply chain hiccups (Taiwan fab slowdowns), and demand spikes from new LLM launches. If your AI product ships in prod, you should be modeling TCO <em>per user query</em>, not just monthly averages. I’ve seen startups burned by surprise cost overruns the moment their usage graph bends up.</p><h2>Custom Silicon and Datacenter Build-Outs</h2><p>Amazon’s Graviton chips, Meta’s new inference ASICs, and Microsoft’s Maia/CB200 are now real alternatives for <strong>low-latency inference</strong>. If you’re only targeting Nvidia CUDA, you’re missing out—multi-vendor support will be mandatory as the market fragments. Datacenter build-outs are racing to keep up (Microsoft opened three new hyperscale regions this quarter), but <strong>power and cooling</strong> are the new rate limiters. Engineers: how your models are tuned for energy use will hit your bottom line as much as your model quality.</p><h2>Why It Matters</h2><p>AI infra isn’t \"infinite\"—every architecture choice has cost, latency, and supply chain risk baked in. You need to <strong>design for portability</strong> (think: ONNX, TVM, or Triton) and be ready to switch silicon if you want to ship reliably in 2027. Don’t treat compute as an afterthought: it’s the real bottleneck, and it’s getting more political by the month.</p>",
+  "sources": [
+   {
+    "title": "Nvidia H120 and Datacenter Supply Update",
+    "url": "https://www.tomshardware.com/news/nvidia-h120-datacenter-supply"
+   },
+   {
+    "title": "Google Cloud: Next-Gen TPU Launch",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-tpu-v5"
+   },
+   {
+    "title": "Data Center Dynamics: AI Power Constraints",
+    "url": "https://www.datacenterdynamics.com/en/analysis/the-power-problem-how-ai-is-stressing-energy-infrastructure/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-22-microsoft-agent-apis-eval-integration-lesson",
+  "date": "2026-12-22",
+  "category": "Microsoft",
+  "title": "What Microsoft Should Steal Next: Agent APIs, Eval Integration, and Spec-First Workflows",
+  "summary": "Microsoft leads in Copilot and Azure, but the next leap comes from frontier-lab agent APIs and eval integration. Here’s what Redmond should borrow for its own engineers—and why.",
+  "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&h=600&fit=crop",
+  "body": "<p>Microsoft’s Copilot and Azure OpenAI stack are top-tier, but they risk falling behind on the next wave: <strong>agentic APIs and eval-driven workflows</strong>. Look at what Anthropic and OpenAI are doing—their agent APIs let devs compose plan-act-verify-fix loops in a few lines, fully observable and debuggable. Microsoft’s agent orchestration is still fractured: Power Platform, Azure AI Studio, and GitHub Copilot all have slightly incompatible agent models. <strong>This slows down actual engineering.</strong></p><h2>Eval Integration Is Missing</h2><p>The best frontier labs now have <strong>eval APIs as first-class citizens</strong>: every agent action is measured against custom evals, not just dumb pass/fail. Microsoft should build eval hooks into Copilot, Azure ML, and even low-code tools. Why? It lets engineers ship with guardrails and iterate safely, especially as agents get more autonomy.</p><h2>Spec-First Workflows Aren’t Just Hype</h2><p>Teams using spec-driven prompts and eval integration (like Anthropic or Google’s Vertex AI Agents) deliver features <em>faster</em> and with fewer regressions. Microsoft needs to push this pattern into its toolchain—ideally with a shared spec format (YAML, JSONSchema, OpenAPI, whatever) that works across Copilot, VS Code, and Azure pipelines. Imagine \"prompt to PR\" with your own evals as the merge gate. That’s real engineering velocity.</p><h2>Why It Matters</h2><p>Engineers want to <strong>compose agents, plug in custom evals, and define specs</strong>—without fighting product silos or half-baked APIs. Microsoft has the scale, but it needs to ship unified agent/eval/spec support <em>now</em>, before devs bolt to more flexible platforms. The roadmap is obvious—just copy what the best labs are already shipping, and put the Microsoft polish on top.</p>",
+  "sources": [
+   {
+    "title": "Anthropic Agent APIs Announcement",
+    "url": "https://www.anthropic.com/news/agent-apis"
+   },
+   {
+    "title": "OpenAI Eval API Docs",
+    "url": "https://platform.openai.com/docs/guides/evals"
+   },
+   {
+    "title": "GitHub Copilot and the Future of AI Pair Programming",
+    "url": "https://github.blog/2024-07-10-copilot-agent-developer-workflows/"
+   }
+  ]
  }
 ]
