@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" width="100%" alt="Akhil Reddy Danda — Senior Software Engineer · Backend & AI/ML"/>
+<img src="./assets/profile-banner.svg" width="100%" alt="Akhil Reddy Danda — Software Engineer II at Microsoft · AI Agents & Distributed Systems"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=Building+production+AI+systems;Distributed+backends+%26+agentic+LLM+pipelines;Ex-Amazon+%C2%B7+Now+at+HHA+Medicine;Shipping+a+new+project+most+days" alt="Typing taglines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=Building+production+AI+systems;Distributed+backends+%26+agentic+LLM+pipelines;Ex-Amazon+%C2%B7+Now+at+Microsoft;Shipping+a+new+project+most+days" alt="Typing taglines" />
 </a>
 
 <br/>
@@ -21,7 +21,7 @@
 
 ## About
 
-I build production AI systems — distributed backends, agentic LLM pipelines, MCP servers, full-stack apps. Previously at **Amazon** (Seattle) building computer-vision models on 500K+ daily images and microservices serving 100K+ requests/second. Now Senior Software Engineer at **HHA Medicine** (Corpus Christi, TX) building RAG systems and GPT-4 clinical decision support across 15+ hospitals.
+I build production AI systems — distributed backends, agentic LLM pipelines, MCP servers, full-stack apps. I'm a Software Engineer II at **Microsoft** (Redmond, WA), building MCP tools that let AI agents retrieve and understand enterprise content across Microsoft 365. Before that I built DNS-based database discovery and routing for OneDrive and SharePoint. Previously at **HHA Medicine** (Corpus Christi, TX) building RAG systems and GPT-4 clinical decision support across 15+ hospitals, and at **Amazon** (Seattle) building computer-vision models on 500K+ daily images and microservices serving 100K+ requests/second.
 
 I treat side projects as production code — type checks, tests, infra, the lot. The portfolio is the running log.
 
@@ -186,7 +186,9 @@ A new project most days: persistent LLM memory, on-device inference, agent orche
 
 | Where | Role | Highlights |
 |:------|:-----|:-----------|
-| **HHA Medicine** | Senior Software Engineer<br/><sub>Jan 2023 – Present · Corpus Christi, TX</sub> | RAG systems with 40% improved relevance · GPT-4 clinical support for 50K+ daily decisions · 100GB+ daily healthcare data |
+| **Microsoft** | Software Engineer II, AI Agents & Document Intelligence (Microsoft 365)<br/><sub>Nov 2026 – Present · Redmond, WA</sub> | MCP tools for AI agents · text, table and image extraction from complex documents · automated evals for AI response quality |
+| **Microsoft** | Software Engineer II, Distributed Systems & Database Infrastructure (OneDrive & SharePoint)<br/><sub>May 2026 – Oct 2026 · Redmond, WA</sub> | DNS-based database discovery and routing · multi-region replica selection · SQL primary verification during failovers |
+| **HHA Medicine** | Senior Software Engineer<br/><sub>Jan 2023 – May 2026 · Corpus Christi, TX</sub> | RAG systems with 40% improved relevance · GPT-4 clinical support for 50K+ daily decisions · 100GB+ daily healthcare data |
 | **Amazon** | Software Development Engineer<br/><sub>Feb 2022 – Jan 2023 · Seattle, WA</sub> | CNN models on 500K+ daily images · 100K+ req/sec microservices · 65% latency reduction · 25% cost reduction |
 | **Texas A&M University** | MS Computer Science | Graduate research in ML / systems |
 
