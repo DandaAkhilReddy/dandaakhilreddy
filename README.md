@@ -204,7 +204,7 @@ A new project most days: persistent LLM memory, on-device inference, agent orche
 
 <div align="center">
 
-<sub>Open to senior backend / AI-ML / agent-infrastructure roles · Always up for a conversation on systems and language models.</sub>
+<sub>Always up for a conversation on systems and language models.</sub>
 
 <br/><br/>
 
