@@ -1337,8 +1337,15 @@ describe("browse.html — Main Portfolio Page", () => {
       });
     });
 
-    it("Microsoft card .exp-tech includes C# and .NET", () => {
+    it("current Microsoft role is listed first and covers MCP and AI agents", () => {
       const msCard = doc.querySelector(".experience-card.microsoft");
+      expect(msCard.querySelector(".exp-date").textContent).toBe("Nov 2026 - Present");
+      expect(msCard.querySelector(".exp-tech").textContent).toContain("MCP");
+      expect(msCard.querySelector(".exp-tech").textContent).toContain("AI Agents");
+    });
+
+    it("previous Microsoft role (May - Oct 2026) .exp-tech includes C# and .NET", () => {
+      const msCard = doc.querySelectorAll(".experience-card.microsoft")[1];
       const techText = msCard.querySelector(".exp-tech").textContent;
       expect(techText).toContain("C#");
       expect(techText).toContain(".NET");
@@ -1357,8 +1364,8 @@ describe("browse.html — Main Portfolio Page", () => {
       expect(company.textContent.trim()).toBe("Microsoft");
     });
 
-    it("experience grid has exactly 3 experience cards", () => {
-      expect(doc.querySelectorAll(".experience-card").length).toBe(3);
+    it("experience grid has exactly 4 experience cards", () => {
+      expect(doc.querySelectorAll(".experience-card").length).toBe(4);
     });
   });
 
