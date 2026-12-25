@@ -13932,5 +13932,74 @@
     "url": "https://www.freightwaves.com/news/new-data-reveals-true-cost-of-port-congestion"
    }
   ]
+ },
+ {
+  "slug": "2026-12-25-agentic-coding-loops-spec-mcp-eval",
+  "date": "2026-12-25",
+  "category": "AI & Developers",
+  "title": "How Agents, Loops, and Spec-Driven Prompts Are Actually Changing Dev Life in 2026",
+  "summary": "Agentic coding with Claude Code and eval-driven loops aren’t hype—they’re the new norm. Here’s how these workflows are reshaping daily developer practice, and why spec prompts and MCP servers matter.",
+  "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop",
+  "body": "<p>Let’s get real: the agentic coding wave isn’t about some future, it’s about how we build code daily now. Claude Code (and its peers) are no longer fancy autocomplete—they’re full agentic systems, with the ability to plan, act, verify, and fix in continuous loops. Developers aren’t just using prompts for code completion. Instead, we’re kicking off <strong>spec-driven prompts</strong>—feeding agents with detailed requirements, not just “write X”.</p><h2>Loop Engineering: Plan→Act→Verify→Fix</h2><p>The best devs I know are running iterative loops directly through Claude’s API: give it a feature spec, let it generate code, run tests, catch failures, and then prompt it to fix. This loop is tight: the agent keeps context, learns from eval results, and keeps improving. It’s not magic—just structured, reliable automation.</p><p>Why does this matter? Because it means the dev isn’t glued to the keyboard for every bug or edge-case. Instead, the agent does the grunt work, while you steer the process. <strong>Loop engineering</strong> is now a skill: knowing how to design prompt flows and eval triggers that maximize iterative improvement.</p><h2>Spec Prompts and MCP Servers</h2><p>Specs as prompts are huge. Instead of vague “write a REST API”, we hand over business logic, contract details, and test cases. The agent builds to spec, not just to code. MCP tool servers—basically agent command centers—let us plug in evals, source control, and dev tools for scalable, multi-agent workflows.</p><p>Eval-driven development is real: agents write code, run evals, and iteratively fix. The best pair-programming setups are now agent-human hybrids: you guide, the agent ships.</p><p>Bottom line: the coder’s job is now about orchestrating loops, curating specs, and architecting evals—<strong>not just writing code</strong>. If you aren’t learning loop engineering and prompt design, you’re already behind.</p>",
+  "sources": [
+   {
+    "title": "Anthropic Claude Code Launch",
+    "url": "https://www.anthropic.com/news/claude-code-launch"
+   },
+   {
+    "title": "The New Agentic Dev Cycle",
+    "url": "https://www.matthewball.vc/all/agentic-dev-cycle"
+   },
+   {
+    "title": "Eval-Driven Development with AI",
+    "url": "https://www.semaphoreci.com/blog/eval-driven-ai-dev"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-25-silicon-inference-supply-energy-costs",
+  "date": "2026-12-25",
+  "category": "Compute",
+  "title": "Custom Silicon, Inference Economics, and the Supply Chain Squeeze: What Matters Now",
+  "summary": "2026 is all about custom chips, inference cost wars, and datacenter build-outs. Here’s what engineers need to track—from silicon leaks to energy crunch—and why it shapes how we ship AI.",
+  "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&h=600&fit=crop",
+  "body": "<p>If you’re shipping AI and not obsessed with compute news, you’re gambling with your roadmap. Right now, the big story is custom silicon: Google’s TPUs, NVIDIA’s Blackwell, and Apple’s new inference cores are redefining the cost curve. These aren’t “nice to have”—they’re survival tools. If your stack isn’t tuned for the latest silicon, you’re burning margin.</p><h2>Datacenter Build-Outs and the Supply Chain Crunch</h2><p>Datacenters are racing to deploy custom chips, but the supply chain is biting hard. Lead times for top GPUs stretch into months, and new silicon leaks (like Amazon’s Inferentia v3 and Meta’s AI-accelerator) mean everyone’s scrambling for availability. If your team isn’t tracking silicon inventory and cloud allocation, you’ll hit walls—especially for production-grade inference.</p><p>Why does this matter? Because inference costs <strong>aren’t just dollars</strong>; they’re about energy. These new chips promise better ops/watt, but the datacenter energy crunch is real. Engineers need to know where their workloads land: are you running in a green datacenter, or burning through legacy coal power? It impacts cost, compliance, and sustainability metrics—especially for enterprise contracts.</p><h2>Engineering Action Items</h2><p>Practitioners should prioritize silicon-tuned optimization: profile models for Blackwell or TPUs, not just generic GPUs. Build-in inference cost tracking, and push for cloud vendors with energy transparency. If your product needs real-time inference, stay close to your ops team—don’t assume availability will be there when you scale.</p><p>Bottom line: in 2026, compute isn’t just infrastructure—it’s a strategic lever. Engineers who understand supply, energy, and silicon trends will ship faster and cheaper than those who don’t.</p>",
+  "sources": [
+   {
+    "title": "NVIDIA Blackwell Launch",
+    "url": "https://www.tomshardware.com/news/nvidia-blackwell-gpu-launch"
+   },
+   {
+    "title": "TPU v6: A Deep Dive",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/tpu-v6-in-depth"
+   },
+   {
+    "title": "AI Datacenter Energy Crunch",
+    "url": "https://www.datacenterdynamics.com/en/news/ai-datacenter-energy-shortage-2026/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-25-microsoft-copilot-foundry-github-agent-evals",
+  "date": "2026-12-25",
+  "category": "Microsoft",
+  "title": "What Microsoft Should Learn from Anthropic and OpenAI This Quarter: Evals, Agent APIs, and Spec-First Workflows",
+  "summary": "Microsoft’s AI stack is solid, but the frontier labs are pulling ahead with eval APIs and agent-centric workflows. Here’s what Azure, Copilot, Foundry, and GitHub need to adopt—now.",
+  "image": "https://images.unsplash.com/photo-1465101046530-73398c7f1a09?w=1200&h=600&fit=crop",
+  "body": "<p>Watching Anthropic and OpenAI ship eval APIs and agent frameworks is a wake-up call for anyone on the Microsoft AI stack. Copilot, Foundry, and GitHub are powerful, but they’re missing the <strong>eval-first integration</strong> that makes agentic workflows bulletproof.</p><h2>Eval APIs: Why They Matter</h2><p>Anthropic’s eval API lets devs trigger agentic loops: generate code, run evals, fix failures—directly in the flow. OpenAI’s new agent endpoints allow multi-agent orchestration and tool access. Microsoft needs to adopt this model for Copilot and Foundry: make evals and specs first-class citizens, not bolt-ons.</p><h2>Spec-Driven Workflows and Agent APIs</h2><p>GitHub’s Copilot is still prompt-first, not spec-first. Frontier labs now take business contracts and requirements as input, not just code snippets. If Microsoft builds spec-driven prompting into Copilot—especially for enterprise devs—it’ll unlock safer, more reliable AI code generation. Agent APIs (like those from OpenAI) enable custom loop architectures; Microsoft should expose similar primitives for Azure and Foundry, letting devs build their own loop logic and eval flows.</p><p>Engineers don’t need another autocomplete—they need orchestrated, testable, agentic workflows. If Microsoft wants to stay competitive, it needs to make evals and agent loops native, with tight integration to Azure DevOps and GitHub Actions.</p><p>Bottom line: <strong>adopt eval APIs, spec-driven prompts, and agentic primitives</strong>. Don’t wait for competitors to prove this is the new baseline.</p>",
+  "sources": [
+   {
+    "title": "Anthropic Eval API Docs",
+    "url": "https://docs.anthropic.com/claude/eval-api"
+   },
+   {
+    "title": "OpenAI Agent API Preview",
+    "url": "https://platform.openai.com/docs/agents"
+   },
+   {
+    "title": "Microsoft Copilot Updates",
+    "url": "https://blogs.microsoft.com/copilot-update-june-2026/"
+   }
+  ]
  }
 ]
