@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>From GPUs to Custom Silicon: The Real Cost and Energy Bottlenecks for AI Builders | Reddy Pulse</title>
+<meta name="description" content="The supply chain for AI chips is still tight, custom silicon is finally moving the needle on inference costs, and energy use is front and center for anyone deploying LLMs at scale.">
+<meta property="og:title" content="From GPUs to Custom Silicon: The Real Cost and Energy Bottlenecks for AI Builders">
+<meta property="og:description" content="The supply chain for AI chips is still tight, custom silicon is finally moving the needle on inference costs, and energy use is front and center for anyone deploying LLMs at scale.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1464983953574-0892a716854b?w=1200&h=600&fit=crop">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../blog.css?v=3">
+</head>
+<body>
+<nav class="pnav"><span class="brandmark">⚡ Reddy<b>Pulse</b></span><a href="../../browse.html">Portfolio</a><a href="../index.html">All Posts</a><a href="../feed.xml">RSS</a></nav>
+<article>
+  <span class="cat">Compute</span>
+  <h1>From GPUs to Custom Silicon: The Real Cost and Energy Bottlenecks for AI Builders</h1>
+  <div class="byline"><span class="avatar">AR</span> Akhil Reddy Danda · 29th November, 2026 · 2 min read</div>
+  <img class="hero" src="https://images.unsplash.com/photo-1464983953574-0892a716854b?w=1200&h=600&fit=crop" alt="From GPUs to Custom Silicon: The Real Cost and Energy Bottlenecks for AI Builders">
+  <p>If you’re building or scaling any serious AI product in 2026, compute is your main constraint. GPU and TPU supply is still a bloodsport, but the bigger shift is the wave of custom silicon—think NVIDIA’s Blackwell line, Google’s Trillium TPUs, and a raft of hyperscaler homebrew chips (Amazon’s Trainium, Microsoft’s Maia). Why does this matter for engineers? Because <strong>inference cost and energy draw</strong> are no longer hypothetical—they’re make or break in prod.</p><h2>Custom Silicon Means Real (But Not Free) Gains</h2><p>Custom chips are cutting per-token inference cost for LLMs by 40-60% compared to 2024-era silicon, but with caveats. Most datacenters can’t retrofit overnight. The transition is patchy: you might be running your model on Blackwells in one region, and legacy A100s or Orin clusters elsewhere. This inconsistency forces devs to profile workloads for multiple architectures and optimize model footprints aggressively.</p><h2>Datacenter Buildouts Are Hitting the Energy Wall</h2><p>Massive datacenter expansions (hello, Oklahoma and Sweden) are running up against power grid limits. If you’re serving LLMs to millions, energy cost is now at the top of your infra budget. Engineers are being asked to quantify the carbon and watt costs of every new feature. Deploying a new GPT-5 endpoint? Expect to justify it in $/kWh and CO2e.</p><h2>Why You Need to Care</h2><p>The upshot: Engineers have to design for hardware variability, cost-aware inference, and energy accounting. If you’re not optimizing for your actual chip mix and power envelope, your product is at risk of being outpriced or throttled. The ‘infinite cloud’ myth is dead—compute is a first-class product constraint, and that’s not changing soon.</p>
+  <div class="sharebar">
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-11-29-silicon-bottlenecks-chips-inference-costs.html" target="_blank">in Share on LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-11-29-silicon-bottlenecks-chips-inference-costs.html&text=From%20GPUs%20to%20Custom%20Silicon%3A%20The%20Real%20Cost%20and%20Energy%20Bottlenecks%20for%20AI%20Builders" target="_blank">𝕏 Post</a>
+  </div>
+  <div class="sources"><strong>Sources I read for this:</strong><ul><li><a href="https://www.semianalysis.com/p/ai-chip-supply-chain-2026" target="_blank" rel="noopener">Semianalysis: The 2026 Chip Supply Chain</a></li><li><a href="https://datacenterfrontier.com/energy/ai-data-center-energy-2026" target="_blank" rel="noopener">Data Center Frontier: Energy Demands of AI</a></li><li><a href="https://www.theverge.com/2026/11/10/custom-silicon-nvidia-trillium-maia" target="_blank" rel="noopener">The Verge: Custom Silicon Arms Race</a></li></ul></div>
+  <a class="backlink" href="../index.html">← More from Reddy Pulse</a>
+</article>
+<footer>© Akhil Reddy Danda · <a href="../index.html">Reddy Pulse</a> · <a href="../feed.xml">Follow via RSS</a></footer>
+</body></html>
