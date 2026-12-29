@@ -14292,5 +14292,74 @@
     "url": "https://www.statista.com/topics/9749/aircraft-maintenance-market/"
    }
   ]
+ },
+ {
+  "slug": "2026-12-29-agentic-coding-eval-mcp-loop",
+  "date": "2026-12-29",
+  "category": "AI & Developers",
+  "title": "Agentic Coding Gets Real: Claude Code, Spec-Driven Prompts, and Eval-First Loops in 2026",
+  "summary": "AI isn’t just writing code—it’s running in the loop now. Here’s how devs are actually using agentic frameworks, eval pipelines, and tool servers to ship faster (and saner).",
+  "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200&h=600&fit=crop",
+  "body": "<p>We're past the hype phase: agentic coding is starting to stick for real-world devs. It’s not just about asking Claude or GPT for a code snippet—it's letting AI agents plan, act, verify, and fix, in real loops, often running directly inside your toolchain. This matters because it closes the gap between code suggestion and actual shipping software. No more 'it compiles, ship it'—the agent stays in the loop until the tests pass and the spec is real.</p>\n\n<h2>Claude Code and Loop Engineering</h2>\n<p>The best practitioners I know are running Claude Code or similar models not just as chatbots, but as <strong>autonomous actors</strong>. They use tool servers, like the new MCP stack, to give the agent controlled access to the repo, the shell, or even cloud APIs. The loop looks like this: plan a change (in natural language), act (edit/test/run), verify (evals/checks), and fix (patch, retry, or escalate). Why does this matter? Because it automates the boring grind, but keeps humans in charge of the spec. That’s a fundamental shift: agents aren’t replacing us, they’re enforcing our intent at scale.</p>\n\n<h2>Spec-Driven Prompting and Eval-Driven Dev</h2>\n<p>Spec-first prompting is my current favorite trick. Instead of handing the AI an ill-defined \"add a feature\", you give it a structured spec—input/output types, edge cases, non-goals. The agent then generates code, but more importantly, it also generates and runs the evals. <strong>Eval-driven development</strong> is now tractable. This is huge for reliability: your AI doesn't just write code, it proves the code works against real criteria before merging. We need this, especially as codebases grow and humans can’t review every corner.</p>\n\n<h2>Pair-Programming, Upgraded</h2>\n<p>AI pair-programming isn’t about autocomplete anymore. It’s about spinning up an agent that can reason about your codebase, run its own feedback loop, and keep context across PRs. This gives us a new kind of collaboration: you focus on the what, the agent handles the messy details of the how—and checks itself as it goes. That’s a future I can use every day.</p>",
+  "sources": [
+   {
+    "title": "Anthropic launches Claude Code",
+    "url": "https://www.anthropic.com/news/claude-code"
+   },
+   {
+    "title": "Spec-Driven Prompting and AI Agents in Practice",
+    "url": "https://www.latent.space/p/spec-prompting"
+   },
+   {
+    "title": "AI Agents and Eval Loops: The New Workflow",
+    "url": "https://www.stackoverflow.blog/2026/12/ai-dev-workflows"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-29-silicon-landscape-inference-costs",
+  "date": "2026-12-29",
+  "category": "Compute",
+  "title": "GPUs, Supply Pinch, and Inference Bills: The 2026 Compute Crunch for AI Builders",
+  "summary": "Between supply chain snarls, sky-high inference costs, and new chips from every major player, compute is the bottleneck—and engineers need to adapt fast.",
+  "image": "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?w=1200&h=600&fit=crop",
+  "body": "<p>The 2026 silicon landscape is chaos for anyone shipping AI: GPU/TPU scarcity is back, inference costs are up, and datacenter buildouts can barely keep up. The energy bill is as scary as the silicon bill. Why does this hit engineers? Because shipping an AI feature is now as much about cost, latency, and carbon as model quality.</p>\n\n<h2>Supply Chain Headaches</h2>\n<p>Even with Nvidia shipping the H200 and Google rolling out new TPUs, lead times for high-end accelerators are stretching. Custom silicon (AI-specific ASICs) is finally hitting the market, but mostly for hyperscalers. For indie teams and startups? Still mostly stuck on cloud queues for access. This matters because compute rationing is real: if you can't get the hardware, your fancy new AI agent is just a demo, not a product.</p>\n\n<h2>Inference Gets Pricey</h2>\n<p>Model inference costs are up—not just from chip scarcity, but from rising datacenter energy costs (thanks, AI boom). The economics here are blunt: every eval loop, agentic workflow, or spec-driven check is another compute bill. Engineers have to think about quantization, model distillation, and clever batching to keep features affordable. I’ve seen teams cut inference spend 40% just by moving to more aggressive mixed-precision or by batching eval runs in CI.</p>\n\n<h2>Energy and Carbon: Not Just Buzzwords</h2>\n<p>Energy usage now shows up on the product roadmap. Data centers are fighting for green energy in every region, and customers are asking about carbon impact. For engineers, this means rethinking when/where to run heavy AI, using client-side inference, or even turning on/off features based on energy load. It’s not just the right thing: it’s a real constraint when shipping scalable AI.</p>\n\n<p>Bottom line: if you’re building with AI, you now need to be half-ops, half-econ, and always ready to pivot silicon or optimize code. AI’s future isn’t just smarter—it’s way more scrappy when it comes to compute.</p>",
+  "sources": [
+   {
+    "title": "Nvidia’s H200 and the New GPU Landscape",
+    "url": "https://www.semiaccurate.com/2026/12/nvidia-h200-launch"
+   },
+   {
+    "title": "AI Datacenters Grapple with Energy Costs",
+    "url": "https://www.datacenterdynamics.com/en/news/ai-datacenter-energy-2026"
+   },
+   {
+    "title": "The Supply Chain Squeeze for AI Chips",
+    "url": "https://www.techcrunch.com/2026/12/ai-chip-shortage"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-29-microsoft-feature-lessons-frontier",
+  "date": "2026-12-29",
+  "category": "Microsoft",
+  "title": "What Microsoft Should Copy Next: Self-Evaluating Agents, Open Tool APIs, and Spec-Interop",
+  "summary": "Copilot is good, but Anthropic, OpenAI, and Google are pushing past with agentic APIs, eval-first dev, and open toolchains. Here’s what I want to see from Redmond—no more half-measures.",
+  "image": "https://images.unsplash.com/photo-1505761671935-60b3a7427bad?w=1200&h=600&fit=crop",
+  "body": "<p>Microsoft’s AI stack—Copilot, GitHub, Azure ML—is strong, but the frontier labs (OpenAI, Anthropic, Google) are moving faster where it actually matters: agent workflows, eval-driven APIs, and open, spec-first toolchains. Here’s what we should learn—engineer-to-engineer, not just as product copycats.</p>\n\n<h2>Self-Evaluating Agents, Not Just Copilots</h2>\n<p>OpenAI’s eval-centric APIs and Anthropic’s agentic Claude Code are setting a new standard: every agent run is coupled with auto-generated evals before it lands in prod. Microsoft’s Copilot is still too much of a type-ahead. We need: built-in eval loops in Copilot PRs, with agent self-correction before the user even sees the suggestion. Less \"did this help?\" popups, more \"here’s how the code passed your spec\" receipts, built in.</p>\n\n<h2>Open Tool APIs and MCP-Style Tool Servers</h2>\n<p>Anthropic’s tool servers (like MCP) are wide open, letting agents call shell, data, and repo tools via clean APIs. Azure and GitHub need this <strong>yesterday</strong>: a standardized, extensible interface for agents to access build tools, linters, and CI/CD. Right now, every Copilot extension is a snowflake. We need an open platform, so anyone can build or swap in agent tools—just like plug-ins, but for actual dev workflows.</p>\n\n<h2>Spec Interop: No More Walled Gardens</h2>\n<p>Spec-driven prompting is the game-changer. I want to see the next Azure DevOps/GitHub Copilot feature accept and export structured specs—YAML, JSON, OpenAPI, you name it—so agents (from MS or anyone else) can reason about tasks, write code, and generate tests <strong>interchangeably</strong>. It’s time we drop proprietary spec formats and start building for real interop.</p>\n\n<p>Redmond builds the best dev platforms when it embraces open, self-correcting, and interop-first engineering. Let’s lead, not just follow, on the next AI wave.</p>",
+  "sources": [
+   {
+    "title": "Anthropic’s Claude Code and Tool Servers",
+    "url": "https://www.anthropic.com/news/claude-code"
+   },
+   {
+    "title": "OpenAI API and Eval Integration",
+    "url": "https://platform.openai.com/docs/guides/evals"
+   },
+   {
+    "title": "Spec-Driven Development in Modern Toolchains",
+    "url": "https://martinfowler.com/articles/spec-driven-dev.html"
+   }
+  ]
  }
 ]
