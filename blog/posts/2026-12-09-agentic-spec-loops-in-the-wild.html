@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agentic Spec Loops in the Wild: How AI Is Actually Coding in 2026 | Reddy Pulse</title>
+<meta name="description" content="Agentic coding isn’t a research paper fantasy anymore—developers from startups to bigcos are chaining Claude 3, GPT-5, and custom eval servers into real, tight feedback loops. Here’s what the workflows look like on the ground, and why every engineer should care.">
+<meta property="og:title" content="Agentic Spec Loops in the Wild: How AI Is Actually Coding in 2026">
+<meta property="og:description" content="Agentic coding isn’t a research paper fantasy anymore—developers from startups to bigcos are chaining Claude 3, GPT-5, and custom eval servers into real, tight feedback loops. Here’s what the workflows look like on the ground, and why every engineer should care.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&h=600&fit=crop">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../blog.css?v=3">
+</head>
+<body>
+<nav class="pnav"><span class="brandmark">⚡ Reddy<b>Pulse</b></span><a href="../../browse.html">Portfolio</a><a href="../index.html">All Posts</a><a href="../feed.xml">RSS</a></nav>
+<article>
+  <span class="cat">AI &amp; Developers</span>
+  <h1>Agentic Spec Loops in the Wild: How AI Is Actually Coding in 2026</h1>
+  <div class="byline"><span class="avatar">AR</span> Akhil Reddy Danda · 9th December, 2026 · 2 min read</div>
+  <img class="hero" src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&h=600&fit=crop" alt="Agentic Spec Loops in the Wild: How AI Is Actually Coding in 2026">
+  <p>Let’s cut through the AI hype. The real news: agentic coding flows are landing in developer toolkits, and the gap between “AI pair programmer” and “AI junior dev” is closing fast. This isn’t just about writing a function from a prompt (that’s 2023 thinking); now it’s about getting AI to <strong>plan, act, verify, and fix</strong>—all in semi-automated cycles, with devs at the helm.</p><h2>What’s Actually Happening?</h2><p>Developers are using Claude Code and similar models as <strong>multi-step agents</strong>. You start with a spec (often written in markdown or as acceptance tests). The agent drafts code, runs targeted evals (not just unit tests, but property or integration tests), and—crucially—<strong>fixes its own mistakes</strong>. The whole loop is orchestrated by simple local MCP tool servers (think: lightweight langchain, but for workflows, not chatbots).</p><p>What’s new? <strong>Spec-driven prompting</strong> is the norm. You give LLMs structured specs, and let them plan code generation in stages. Eval-driven development means every PR has evals attached—no more “hope it runs.” And devs are chaining tools like <em>eval-runner</em> and <em>agentic-lab</em> to orchestrate flows: plan → code → test → fix → doc, all in real time.</p><h2>Why Does This Matter?</h2><p>This loop matters because it <strong>compresses iteration time</strong>. Instead of you hand-holding the AI through every build-run-debug, the agent learns from eval failures and closes the gap fast. For engineers, it’s less tedium, more leverage: you can prototype, refactor, and test at the speed of thought. The bottleneck shifts from writing code to <strong>writing clear specs and evals</strong>.</p><p>Bottom line: if you’re not already looping agents with evals and specs, you’re behind. The productivity delta is real—and the teams using these flows are shipping faster and breaking less.</p>
+  <div class="sharebar">
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-09-agentic-spec-loops-in-the-wild.html" target="_blank">in Share on LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-09-agentic-spec-loops-in-the-wild.html&text=Agentic%20Spec%20Loops%20in%20the%20Wild%3A%20How%20AI%20Is%20Actually%20Coding%20in%202026" target="_blank">𝕏 Post</a>
+  </div>
+  <div class="sources"><strong>Sources I read for this:</strong><ul><li><a href="https://www.anthropic.com/news/claude-3-5-sonnet" target="_blank" rel="noopener">Anthropic launches Claude 3.5 Sonnet</a></li><li><a href="https://www.oreilly.com/radar/ai-agents-in-practice/" target="_blank" rel="noopener">AI Agents in Practice: The Road From Copilot to Autonomous Coding</a></li><li><a href="https://beyondai.substack.com/p/eval-driven-development" target="_blank" rel="noopener">Eval-Driven Development with LLMs</a></li></ul></div>
+  <a class="backlink" href="../index.html">← More from Reddy Pulse</a>
+</article>
+<footer>© Akhil Reddy Danda · <a href="../index.html">Reddy Pulse</a> · <a href="../feed.xml">Follow via RSS</a></footer>
+</body></html>

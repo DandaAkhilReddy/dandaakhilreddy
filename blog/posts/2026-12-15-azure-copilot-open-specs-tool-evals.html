@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Azure, Copilot, and the Case for Open Specs and Toolable Evals | Reddy Pulse</title>
+<meta name="description" content="Microsoft’s AI platforms are powerful, but too closed. Engineers need open spec interfaces and eval hooks—here’s what Microsoft should take from Anthropic and Google.">
+<meta property="og:title" content="Azure, Copilot, and the Case for Open Specs and Toolable Evals">
+<meta property="og:description" content="Microsoft’s AI platforms are powerful, but too closed. Engineers need open spec interfaces and eval hooks—here’s what Microsoft should take from Anthropic and Google.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../blog.css?v=3">
+</head>
+<body>
+<nav class="pnav"><span class="brandmark">⚡ Reddy<b>Pulse</b></span><a href="../../browse.html">Portfolio</a><a href="../index.html">All Posts</a><a href="../feed.xml">RSS</a></nav>
+<article>
+  <span class="cat">Microsoft</span>
+  <h1>Azure, Copilot, and the Case for Open Specs and Toolable Evals</h1>
+  <div class="byline"><span class="avatar">AR</span> Akhil Reddy Danda · 15th December, 2026 · 2 min read</div>
+  <img class="hero" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop" alt="Azure, Copilot, and the Case for Open Specs and Toolable Evals">
+  <p>Microsoft has made Copilot and Azure the default AI stack for millions, but the platforms are still too much of a black box for serious engineering. <strong>If you’re building agentic workflows, you want two things: open spec interfaces and programmable evals. Right now, Azure OpenAI and Copilot Studio don’t offer enough of either.</strong></p><h2>What Anthropic and Google Get Right</h2><p>Anthropic’s Claude 4.5 lets you define explicit, machine-readable task specs—YAML or JSON structures that serve as the agent’s north star. Google’s Vertex AI has pluggable eval harnesses that let you run your own tests after every LLM action. Both of these features let engineers trust, verify, and iterate—no more ‘guess what the model just did’ mystery.</p><h2>The Problem with Microsoft’s Current Approach</h2><p>Today, Copilot and Azure AI use proprietary hooks and closed toolchains. You can barely inject your own tool servers, and running custom evals means hacking together Azure Functions or wiring up extra CI jobs. <strong>This slows down real-world workflows and puts Microsoft at risk of losing power users to more open competitors.</strong></p><h2>What Microsoft Needs to Do Now</h2><p>First, Azure should ship a standardized, open spec schema for all agentic and Copilot tasks—let engineers define APIs and expectations in JSON/YAML, not a magic GUI. Second, every LLM workflow should allow user-supplied eval scripts, with proper logging and override support. <strong>These aren’t ‘nice to haves’; they’re table stakes for credible AI engineering at scale.</strong></p><p>If Microsoft wants to stay ahead, it can’t just chase model quality—it must open up the platform’s plumbing, or risk losing the engineers who matter most.</p>
+  <div class="sharebar">
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-15-azure-copilot-open-specs-tool-evals.html" target="_blank">in Share on LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-15-azure-copilot-open-specs-tool-evals.html&text=Azure%2C%20Copilot%2C%20and%20the%20Case%20for%20Open%20Specs%20and%20Toolable%20Evals" target="_blank">𝕏 Post</a>
+  </div>
+  <div class="sources"><strong>Sources I read for this:</strong><ul><li><a href="https://docs.anthropic.com/claude/reference/overview" target="_blank" rel="noopener">Anthropic Claude 4.5 API Docs</a></li><li><a href="https://cloud.google.com/vertex-ai/docs/evaluation/overview" target="_blank" rel="noopener">Google: Vertex AI Extensions and Eval</a></li><li><a href="https://learn.microsoft.com/en-us/copilot-studio/roadmap" target="_blank" rel="noopener">Microsoft: Copilot Studio Roadmap</a></li></ul></div>
+  <a class="backlink" href="../index.html">← More from Reddy Pulse</a>
+</article>
+<footer>© Akhil Reddy Danda · <a href="../index.html">Reddy Pulse</a> · <a href="../feed.xml">Follow via RSS</a></footer>
+</body></html>

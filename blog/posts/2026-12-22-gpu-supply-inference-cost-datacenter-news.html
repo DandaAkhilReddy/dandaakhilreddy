@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GPU Supply, Inference Costs, and the Datacenter Race: What AI Engineers Need to Track | Reddy Pulse</title>
+<meta name="description" content="AI is bottlenecked by hardware, not algorithms. Here’s what engineers need to know as GPU supply chains shift, inference costs whiplash, and custom silicon changes the datacenter math.">
+<meta property="og:title" content="GPU Supply, Inference Costs, and the Datacenter Race: What AI Engineers Need to Track">
+<meta property="og:description" content="AI is bottlenecked by hardware, not algorithms. Here’s what engineers need to know as GPU supply chains shift, inference costs whiplash, and custom silicon changes the datacenter math.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&h=600&fit=crop">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../blog.css?v=3">
+</head>
+<body>
+<nav class="pnav"><span class="brandmark">⚡ Reddy<b>Pulse</b></span><a href="../../browse.html">Portfolio</a><a href="../index.html">All Posts</a><a href="../feed.xml">RSS</a></nav>
+<article>
+  <span class="cat">Compute</span>
+  <h1>GPU Supply, Inference Costs, and the Datacenter Race: What AI Engineers Need to Track</h1>
+  <div class="byline"><span class="avatar">AR</span> Akhil Reddy Danda · 22nd December, 2026 · 2 min read</div>
+  <img class="hero" src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&h=600&fit=crop" alt="GPU Supply, Inference Costs, and the Datacenter Race: What AI Engineers Need to Track">
+  <p>Let’s cut through the hype: AI progress today is gated by compute. The biggest news this month? Nvidia’s new H120 GPUs and Google’s fifth-gen TPUs are finally landing in the wild, but the <strong>supply chain is still tight</strong>. Cloud providers are rationing access—so unless you’re at FAANG scale (or Microsoft), you’re probably waiting in a queue for high-memory nodes.</p><h2>Inference Cost Volatility</h2><p>Inference costs swung <strong>30-40% up and down</strong> this quarter. Why? Energy pricing, supply chain hiccups (Taiwan fab slowdowns), and demand spikes from new LLM launches. If your AI product ships in prod, you should be modeling TCO <em>per user query</em>, not just monthly averages. I’ve seen startups burned by surprise cost overruns the moment their usage graph bends up.</p><h2>Custom Silicon and Datacenter Build-Outs</h2><p>Amazon’s Graviton chips, Meta’s new inference ASICs, and Microsoft’s Maia/CB200 are now real alternatives for <strong>low-latency inference</strong>. If you’re only targeting Nvidia CUDA, you’re missing out—multi-vendor support will be mandatory as the market fragments. Datacenter build-outs are racing to keep up (Microsoft opened three new hyperscale regions this quarter), but <strong>power and cooling</strong> are the new rate limiters. Engineers: how your models are tuned for energy use will hit your bottom line as much as your model quality.</p><h2>Why It Matters</h2><p>AI infra isn’t "infinite"—every architecture choice has cost, latency, and supply chain risk baked in. You need to <strong>design for portability</strong> (think: ONNX, TVM, or Triton) and be ready to switch silicon if you want to ship reliably in 2027. Don’t treat compute as an afterthought: it’s the real bottleneck, and it’s getting more political by the month.</p>
+  <div class="sharebar">
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-22-gpu-supply-inference-cost-datacenter-news.html" target="_blank">in Share on LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-22-gpu-supply-inference-cost-datacenter-news.html&text=GPU%20Supply%2C%20Inference%20Costs%2C%20and%20the%20Datacenter%20Race%3A%20What%20AI%20Engineers%20Need%20to%20Track" target="_blank">𝕏 Post</a>
+  </div>
+  <div class="sources"><strong>Sources I read for this:</strong><ul><li><a href="https://www.tomshardware.com/news/nvidia-h120-datacenter-supply" target="_blank" rel="noopener">Nvidia H120 and Datacenter Supply Update</a></li><li><a href="https://cloud.google.com/blog/products/ai-machine-learning/introducing-tpu-v5" target="_blank" rel="noopener">Google Cloud: Next-Gen TPU Launch</a></li><li><a href="https://www.datacenterdynamics.com/en/analysis/the-power-problem-how-ai-is-stressing-energy-infrastructure/" target="_blank" rel="noopener">Data Center Dynamics: AI Power Constraints</a></li></ul></div>
+  <a class="backlink" href="../index.html">← More from Reddy Pulse</a>
+</article>
+<footer>© Akhil Reddy Danda · <a href="../index.html">Reddy Pulse</a> · <a href="../feed.xml">Follow via RSS</a></footer>
+</body></html>

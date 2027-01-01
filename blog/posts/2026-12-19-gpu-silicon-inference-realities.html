@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GPUs, Custom Silicon, and Inference Costs: What Engineers Need to Know Right Now | Reddy Pulse</title>
+<meta name="description" content="GPU supply, custom silicon, and inference pricing are shifting fast as datacenter build-outs collide with energy costs. Engineers need to rethink how (and where) they run AI workloads—what’s actually sustainable, and what’s vapor.">
+<meta property="og:title" content="GPUs, Custom Silicon, and Inference Costs: What Engineers Need to Know Right Now">
+<meta property="og:description" content="GPU supply, custom silicon, and inference pricing are shifting fast as datacenter build-outs collide with energy costs. Engineers need to rethink how (and where) they run AI workloads—what’s actually sustainable, and what’s vapor.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../blog.css?v=3">
+</head>
+<body>
+<nav class="pnav"><span class="brandmark">⚡ Reddy<b>Pulse</b></span><a href="../../browse.html">Portfolio</a><a href="../index.html">All Posts</a><a href="../feed.xml">RSS</a></nav>
+<article>
+  <span class="cat">Compute</span>
+  <h1>GPUs, Custom Silicon, and Inference Costs: What Engineers Need to Know Right Now</h1>
+  <div class="byline"><span class="avatar">AR</span> Akhil Reddy Danda · 19th December, 2026 · 2 min read</div>
+  <img class="hero" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop" alt="GPUs, Custom Silicon, and Inference Costs: What Engineers Need to Know Right Now">
+  <p>2026 is the year the GPU bottleneck got real. NVIDIA’s new Hopper cards are everywhere, but good luck sourcing them unless you’re an enterprise or cloud provider. TPUs and custom silicon (like Amazon’s Trainium, Google’s Axion) are scaling up, but with <strong>quirky toolchains</strong> and vendor lock-in. Meanwhile, datacenter build-outs are finally hitting local zoning and energy limits—meaning regional availability is patchy, and inference costs aren’t dropping as fast as you’d hope.</p><h2>Inference Is All About Energy</h2><p>The real hidden cost: energy. Every engineer running large models at scale needs to worry about where their code lands. Inference pricing isn’t just cloud markup—it’s tied to real-world kilowatt-hours and cooling. If you’re not optimizing for model size, batching, or quantizing, you’re burning margin. The days of ‘just scale it’ are over—most teams I know are running hybrid inference: local for development, cloud for production, and edge for latency-critical tasks.</p><h2>Chips Supply Chain and Developer Reality</h2><p>The chips supply chain is still fragile. Taiwan, South Korea, and the U.S. are throwing money at fabs, but lead times haven’t dropped much, and ‘spot’ pricing for GPUs is a thing now. For engineers, this means API quotas, region-specific failure modes, and a push to rework models to fit whatever silicon is available. It’s not just a hardware story—tooling and frameworks (Triton, XLA, vLLM) are evolving to abstract away some of the pain, but you still need to know what runs where.</p><p>Bottom line: If you’re shipping AI, you <strong>have</strong> to care about compute. Not just at the ops level, but at the code level: what’s portable, what’s efficient, and what breaks when your region runs out of GPUs. Engineers who ignore this get burned—those who tune for the new silicon reality ship faster, cheaper, and more reliably.</p>
+  <div class="sharebar">
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-19-gpu-silicon-inference-realities.html" target="_blank">in Share on LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-19-gpu-silicon-inference-realities.html&text=GPUs%2C%20Custom%20Silicon%2C%20and%20Inference%20Costs%3A%20What%20Engineers%20Need%20to%20Know%20Right%20Now" target="_blank">𝕏 Post</a>
+  </div>
+  <div class="sources"><strong>Sources I read for this:</strong><ul><li><a href="https://www.semiconductordigest.com/gpu-supply-chain-2026/" target="_blank" rel="noopener">Semiconductor Digest: GPU Supply Chain Updates</a></li><li><a href="https://www.theverge.com/2026/12/datacenter-energy-limits" target="_blank" rel="noopener">The Verge: Datacenter Energy Limits</a></li><li><a href="https://cloud.google.com/blog/topics/ai-ml/custom-silicon-2026" target="_blank" rel="noopener">Google Cloud Blog: Custom Silicon for AI</a></li></ul></div>
+  <a class="backlink" href="../index.html">← More from Reddy Pulse</a>
+</article>
+<footer>© Akhil Reddy Danda · <a href="../index.html">Reddy Pulse</a> · <a href="../feed.xml">Follow via RSS</a></footer>
+</body></html>

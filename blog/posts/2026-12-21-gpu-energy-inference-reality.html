@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GPUs, Inference Costs, and the Real Energy Crunch for AI Builders | Reddy Pulse</title>
+<meta name="description" content="GPU supply is stabilizing, but inference costs and datacenter power limits are the new bottlenecks for anyone shipping AI. What this means for everyday engineering.">
+<meta property="og:title" content="GPUs, Inference Costs, and the Real Energy Crunch for AI Builders">
+<meta property="og:description" content="GPU supply is stabilizing, but inference costs and datacenter power limits are the new bottlenecks for anyone shipping AI. What this means for everyday engineering.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&h=600&fit=crop">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../blog.css?v=3">
+</head>
+<body>
+<nav class="pnav"><span class="brandmark">⚡ Reddy<b>Pulse</b></span><a href="../../browse.html">Portfolio</a><a href="../index.html">All Posts</a><a href="../feed.xml">RSS</a></nav>
+<article>
+  <span class="cat">Compute</span>
+  <h1>GPUs, Inference Costs, and the Real Energy Crunch for AI Builders</h1>
+  <div class="byline"><span class="avatar">AR</span> Akhil Reddy Danda · 21st December, 2026 · 2 min read</div>
+  <img class="hero" src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&h=600&fit=crop" alt="GPUs, Inference Costs, and the Real Energy Crunch for AI Builders">
+  <p>Six months ago, GPU availability ruled every AI conversation. Now? The real constraint is power—literally. Datacenter build-outs in the US and EU are hitting regional energy caps. Even with Nvidia’s latest Blackwell cards and custom silicon (thank you, Qualcomm and Google), every inference run is a negotiation with watts and dollars.</p><h2>What’s Actually Changing for Engineers</h2><p>First, <strong>inference costs</strong> are front-and-center. Running a 70B+ model isn’t just expensive, it’s sometimes impossible if your provider is throttled by the grid. That’s forced teams (mine included) to rearchitect for smart batching, low-precision quantization, and aggressive model distillation. “Just scale it” is dead; now it’s “fit it, shrink it, cache it.”</p><p>Second, custom silicon isn’t a magic bullet. Google’s Trillium TPUs and Microsoft’s Maia/CPUs help, but each brings quirks: unique compilers, new bugs, and optimization overheads. I’ve lost days to “device not supported” errors and silent precision drops. Engineering for heterogenous silicon is now a core skill—if you aren’t profiling for energy and latency on each target, you’re shipping blind.</p><h2>Why Energy Matters More Than Hype</h2><p>Power isn’t just a cost; it’s a velocity limiter. When inference is throttled at the datacenter level, your deployment SLOs crater. That means more failed launches, missed deadlines, and end-user frustration. I now obsess over model cards and infra dashboards, not just my API latency.</p><p>Finally, the chip supply chain is less wild than 2024, but it’s not “solved.” Floods, fires, geopolitics—one hiccup can still domino through your AI roadmap. Have a fallback plan; multi-cloud deployments are insurance, not luxury.</p><p>My advice: treat compute like a first-class citizen. Track every watt, every inference dollar, and don’t trust your vendor’s rosy projections. The new reality is: if you aren’t engineering for energy, you’re not engineering for scale.</p>
+  <div class="sharebar">
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-21-gpu-energy-inference-reality.html" target="_blank">in Share on LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-21-gpu-energy-inference-reality.html&text=GPUs%2C%20Inference%20Costs%2C%20and%20the%20Real%20Energy%20Crunch%20for%20AI%20Builders" target="_blank">𝕏 Post</a>
+  </div>
+  <div class="sources"><strong>Sources I read for this:</strong><ul><li><a href="https://www.theregister.com/2026/10/30/nvidia-blackwell-analysis/" target="_blank" rel="noopener">Nvidia Blackwell GPU Launch and Datacenter Impact</a></li><li><a href="https://www.datacenterdynamics.com/en/analysis/us-datacenters-power-shortage-2026/" target="_blank" rel="noopener">The Datacenter Power Crunch Is Here</a></li><li><a href="https://www.nextplatform.com/2026/11/15/ai-chips-custom-inference/" target="_blank" rel="noopener">Custom AI Chips: Trillium, Maia, and the Road Ahead</a></li></ul></div>
+  <a class="backlink" href="../index.html">← More from Reddy Pulse</a>
+</article>
+<footer>© Akhil Reddy Danda · <a href="../index.html">Reddy Pulse</a> · <a href="../feed.xml">Follow via RSS</a></footer>
+</body></html>

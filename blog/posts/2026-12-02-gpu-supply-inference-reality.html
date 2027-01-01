@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GPU Supply, Inference Costs, and the Hard Truth for AI Builders in 2026 | Reddy Pulse</title>
+<meta name="description" content="GPUs and custom silicon are still the bottleneck for AI, with supply chain headaches and rising inference costs hitting everyone—even FAANG. Here’s why this matters for engineers, and what you need to know if you’re shipping real-world AI apps.">
+<meta property="og:title" content="GPU Supply, Inference Costs, and the Hard Truth for AI Builders in 2026">
+<meta property="og:description" content="GPUs and custom silicon are still the bottleneck for AI, with supply chain headaches and rising inference costs hitting everyone—even FAANG. Here’s why this matters for engineers, and what you need to know if you’re shipping real-world AI apps.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&h=600&fit=crop">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../blog.css?v=3">
+</head>
+<body>
+<nav class="pnav"><span class="brandmark">⚡ Reddy<b>Pulse</b></span><a href="../../browse.html">Portfolio</a><a href="../index.html">All Posts</a><a href="../feed.xml">RSS</a></nav>
+<article>
+  <span class="cat">Compute</span>
+  <h1>GPU Supply, Inference Costs, and the Hard Truth for AI Builders in 2026</h1>
+  <div class="byline"><span class="avatar">AR</span> Akhil Reddy Danda · 2nd December, 2026 · 2 min read</div>
+  <img class="hero" src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&h=600&fit=crop" alt="GPU Supply, Inference Costs, and the Hard Truth for AI Builders in 2026">
+  <p>There’s no bigger reality check for AI builders right now than the state of compute. <strong>GPU supply is still tight</strong>—especially for newer H200-class and Blackwell chips. Even the deep-pocketed hyperscalers are rationing clusters, and smaller teams are waiting weeks or months for access. Why? NVIDIA can’t make them fast enough, TSMC fabs are at max, and supply chains (especially for high-bandwidth memory) remain fragile.</p><p><strong>Inference costs are going up, not down</strong>. Everyone expected the usual cloud price race to kick in, but energy prices, supply constraints, and sheer demand have kept per-token inference surprisingly expensive—sometimes more than $2 per million tokens for latest-gen models. This matters for engineers because your product’s unit economics <em>depend</em> on inference efficiency, not just model quality.</p><p>Some teams are pivoting to <strong>custom silicon</strong> or niche cloud providers (think Groq, Cerebras, or even AWS Inferentia2) to squeeze out better cost/perf tradeoffs, but you have to re-architect your workloads to get the benefit. And if you want to deploy on-prem or hybrid for compliance? Good luck—power and cooling are a whole new challenge at AI scale.</p><p>Why care as an engineer? Because <strong>shipping a model in 2026 means budgeting for GPU time and understanding the real-world bottlenecks</strong>: memory bandwidth, I/O, and energy, not just FLOPS. You need to track what hardware your stack actually runs on, and plan for outages or price spikes. And if you’re running eval-driven dev loops or agentic toolchains, your inference costs multiply fast—test runs aren’t free anymore.</p><h2>What To Do</h2><p>Take compute architecture seriously when you design AI systems. Profile your inference, tune quantization, explore alternative silicon. And always, always read the fine print on your cloud provider’s quotas and pricing—because that next outage or surge might be what kills your shipping velocity.</p>
+  <div class="sharebar">
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-02-gpu-supply-inference-reality.html" target="_blank">in Share on LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-02-gpu-supply-inference-reality.html&text=GPU%20Supply%2C%20Inference%20Costs%2C%20and%20the%20Hard%20Truth%20for%20AI%20Builders%20in%202026" target="_blank">𝕏 Post</a>
+  </div>
+  <div class="sources"><strong>Sources I read for this:</strong><ul><li><a href="https://www.ft.com/content/6c3a4c72-5b42-11ee-bb26-080ad73c8862" target="_blank" rel="noopener">Nvidia’s Grip on AI Chips Tightens With Blackwell</a></li><li><a href="https://www.datacenterdynamics.com/en/analysis/ai-infrastructure-shortages/" target="_blank" rel="noopener">AI&#x27;s Compute Crunch: Why Chips and Power Are the Real Bottleneck</a></li><li><a href="https://www.theinformation.com/articles/cloud-inference-costs-ai" target="_blank" rel="noopener">Rising Cloud Inference Costs Challenge AI Startups</a></li></ul></div>
+  <a class="backlink" href="../index.html">← More from Reddy Pulse</a>
+</article>
+<footer>© Akhil Reddy Danda · <a href="../index.html">Reddy Pulse</a> · <a href="../feed.xml">Follow via RSS</a></footer>
+</body></html>

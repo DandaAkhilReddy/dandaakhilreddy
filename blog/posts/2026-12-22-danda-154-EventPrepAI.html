@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DANDA #154 — EventPrepAI: End Volunteer Scheduling Chaos for Major Nonprofit Events | Reddy Pulse</title>
+<meta name="description" content="Volunteer-heavy fundraising events lose millions to last-minute no-shows, scheduling errors, and role mismatches. EventPrepAI is an autonomous agent that ingests registration, skills, and availability data, then dynamically matches and confirms volunteers, flags gaps, and coordinates real-time schedule changes—saving money, reducing stress, and unlocking larger impact.">
+<meta property="og:title" content="DANDA #154 — EventPrepAI: End Volunteer Scheduling Chaos for Major Nonprofit Events">
+<meta property="og:description" content="Volunteer-heavy fundraising events lose millions to last-minute no-shows, scheduling errors, and role mismatches. EventPrepAI is an autonomous agent that ingests registration, skills, and availability data, then dynamically matches and confirms volunteers, flags gaps, and coordinates real-time schedule changes—saving money, reducing stress, and unlocking larger impact.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1464983953574-0892a716854b?w=1200&h=600&fit=crop">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../blog.css?v=3">
+</head>
+<body>
+<nav class="pnav"><span class="brandmark">⚡ Reddy<b>Pulse</b></span><a href="../../browse.html">Portfolio</a><a href="../index.html">All Posts</a><a href="../feed.xml">RSS</a></nav>
+<article>
+  <span class="cat cat-danda">Project DANDA</span>
+  <h1>DANDA #154 — EventPrepAI: End Volunteer Scheduling Chaos for Major Nonprofit Events</h1>
+  <div class="byline"><span class="avatar">AR</span> Akhil Reddy Danda · 22nd December, 2026 · 4 min read</div>
+  <img class="hero" src="https://images.unsplash.com/photo-1464983953574-0892a716854b?w=1200&h=600&fit=crop" alt="DANDA #154 — EventPrepAI: End Volunteer Scheduling Chaos for Major Nonprofit Events">
+  <p>Every year, thousands of large nonprofit fundraising events—marathons, galas, food drives—rely on armies of volunteers to succeed. Yet the volunteer coordination process is still a nightmare: last-minute no-shows, overbooked roles, underutilized skills, and confusion on the day-of. Nonprofits lose money, impact, and trust with their communities, while exhausted organizers scramble behind the scenes. It's time for AI-powered agentic automation to step in and end this chaos at its root.</p>
+
+<h2>The problem</h2>
+<p>Volunteer mismanagement is a silent drain on the nonprofit sector. In the U.S. alone, over 63 million people volunteer annually, contributing an estimated $187 billion in labor value. Major events (think: charity runs, big food distributions, annual galas) depend on 50–900+ volunteers per event. But up to 20% don't show up, and 35% report they were poorly matched to roles or confused about their assignments. Organizers lose hundreds of thousands per event in wasted labor, overtime, and last-minute fixes. According to VolunteerMatch, 72% of nonprofits cite "volunteer scheduling and coordination" as a top operational headache. Yet most still juggle spreadsheets, frantic texts, and endless email threads—zero automation, zero optimization, and zero live gap-detection.</p>
+
+<h2>The idea: EventPrepAI</h2>
+<p>EventPrepAI is an autonomous scheduling and orchestration agent for large, volunteer-driven nonprofit events. It ingests sign-up data, skills, certifications, and real-time availability, constructing a live event "volunteer graph." The agent proactively matches volunteers to optimal roles, confirms coverage, flags gaps, seeks backup, and dynamically reassigns as needs evolve (including live day-of changes). Human organizers remain in control, approving critical changes—but the agent handles the gruntwork, alerts, and optimization. No more chaos. No more lost dollars. No more disappointed volunteers.</p>
+
+<h2>Architecture</h2>
+<svg viewBox='0 0 760 440' style='background:#111;border-radius:8px' xmlns='http://www.w3.org/2000/svg'>
+  <defs>
+    <marker id='arrow' markerWidth='10' markerHeight='10' refX='7' refY='3' orient='auto' markerUnits='strokeWidth'>
+      <path d='M0,0 L0,6 L9,3 z' fill='#f5c518'/>
+    </marker>
+  </defs>
+  <!-- Inputs -->
+  <rect x='30' y='90' width='120' height='60' rx='12' fill='#222' stroke='#f5c518' stroke-width='2'/>
+  <text x='90' y='122' fill='#f5c518' font-size='16' font-family='sans-serif' text-anchor='middle'>Inputs</text>
+  <text x='90' y='142' fill='#aaa' font-size='12' font-family='sans-serif' text-anchor='middle'>Signup Forms, Skills, Availability, Certs</text>
+  <!-- Ingestion -->
+  <rect x='180' y='90' width='120' height='60' rx='12' fill='#222' stroke='#444' stroke-width='2'/>
+  <text x='240' y='122' fill='#fff' font-size='16' font-family='sans-serif' text-anchor='middle'>Ingestion</text>
+  <text x='240' y='142' fill='#aaa' font-size='12' font-family='sans-serif' text-anchor='middle'>Validation, Parsing</text>
+  <!-- Memory/Graph -->
+  <rect x='340' y='60' width='130' height='100' rx='12' fill='#222' stroke='#f5c518' stroke-width='2'/>
+  <text x='405' y='100' fill='#f5c518' font-size='16' font-family='sans-serif' text-anchor='middle'>Volunteer Graph</text>
+  <text x='405' y='120' fill='#aaa' font-size='12' font-family='sans-serif' text-anchor='middle'>Roles, Skills, Gaps</text>
+  <!-- Orchestrator -->
+  <rect x='510' y='90' width='130' height='60' rx='12' fill='#222' stroke='#444' stroke-width='2'/>
+  <text x='575' y='122' fill='#fff' font-size='16' font-family='sans-serif' text-anchor='middle'>Agent Orchestrator</text>
+  <text x='575' y='142' fill='#aaa' font-size='12' font-family='sans-serif' text-anchor='middle'>Matching, Alerts, Reassign</text>
+  <!-- Human Gate -->
+  <rect x='680' y='50' width='60' height='60' rx='12' fill='#333' stroke='#f5c518' stroke-width='2'/>
+  <text x='710' y='82' fill='#f5c518' font-size='14' font-family='sans-serif' text-anchor='middle'>Human Gate</text>
+  <!-- Action Layer -->
+  <rect x='680' y='150' width='60' height='100' rx='12' fill='#222' stroke='#f5c518' stroke-width='2'/>
+  <text x='710' y='180' fill='#f5c518' font-size='14' font-family='sans-serif' text-anchor='middle'>Action Layer</text>
+  <text x='710' y='200' fill='#aaa' font-size='11' font-family='sans-serif' text-anchor='middle'>Emails, SMS, Apps</text>
+  <!-- Arrows -->
+  <line x1='150' y1='120' x2='180' y2='120' stroke='#f5c518' stroke-width='3' marker-end='url(#arrow)' />
+  <line x1='300' y1='120' x2='340' y2='110' stroke='#f5c518' stroke-width='3' marker-end='url(#arrow)' />
+  <line x1='470' y1='110' x2='510' y2='120' stroke='#f5c518' stroke-width='3' marker-end='url(#arrow)' />
+  <line x1='640' y1='120' x2='680' y2='80' stroke='#f5c518' stroke-width='3' marker-end='url(#arrow)' />
+  <line x1='640' y1='120' x2='680' y2='180' stroke='#f5c518' stroke-width='3' marker-end='url(#arrow)' />
+  <!-- Feedback (Human Gate to Orchestrator) -->
+  <line x1='710' y1='110' x2='575' y2='170' stroke='#f5c518' stroke-width='2' marker-end='url(#arrow)' stroke-dasharray='7,6'/>
+</svg>
+<p><strong>How it works:</strong> Volunteer sign-ups, skill data, and availability flow into the Ingestion module, which validates and parses inputs. The structured data feeds the Volunteer Graph, mapping people, roles, and event needs. The Agent Orchestrator continuously matches volunteers to shifts and roles, flags gaps, and triggers alerts. The Human Gate lets organizers review and approve key reassignments. The Action Layer delivers personalized emails, SMS, and app notifications—confirming assignments and automating day-of changes. This live loop slashes last-minute chaos, keeps every role filled, and lets organizers scale with confidence.</p>
+
+<h2>Build plan (90 days)</h2>
+<p><strong>Wedge:</strong> Focus on 1,000-5,000 person fundraising runs and food drives (where last-minute chaos is most costly). Integrate with popular tools like SignupGenius, Google Sheets, and SMS platforms. <br><strong>Stack:</strong> Start with core agentic orchestration (data ingestion, graph-building, basic matching, email/SMS actions). Add live schedule gap detection, automatic backup/standby volunteer coordination, skill-based dynamic reassignments, and organizer approval flows. Integrate mobile app notifications and day-of live event interfaces.<br><strong>Pricing:</strong> Flat $250/event for up to 500 volunteers, $0.50/additional volunteer. Annual SaaS for large orgs at $2,500/year for unlimited events + premium support.</p>
+
+<h2>Why now</h2>
+<p>The nonprofit sector is under immense financial pressure (donations down, needs up)—maximizing volunteer value is existential. Yet few have tech teams or time to build their own tooling. AI orchestration has leapfrogged in capability—real-time data ingestion, LLM-based skill classification, and agentic automation are ready for production. Organizers and volunteers alike are burned out by chaos and eager for simple, reliable automation. The next decade's biggest events will be run by AI agents—and EventPrepAI is the wedge that gets us there, unlocking billions in impact and happier communities.</p>
+  <div class="sharebar">
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-22-danda-154-EventPrepAI.html" target="_blank">in Share on LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-22-danda-154-EventPrepAI.html&text=DANDA%20%23154%20%E2%80%94%20EventPrepAI%3A%20End%20Volunteer%20Scheduling%20Chaos%20for%20Major%20Nonprofit%20Events" target="_blank">𝕏 Post</a>
+  </div>
+  <div class="sources"><strong>Sources I read for this:</strong><ul><li><a href="https://americorps.gov/newsroom/press-releases/2023/americorps-releases-2023-volunteering-america-report" target="_blank" rel="noopener">Volunteering in America 2023 — AmeriCorps</a></li><li><a href="https://independentsector.org/value-of-volunteer-time-2023/" target="_blank" rel="noopener">The Value of Volunteer Time — Independent Sector</a></li><li><a href="https://solutions.volunteermatch.org/nonprofit-insights-report" target="_blank" rel="noopener">VolunteerMatch Nonprofit Insights Survey: Volunteer Management Pain Points</a></li></ul></div>
+  <a class="backlink" href="../index.html">← More from Reddy Pulse</a>
+</article>
+<footer>© Akhil Reddy Danda · <a href="../index.html">Reddy Pulse</a> · <a href="../feed.xml">Follow via RSS</a></footer>
+</body></html>

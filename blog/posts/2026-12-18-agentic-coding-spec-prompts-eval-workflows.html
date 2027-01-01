@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agentic Coding, Spec-Driven Prompts, and Eval Loops: What’s Actually Working for Engineers | Reddy Pulse</title>
+<meta name="description" content="The big leap this quarter isn’t a new LLM, it’s how engineers actually wield agentic coding tools: plan→act→verify→fix loops, spec-driven prompting, and always-on eval servers. Here’s what these workflows look like in production and why they matter.">
+<meta property="og:title" content="Agentic Coding, Spec-Driven Prompts, and Eval Loops: What’s Actually Working for Engineers">
+<meta property="og:description" content="The big leap this quarter isn’t a new LLM, it’s how engineers actually wield agentic coding tools: plan→act→verify→fix loops, spec-driven prompting, and always-on eval servers. Here’s what these workflows look like in production and why they matter.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&h=600&fit=crop">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../blog.css?v=3">
+</head>
+<body>
+<nav class="pnav"><span class="brandmark">⚡ Reddy<b>Pulse</b></span><a href="../../browse.html">Portfolio</a><a href="../index.html">All Posts</a><a href="../feed.xml">RSS</a></nav>
+<article>
+  <span class="cat">AI &amp; Developers</span>
+  <h1>Agentic Coding, Spec-Driven Prompts, and Eval Loops: What’s Actually Working for Engineers</h1>
+  <div class="byline"><span class="avatar">AR</span> Akhil Reddy Danda · 18th December, 2026 · 2 min read</div>
+  <img class="hero" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&h=600&fit=crop" alt="Agentic Coding, Spec-Driven Prompts, and Eval Loops: What’s Actually Working for Engineers">
+  <p>There’s a lot of noise about ‘AI coding agents’ but most engineers I know aren’t chasing the next hype model, they’re building real stuff using a toolbox of agentic workflows. The real shift lately? Coding isn’t a one-shot prompt anymore, it’s a continuous loop: <strong>plan → act → verify → fix</strong>. And this matters, because it’s the difference between fragile demos and shipped production features.</p><p>Take Claude Code. Instead of just spitting out code, it’s running <strong>spec-driven prompts</strong>—where your spec doc (or test file) guides every coding step. You give it constraints and acceptance criteria, not just ‘build X’. This is practical: it keeps the agent from wandering and makes failures reproducible, since you can rerun the same spec against new code. Engineers are getting used to tweaking prompts as <em>living specs</em>, not throwaway chat inputs.</p><p>Verification is the secret sauce. Agents now run their own evals—unit tests, lints, even fuzzing—after each action. If the eval fails, the loop continues. This isn’t just safety, it’s speed: you get to a working solution faster, and you know where things broke. It also means you can run agents as part of CI, with eval servers flagging regressions like a second set of eyes. The workflow is: you ship a spec, the agent acts, the eval server verifies, and cycles keep going until green.</p><p>What does this mean for us? Agents are moving from toy copilots to actual teammates. But the cost is a mindset shift: you have to be explicit about specs and verification up front. Half-baked prompts don’t cut it. And you start thinking in terms of failure loops and traceability. It’s less ‘AI magic’, more like a new discipline: <strong>agentic software engineering</strong>, where the prompt is a contract and the eval is your CI dashboard.</p>
+  <div class="sharebar">
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-18-agentic-coding-spec-prompts-eval-workflows.html" target="_blank">in Share on LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-18-agentic-coding-spec-prompts-eval-workflows.html&text=Agentic%20Coding%2C%20Spec-Driven%20Prompts%2C%20and%20Eval%20Loops%3A%20What%E2%80%99s%20Actually%20Working%20for%20Engineers" target="_blank">𝕏 Post</a>
+  </div>
+  <div class="sources"><strong>Sources I read for this:</strong><ul><li><a href="https://www.anthropic.com/news/claude-code" target="_blank" rel="noopener">Anthropic launches Claude Code</a></li><li><a href="https://www.latent.space/p/agent-loop" target="_blank" rel="noopener">AI Agents: The Plan–Act–Verify Loop</a></li><li><a href="https://a16z.com/ai-specs-code" target="_blank" rel="noopener">Spec-Driven Development with AI</a></li></ul></div>
+  <a class="backlink" href="../index.html">← More from Reddy Pulse</a>
+</article>
+<footer>© Akhil Reddy Danda · <a href="../index.html">Reddy Pulse</a> · <a href="../feed.xml">Follow via RSS</a></footer>
+</body></html>

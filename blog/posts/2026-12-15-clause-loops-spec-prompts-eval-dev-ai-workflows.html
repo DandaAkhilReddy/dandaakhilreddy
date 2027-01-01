@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clause, Loops, Specs, Evals: How AI Workflows Actually Look in 2026 | Reddy Pulse</title>
+<meta name="description" content="AI dev workflows are now dominated by agentic coding with powerful models like Claude, closed-loop engineering, and eval-driven iteration. Here’s what’s working for engineers—and where the headaches remain.">
+<meta property="og:title" content="Clause, Loops, Specs, Evals: How AI Workflows Actually Look in 2026">
+<meta property="og:description" content="AI dev workflows are now dominated by agentic coding with powerful models like Claude, closed-loop engineering, and eval-driven iteration. Here’s what’s working for engineers—and where the headaches remain.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=1200&h=600&fit=crop">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../blog.css?v=3">
+</head>
+<body>
+<nav class="pnav"><span class="brandmark">⚡ Reddy<b>Pulse</b></span><a href="../../browse.html">Portfolio</a><a href="../index.html">All Posts</a><a href="../feed.xml">RSS</a></nav>
+<article>
+  <span class="cat">AI &amp; Developers</span>
+  <h1>Clause, Loops, Specs, Evals: How AI Workflows Actually Look in 2026</h1>
+  <div class="byline"><span class="avatar">AR</span> Akhil Reddy Danda · 15th December, 2026 · 2 min read</div>
+  <img class="hero" src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=1200&h=600&fit=crop" alt="Clause, Loops, Specs, Evals: How AI Workflows Actually Look in 2026">
+  <p><strong>If you’re writing code with AI in 2026, you’re probably doing it with a loop, not just a prompt.</strong> The headline from this week’s AI news is Claude 4.5’s all-in-one agentic coding stack finally hitting open beta, but honestly, it just formalizes what engineers have been quietly hacking: plan→act→verify→fix loops, wired up to their own tools and test suites.</p><h2>Agentic Coding Is Real—And Useful (But Not Magic)</h2><p>Using Claude Code, I watched a Python web backend spec get auto-broken into implementation plans, then passed through a loop: code generated, tests run, failures fixed. This isn’t hands-free automation; I still step in for ambiguous logic or gnarly edge cases. <strong>But the time-to-first-draft is minutes, not hours.</strong> Spec-driven prompting is the backbone—clear, machine-readable specs yield much more reliable results than chatty, open-ended prompts. Engineers are writing YAML spec files as their new API contract, then watching the agent chew through with impressive fidelity.</p><h2>MCP Tool Servers: Your AI’s Swiss Army Knife</h2><p>Another practical trend is the rise of MCP (Multi-Context Protocol) tool servers. Instead of stuffing tools into the LLM context window, devs wire up a local server (think Flask or FastAPI) exposing custom API endpoints. The agent calls out for file I/O, HTTP fetch, or database queries—meaning it’s not boxed in by the LLM’s native toolset. This flexibility matters: it lets you run agents against real infrastructure, not just toy tasks.</p><h2>Eval-Driven Development: Trust, But Verify</h2><p>Finally, eval-driven development is everywhere. I see teams writing custom eval scripts (Python, JS, even bash) that run after every agentic code attempt, flagging regressions or hallucinations. <strong>This is critical—AI codegen is probabilistic, so you need a second, deterministic judge.</strong></p><p>The bottom line: modern AI coding is looping, spec-first, and eval-obsessed. It’s not a replacement for engineering skill—but it’s a serious force multiplier if you wield it right.</p>
+  <div class="sharebar">
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-15-clause-loops-spec-prompts-eval-dev-ai-workflows.html" target="_blank">in Share on LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-15-clause-loops-spec-prompts-eval-dev-ai-workflows.html&text=Clause%2C%20Loops%2C%20Specs%2C%20Evals%3A%20How%20AI%20Workflows%20Actually%20Look%20in%202026" target="_blank">𝕏 Post</a>
+  </div>
+  <div class="sources"><strong>Sources I read for this:</strong><ul><li><a href="https://www.anthropic.com/news/claude-4-5" target="_blank" rel="noopener">Anthropic: Introducing Claude 4.5</a></li><li><a href="https://www.benkuhn.net/llms/" target="_blank" rel="noopener">Ben Kuhn: How to use LLMs better</a></li><li><a href="https://simonwillison.net/2026/dec/claude-code-beta/" target="_blank" rel="noopener">Simon Willison: LLM tool use in the wild</a></li></ul></div>
+  <a class="backlink" href="../index.html">← More from Reddy Pulse</a>
+</article>
+<footer>© Akhil Reddy Danda · <a href="../index.html">Reddy Pulse</a> · <a href="../feed.xml">Follow via RSS</a></footer>
+</body></html>

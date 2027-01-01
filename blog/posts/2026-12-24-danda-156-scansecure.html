@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DANDA #156 — ScanSecure: Autonomous AI Agents to End Cargo Container Security Breaches at Ports | Reddy Pulse</title>
+<meta name="description" content="ScanSecure deploys AI agents to automate cargo container scan review, threat detection, and compliance triage—eliminating costly delays and catching what humans miss. The result: Faster, safer, and more trustworthy global supply chains.">
+<meta property="og:title" content="DANDA #156 — ScanSecure: Autonomous AI Agents to End Cargo Container Security Breaches at Ports">
+<meta property="og:description" content="ScanSecure deploys AI agents to automate cargo container scan review, threat detection, and compliance triage—eliminating costly delays and catching what humans miss. The result: Faster, safer, and more trustworthy global supply chains.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../blog.css?v=3">
+</head>
+<body>
+<nav class="pnav"><span class="brandmark">⚡ Reddy<b>Pulse</b></span><a href="../../browse.html">Portfolio</a><a href="../index.html">All Posts</a><a href="../feed.xml">RSS</a></nav>
+<article>
+  <span class="cat cat-danda">Project DANDA</span>
+  <h1>DANDA #156 — ScanSecure: Autonomous AI Agents to End Cargo Container Security Breaches at Ports</h1>
+  <div class="byline"><span class="avatar">AR</span> Akhil Reddy Danda · 24th December, 2026 · 4 min read</div>
+  <img class="hero" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop" alt="DANDA #156 — ScanSecure: Autonomous AI Agents to End Cargo Container Security Breaches at Ports">
+  <p>Every day, tens of millions of shipping containers pass through seaports worldwide. Customs agencies and terminal operators struggle to inspect even a small percentage for contraband, dangerous goods, or false manifests—leading to both security risks and massive delays when backlogs hit. The current process is slow, labor-intensive, and prone to human error. We're overdue for a radical upgrade.</p>
+
+<h2>The problem</h2>
+<p>US Customs and Border Protection screens over 11 million maritime containers annually, but only about 4-5% get physically inspected. In 2025, the global shipping container fleet surpassed 55 million units, with over 800 million container moves annually. Costs of undetected smuggling and security incidents (from narcotics to weapons) run into billions. Worse, in busy ports, scan backlogs can delay containers by 2–5 days—costing shippers up to $1000/day per late box and compounding supply chain woes. Human scan reviewers face fatigue and information overload, missing subtle threats or incorrectly flagging innocuous cargo, while compliance paperwork piles up and slows everyone down.</p>
+
+<h2>The idea: ScanSecure</h2>
+<p>ScanSecure is an AI-powered agentic automation platform for port authorities and terminal operators. It ingests X-ray/CT scan images, manifests, and risk profiles for arriving containers in real time. The system deploys a fleet of AI agents to autonomously inspect scans, cross-check manifests, flag anomalies, and suggest triage actions—routing high-risk containers for human review while fast-tracking clears. ScanSecure integrates with customs, port TOS, and security systems, generating audit trails for compliance and learning continuously from outcomes. The result: Drastically fewer security misses, 10x faster throughput, and millions in saved detention and labor costs for every major port.</p>
+
+<h2>Architecture</h2>
+<svg viewBox='0 0 760 440' style='background:#111; border-radius:16px' width='100%' height='360'>
+  <defs>
+    <marker id='arrow' markerWidth='10' markerHeight='10' refX='9' refY='5' orient='auto' markerUnits='strokeWidth'>
+      <polygon points='0,0 10,5 0,10' fill='#f5c518'/>
+    </marker>
+    <style>
+      .label{fill:#fff;font-size:17px;font-family:sans-serif}
+      .accent{stroke:#f5c518;stroke-width:3;fill:none}
+      .box{fill:#222;stroke:#444;stroke-width:2;rx:12}
+      .gold{fill:#f5c518;opacity:0.15}
+    </style>
+  </defs>
+  <!-- Inputs -->
+  <rect x='22' y='80' width='100' height='80' class='box'/>
+  <text class='label' x='40' y='110'>Container</text>
+  <text class='label' x='42' y='132'>Scan Images</text>
+  <rect x='22' y='180' width='100' height='45' class='box'/>
+  <text class='label' x='34' y='210'>Manifests</text>
+  <rect x='22' y='235' width='100' height='45' class='box'/>
+  <text class='label' x='34' y='265'>Risk Data</text>
+
+  <!-- Ingestion Layer -->
+  <rect x='150' y='98' width='125' height='145' class='box'/>
+  <rect x='150' y='98' width='125' height='145' class='gold'/>
+  <text class='label' x='165' y='130'>Ingestion</text>
+  <text class='label' x='177' y='155'>Layer</text>
+  <text class='label' x='165' y='195' font-size='15'>Parse,</text>
+  <text class='label' x='165' y='215' font-size='15'>De-identify</text>
+
+  <!-- Memory/Graph Layer -->
+  <rect x='310' y='140' width='125' height='80' class='box'/>
+  <rect x='310' y='140' width='125' height='80' class='gold'/>
+  <text class='label' x='330' y='173'>AI Memory &</text>
+  <text class='label' x='340' y='193'>Risk Graph</text>
+
+  <!-- Agent Orchestrator -->
+  <rect x='470' y='110' width='135' height='140' class='box'/>
+  <rect x='470' y='110' width='135' height='140' class='gold'/>
+  <text class='label' x='485' y='160'>Agent</text>
+  <text class='label' x='475' y='185'>Orchestrator</text>
+  <text class='label' x='475' y='215' font-size='15'>Scan Review,</text>
+  <text class='label' x='475' y='235' font-size='15'>Anomaly Detect</text>
+
+  <!-- Human Gate -->
+  <rect x='640' y='90' width='90' height='70' class='box'/>
+  <text class='label' x='650' y='115'>Human</text>
+  <text class='label' x='650' y='137'>Gate</text>
+  <!-- Action Layer -->
+  <rect x='640' y='190' width='90' height='110' class='box'/>
+  <rect x='640' y='190' width='90' height='110' class='gold'/>
+  <text class='label' x='655' y='225'>Action</text>
+  <text class='label' x='655' y='247'>Layer</text>
+  <text class='label' x='650' y='275' font-size='14'>Release,</text>
+  <text class='label' x='650' y='295' font-size='14'>Flag, Audit</text>
+
+  <!-- Arrows -->
+  <line x1='122' y1='120' x2='150' y2='130' stroke='#f5c518' stroke-width='4' marker-end='url(#arrow)'/>
+  <line x1='122' y1='202' x2='150' y2='170' stroke='#f5c518' stroke-width='4' marker-end='url(#arrow)'/>
+  <line x1='122' y1='257' x2='150' y2='220' stroke='#f5c518' stroke-width='4' marker-end='url(#arrow)'/>
+  <line x1='275' y1='170' x2='310' y2='170' stroke='#f5c518' stroke-width='4' marker-end='url(#arrow)'/>
+  <line x1='435' y1='180' x2='470' y2='180' stroke='#f5c518' stroke-width='4' marker-end='url(#arrow)'/>
+  <line x1='605' y1='140' x2='640' y2='120' stroke='#f5c518' stroke-width='4' marker-end='url(#arrow)'/>
+  <line x1='605' y1='180' x2='640' y2='240' stroke='#f5c518' stroke-width='4' marker-end='url(#arrow)'/>
+  <!-- Feedback loop from Human Gate back to Agent Orchestrator -->
+  <path d='M 685 160 Q 750 180 605 260' stroke='#f5c518' stroke-width='3' fill='none' marker-end='url(#arrow)' opacity='0.7'/>
+</svg>
+<p>The flow: Container scan images, manifests, and risk data feed the Ingestion Layer—which parses and anonymizes inputs. The AI Memory & Risk Graph fuses historical scan outcomes, threat intelligence, and operator feedback to embed context. The Agent Orchestrator deploys specialized AI agents for image analysis, manifest matching, and anomaly flagging. High-risk or ambiguous cases route to the Human Gate for customs officers to review and train the system. Cleared containers trigger fast-lane actions, while alerts, audit logs, and compliance documents route via the Action Layer. The entire pipeline operates in near real-time, continuously learning to improve detection and reduce false positives.</p>
+
+<h2>Build plan (90 days)</h2>
+<p><b>Wedge:</b> Start with a single Tier 1 port (e.g., Long Beach) and focus on the X-ray scan triage for high-volume container lanes. Integrate with port TOS and customs scan feeds, aiming for a 10x speedup in review vs. manual. <b>Stack:</b> Add manifest cross-check, risk graphing, and support for CT/imaging variations. Expand to multi-port, multi-country trial with full audit logging and compliance reporting. <b>Pricing:</b> SaaS seat or per-container fee (e.g., $1–2/container) paid by port operators/customs, with annual safety audit add-ons.</p>
+
+<h2>Why now</h2>
+<p>Global port congestion, surging trade, and new regulatory pressures (CTPAT, EU ICS2) make container scan automation an urgent need. Advances in vision AI now outperform humans at anomaly detection in complex scans—while agentic orchestration enables real-world deployment at scale. The cost of a single security miss or multi-day port delay is now intolerable. ScanSecure makes global trade safer, faster, and cheaper—at exactly the moment the world needs it most.</p>
+  <div class="sharebar">
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-24-danda-156-scansecure.html" target="_blank">in Share on LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-24-danda-156-scansecure.html&text=DANDA%20%23156%20%E2%80%94%20ScanSecure%3A%20Autonomous%20AI%20Agents%20to%20End%20Cargo%20Container%20Security%20Breaches%20at%20Ports" target="_blank">𝕏 Post</a>
+  </div>
+  <div class="sources"><strong>Sources I read for this:</strong><ul><li><a href="https://www.cbp.gov/border-security/ports-entry/cargo-security/container-security" target="_blank" rel="noopener">Container Security: A Layered Defense</a></li><li><a href="https://www.statista.com/statistics/918921/global-shipping-container-fleet/" target="_blank" rel="noopener">Statista: Number of shipping containers in global fleet 2025</a></li><li><a href="https://www.freightwaves.com/news/new-data-reveals-true-cost-of-port-congestion" target="_blank" rel="noopener">The Cost of Port Congestion and Delays</a></li></ul></div>
+  <a class="backlink" href="../index.html">← More from Reddy Pulse</a>
+</article>
+<footer>© Akhil Reddy Danda · <a href="../index.html">Reddy Pulse</a> · <a href="../feed.xml">Follow via RSS</a></footer>
+</body></html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DANDA #141 — DockWise: AI Agents to End Shipping Container Misplacement and Idle Time at Ports | Reddy Pulse</title>
+<meta name="description" content="DockWise deploys AI agentic automation to slash the $20B+ global cost of misplaced, idle, and lost shipping containers at ports. Real-time container tracking, predictive orchestration, and actionable alerts minimize dwell time and unlock efficiency for port operators and shippers.">
+<meta property="og:title" content="DANDA #141 — DockWise: AI Agents to End Shipping Container Misplacement and Idle Time at Ports">
+<meta property="og:description" content="DockWise deploys AI agentic automation to slash the $20B+ global cost of misplaced, idle, and lost shipping containers at ports. Real-time container tracking, predictive orchestration, and actionable alerts minimize dwell time and unlock efficiency for port operators and shippers.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../blog.css?v=3">
+</head>
+<body>
+<nav class="pnav"><span class="brandmark">⚡ Reddy<b>Pulse</b></span><a href="../../browse.html">Portfolio</a><a href="../index.html">All Posts</a><a href="../feed.xml">RSS</a></nav>
+<article>
+  <span class="cat cat-danda">Project DANDA</span>
+  <h1>DANDA #141 — DockWise: AI Agents to End Shipping Container Misplacement and Idle Time at Ports</h1>
+  <div class="byline"><span class="avatar">AR</span> Akhil Reddy Danda · 9th December, 2026 · 4 min read</div>
+  <img class="hero" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop" alt="DANDA #141 — DockWise: AI Agents to End Shipping Container Misplacement and Idle Time at Ports">
+  <p>Shipping container chaos is the hidden tax crippling global trade. Every year, hundreds of millions of containers move through ports, yet misplacement, idle time, and lost inventory cost port operators and shippers over $20 billion globally, choke supply chains, and contribute directly to product shortages and inflation. The systems are patchwork: legacy barcode scans, manual logs, and disconnected siloed databases. An AI agentic solution is overdue.</p>
+
+<h2>The problem</h2>
+<p>In 2023, over 800 million containers were handled worldwide. Ports like Los Angeles, Rotterdam, and Singapore routinely face container misplacement rates exceeding 2%, translating to millions of units lost or delayed annually. Container dwell time—the period a box sits idle before loading or unloading—averaged over 5 days in key U.S. ports, with spikes during weather, labor disruptions, or scheduling errors. Each extra day costs shippers $60–$100 per container, with cumulative port storage penalties adding up to $20B+ annually. In the worst cases, misplaced containers trigger cascading supply chain disruptions, delayed goods, and even inventory loss. Manual reconciliation wastes thousands of hours. Legacy tracking tech (RFID/barcodes) is error-prone, and most port management systems are not integrated with real-time geospatial or predictive tools.</p>
+
+<h2>The idea: DockWise</h2>
+<p>DockWise is a SaaS + agentic automation platform purpose-built for port operators and major shippers. The platform ingests live container location feeds (IoT, GPS, RFID, barcode), port manifest schedules, and equipment logs. AI agents cross-reference incoming data, build a memory graph of every container, and proactively identify misplacement, idle risk, and anomalies. DockWise orchestrates container movements, alerts port crews of misplaced inventory, and proposes optimal load/unload schedules—slashing idle time and loss. Human gatekeepers verify or override agent actions. Action Layer integrates with port cranes, yard trucks, and management systems, automating reconciliation and minimizing dwell costs.</p>
+
+<h2>Architecture</h2>
+<svg viewBox='0 0 760 440' style='background:#111'><defs><marker id='arrowhead' markerWidth='10' markerHeight='7' refX='8' refY='3.5' orient='auto'><polygon fill='#f5c518' points='0 0, 10 3.5, 0 7'/></marker></defs>
+  <rect x='30' y='50' width='140' height='60' fill='#222' stroke='#f5c518' stroke-width='3'/>
+  <text x='100' y='85' fill='#fff' font-size='18' font-weight='bold' text-anchor='middle'>Inputs</text>
+  <text x='100' y='110' fill='#f5c518' font-size='13' text-anchor='middle'>Live location feeds (IoT/GPS/RFID), Port schedules, Equipment logs</text>
+
+  <rect x='200' y='50' width='140' height='60' fill='#222' stroke='#f5c518' stroke-width='3'/>
+  <text x='270' y='85' fill='#fff' font-size='18' font-weight='bold' text-anchor='middle'>Ingestion</text>
+  <text x='270' y='110' fill='#f5c518' font-size='13' text-anchor='middle'>Stream ingestion, ETL, Normalization</text>
+
+  <rect x='380' y='50' width='140' height='60' fill='#222' stroke='#f5c518' stroke-width='3'/>
+  <text x='450' y='85' fill='#fff' font-size='18' font-weight='bold' text-anchor='middle'>Memory/Graph</text>
+  <text x='450' y='110' fill='#f5c518' font-size='13' text-anchor='middle'>Container state graph, Historical logs</text>
+
+  <rect x='560' y='50' width='140' height='60' fill='#222' stroke='#f5c518' stroke-width='3'/>
+  <text x='630' y='85' fill='#fff' font-size='18' font-weight='bold' text-anchor='middle'>Agent Orchestrator</text>
+  <text x='630' y='110' fill='#f5c518' font-size='13' text-anchor='middle'>Anomaly detection, Movement proposals</text>
+
+  <rect x='380' y='180' width='140' height='60' fill='#222' stroke='#f5c518' stroke-width='3'/>
+  <text x='450' y='215' fill='#fff' font-size='18' font-weight='bold' text-anchor='middle'>Human Gate</text>
+  <text x='450' y='240' fill='#f5c518' font-size='13' text-anchor='middle'>Crew validation, Override, Approval</text>
+
+  <rect x='560' y='180' width='140' height='60' fill='#222' stroke='#f5c518' stroke-width='3'/>
+  <text x='630' y='215' fill='#fff' font-size='18' font-weight='bold' text-anchor='middle'>Action Layer</text>
+  <text x='630' y='240' fill='#f5c518' font-size='13' text-anchor='middle'>Port systems, Crane/Yard truck ops</text>
+
+  <!-- Arrows -->
+  <line x1='170' y1='80' x2='200' y2='80' stroke='#f5c518' stroke-width='5' marker-end='url(#arrowhead)'/>
+  <line x1='340' y1='80' x2='380' y2='80' stroke='#f5c518' stroke-width='5' marker-end='url(#arrowhead)'/>
+  <line x1='520' y1='80' x2='560' y2='80' stroke='#f5c518' stroke-width='5' marker-end='url(#arrowhead)'/>
+  <line x1='450' y1='110' x2='450' y2='180' stroke='#f5c518' stroke-width='5' marker-end='url(#arrowhead)'/>
+  <line x1='520' y1='210' x2='560' y2='210' stroke='#f5c518' stroke-width='5' marker-end='url(#arrowhead)'/>
+</svg>
+<p>Live data from IoT/GPS sensors, RFID/barcode scans, port schedules, and equipment logs are ingested, normalized, and mapped to a memory graph mirroring container state and location. The Agent Orchestrator detects misplacements and idle risk, proposing movement actions. Human port crew gatekeepers review and approve agent recommendations. Approved actions are pushed to the Action Layer, integrating with port management and equipment, enabling automated reconciliation and optimal scheduling. Dwell time and loss drop instantly.</p>
+
+<h2>Build plan (90 days)</h2>
+<p><b>Wedge:</b> Target mid-sized ports with existing IoT/RFID tracking, but lacking integrated container orchestration. Initial agent is a "Misplacement Minimizer"—detects misplaced containers and alerts crews in real time.<br>
+<b>Stack:</b> Expand to predictive idle time reduction, automated load/unload scheduling, and cross-port inventory reconciliation. Integrate with port management APIs and equipment control systems.<br>
+<b>Pricing:</b> SaaS per container/month ($0.10–$0.30), minimum $5,000/month per port, plus integration fees. ROI realized from dwell cost savings and loss reduction within 60 days.</p>
+
+<h2>Why now</h2>
+<p>Port congestion and supply chain disruptions are at record highs—with dwell time and misplacement costing billions. IoT sensor adoption is rising, but the orchestration layer is missing. AI agentic automation can unlock transformative efficiency, minimize idle time, and eliminate inventory loss—at just the moment ports and shippers are desperate for solutions.</p>
+  <div class="sharebar">
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-09-danda-141-dockwise.html" target="_blank">in Share on LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-09-danda-141-dockwise.html&text=DANDA%20%23141%20%E2%80%94%20DockWise%3A%20AI%20Agents%20to%20End%20Shipping%20Container%20Misplacement%20and%20Idle%20Time%20at%20Ports" target="_blank">𝕏 Post</a>
+  </div>
+  <div class="sources"><strong>Sources I read for this:</strong><ul><li><a href="https://www.worldbank.org/en/news/press-release/2024/06/08/container-port-performance-index-2023" target="_blank" rel="noopener">Port Performance Data — World Bank Container Port Performance Index</a></li><li><a href="https://www.statista.com/statistics/912895/global-container-throughput/" target="_blank" rel="noopener">Global Container Shipping Data — Statista</a></li><li><a href="https://www.joc.com/port-news/port-productivity/port-congestion-costs-us-shippers-20b-year_20230214.html" target="_blank" rel="noopener">Port Congestion Costs — JOC.com</a></li></ul></div>
+  <a class="backlink" href="../index.html">← More from Reddy Pulse</a>
+</article>
+<footer>© Akhil Reddy Danda · <a href="../index.html">Reddy Pulse</a> · <a href="../feed.xml">Follow via RSS</a></footer>
+</body></html>

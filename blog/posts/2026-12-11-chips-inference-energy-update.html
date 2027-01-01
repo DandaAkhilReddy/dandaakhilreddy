@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Custom Silicon, Inference Costs, and the Energy Squeeze: What Engineers Should Care About Next | Reddy Pulse</title>
+<meta name="description" content="From NVIDIA’s H3000s to Google&#x27;s edge TPUs and weird new startup ASICs, the AI compute arms race is reshaping what ‘shipping’ means. Here’s why the new bottleneck is energy—and what devs should do now.">
+<meta property="og:title" content="Custom Silicon, Inference Costs, and the Energy Squeeze: What Engineers Should Care About Next">
+<meta property="og:description" content="From NVIDIA’s H3000s to Google&#x27;s edge TPUs and weird new startup ASICs, the AI compute arms race is reshaping what ‘shipping’ means. Here’s why the new bottleneck is energy—and what devs should do now.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../blog.css?v=3">
+</head>
+<body>
+<nav class="pnav"><span class="brandmark">⚡ Reddy<b>Pulse</b></span><a href="../../browse.html">Portfolio</a><a href="../index.html">All Posts</a><a href="../feed.xml">RSS</a></nav>
+<article>
+  <span class="cat">Compute</span>
+  <h1>Custom Silicon, Inference Costs, and the Energy Squeeze: What Engineers Should Care About Next</h1>
+  <div class="byline"><span class="avatar">AR</span> Akhil Reddy Danda · 11th December, 2026 · 2 min read</div>
+  <img class="hero" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop" alt="Custom Silicon, Inference Costs, and the Energy Squeeze: What Engineers Should Care About Next">
+  <p>If you’re engineering anything AI-adjacent right now, you’re keenly aware: compute is the new oxygen. But the oxygen’s getting scarce and expensive. Let’s unpack where the squeeze is hitting, and how it changes our tactical decisions.</p><h2>Custom Silicon: Not Just for the Big Boys</h2><p>NVIDIA’s H3000s are booked out through 2027, but the real action is in domain-specific silicon. We’re seeing startups (think: Groq, SambaNova) with edge inference ASICs that run LLMs at 100x lower power than last year’s chips. Google’s latest TPUs are optimized for inference (not just training), and every hyperscaler is quietly taping out their own silicon. For engineers, this means deployment targets are fragmenting—shipping an AI app means thinking about which chip, which datacenter, and even which region it’ll land in.</p><h2>Inference Costs and the Energy Wall</h2><p>Inference isn’t "free" just because the model is trained. With energy prices up and datacenter lease rates doubling, every token generated burns real dollars. Teams are now profiling not just latency, but <strong>energy per query</strong>. If you’re not measuring it, your ops team will be soon. Half the reason eval-driven development is hot: it cuts cycles (and wasted compute) before you even hit prod.</p><h2>Supply Chain Weirdness: Plan for Shortages</h2><p>Chip supply chains are still fragile. If you’re planning for 2027, assume at least one big vendor will rug-pull you on allocations. Smart teams are architecting for portability—writing inference layers that can retarget from NVIDIA to AMD to custom ASICs, sometimes at deploy time. That’s not overengineering, it’s insurance.</p><p>The bottom line: energy, not FLOPs, is the constraint now. Engineers who build with inference cost and chip flexibility in mind will be the ones still shipping when the next shortage hits.</p>
+  <div class="sharebar">
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-11-chips-inference-energy-update.html" target="_blank">in Share on LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-11-chips-inference-energy-update.html&text=Custom%20Silicon%2C%20Inference%20Costs%2C%20and%20the%20Energy%20Squeeze%3A%20What%20Engineers%20Should%20Care%20About%20Next" target="_blank">𝕏 Post</a>
+  </div>
+  <div class="sources"><strong>Sources I read for this:</strong><ul><li><a href="https://www.semafor.com/article/energy-ai-crunch" target="_blank" rel="noopener">The AI Energy Crunch Is Here</a></li><li><a href="https://www.tomshardware.com/news/nvidia-h3000-custom-silicon" target="_blank" rel="noopener">NVIDIA H3000 and the Race for Custom AI Silicon</a></li><li><a href="https://www.nextplatform.com/2026/11/28/economics-ai-inference/" target="_blank" rel="noopener">The New Economics of AI Inference</a></li></ul></div>
+  <a class="backlink" href="../index.html">← More from Reddy Pulse</a>
+</article>
+<footer>© Akhil Reddy Danda · <a href="../index.html">Reddy Pulse</a> · <a href="../feed.xml">Follow via RSS</a></footer>
+</body></html>

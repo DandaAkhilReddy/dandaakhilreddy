@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GPUs, Custom Silicon, and Datacenter Reality: Compute Trends Every AI Engineer Needs to Track | Reddy Pulse</title>
+<meta name="description" content="Hopper Next, Cerebras, and Google’s Axion chips are changing AI inference economics—but power, supply chain, and datacenter buildouts are the real story. Here’s what actually matters for anyone shipping production AI.">
+<meta property="og:title" content="GPUs, Custom Silicon, and Datacenter Reality: Compute Trends Every AI Engineer Needs to Track">
+<meta property="og:description" content="Hopper Next, Cerebras, and Google’s Axion chips are changing AI inference economics—but power, supply chain, and datacenter buildouts are the real story. Here’s what actually matters for anyone shipping production AI.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&h=600&fit=crop">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../blog.css?v=3">
+</head>
+<body>
+<nav class="pnav"><span class="brandmark">⚡ Reddy<b>Pulse</b></span><a href="../../browse.html">Portfolio</a><a href="../index.html">All Posts</a><a href="../feed.xml">RSS</a></nav>
+<article>
+  <span class="cat">Compute</span>
+  <h1>GPUs, Custom Silicon, and Datacenter Reality: Compute Trends Every AI Engineer Needs to Track</h1>
+  <div class="byline"><span class="avatar">AR</span> Akhil Reddy Danda · 1st December, 2026 · 2 min read</div>
+  <img class="hero" src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&h=600&fit=crop" alt="GPUs, Custom Silicon, and Datacenter Reality: Compute Trends Every AI Engineer Needs to Track">
+  <p>This week, NVIDIA’s Hopper Next finally hit volume supply, and Google quietly rolled out Axion v2s in its public cloud. Meanwhile, Cerebras is pitching wafer-scale inference as an answer to surging demand. But the real trend is less about shiny new silicon and more about power: datacenter energy limits and supply chain bottlenecks are what actually dictate what gets shipped.</p><h2>The GPU (and Custom Silicon) Arms Race</h2><p>If you’re shipping serious AI, you need to care about which chips and which clouds your inference runs on. Hopper Next is blindingly fast, but in limited supply. Google’s Axion and TPU v6 are cheaper per token but tied to Google Cloud’s quirky ops stack. If you’re not abstracting your deployment layer, you’re locking yourself into today’s winner—and betting against tomorrow’s.</p><h2>Datacenter Buildouts and Energy</h2><p>Here’s the uncomfortable truth: most new datacenter capacity is getting gated by local power grid limitations and cooling. It’s not just about who has the most GPUs—it’s about who has enough megawatts. This means: inference costs are going up, unless you’re optimizing for model size, caching, and clever model routing. Engineers need to measure cost-per-inference <strong>and</strong> energy-per-inference now, not just raw throughput.</p><h2>Supply Chains and What Ships</h2><p>NVIDIA’s dominance means supply chain shocks hit everyone. If you’re building on open accelerators (Cerebras, AMD MI400s, etc.), you have options, but toolchain compatibility is still a drag. The best teams are keeping their models portable: ONNX, Triton, and other abstraction layers are table stakes.</p><p>The upshot: focus on deployability, energy profiling, and keeping your infra flexible. AI is finally a real-time engineering discipline; the best builders don’t just chase the next chip, they design for a shifting hardware base.</p>
+  <div class="sharebar">
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-01-gpu-supply-energy-datacenter-trends.html" target="_blank">in Share on LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.dandaakhilreddy.com%2Fblog%2Fposts%2F2026-12-01-gpu-supply-energy-datacenter-trends.html&text=GPUs%2C%20Custom%20Silicon%2C%20and%20Datacenter%20Reality%3A%20Compute%20Trends%20Every%20AI%20Engineer%20Needs%20to%20Track" target="_blank">𝕏 Post</a>
+  </div>
+  <div class="sources"><strong>Sources I read for this:</strong><ul><li><a href="https://www.semiwiki.com/nvidia-hopper-next" target="_blank" rel="noopener">NVIDIA Hopper Next Availability Update</a></li><li><a href="https://www.theregister.com/2026/11/20/google_axion_v2_launch/" target="_blank" rel="noopener">Google Debuts Axion v2</a></li><li><a href="https://www.nextplatform.com/2026/11/29/cerebras-wafer-scale-datacenter/" target="_blank" rel="noopener">Cerebras Wafer-Scale Inference: Datacenter Impacts</a></li></ul></div>
+  <a class="backlink" href="../index.html">← More from Reddy Pulse</a>
+</article>
+<footer>© Akhil Reddy Danda · <a href="../index.html">Reddy Pulse</a> · <a href="../feed.xml">Follow via RSS</a></footer>
+</body></html>
