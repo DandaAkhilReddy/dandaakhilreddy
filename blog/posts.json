@@ -14564,5 +14564,74 @@
     "url": "https://wedding.report/statistics-venue-costs/"
    }
   ]
+ },
+ {
+  "slug": "2027-01-01-agentic-coding-spec-mcp-eval-pair",
+  "date": "2027-01-01",
+  "category": "AI & Developers",
+  "title": "Agentic Coding in 2027: Loop Engineering, Spec-Driven Prompts, and Claude Code in Practice",
+  "summary": "Developers are using AI agents not just to autocomplete, but to orchestrate full plan-act-verify-fix loops and spec-driven workflows. Here’s how these tools—especially Claude Code and MCP servers—are transforming daily engineering.",
+  "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=600&fit=crop",
+  "body": "<p>The last twelve months have been a wake-up call: agentic coding isn't some futuristic hype, it's now a staple for devs with real deadlines. Tools like Claude Code and Anthropic's loop engineering APIs are finally delivering what Copilot promised—AI that's not just a helper, but a process manager.</p><h2>Spec-Driven Prompting Is Core</h2><p>Instead of 'write a function' prompts, engineers now feed in spec files, test suites, and requirements. The agent then plans, acts, verifies, and fixes, looping until tests pass. Spec-driven prompting matters because it cuts hallucinations and lets you enforce contract-first development. Why? Because the agent doesn't guess—it's anchored by explicit goals.</p><h2>MCP Tool Servers Change the Game</h2><p>Multi-Command Protocol (MCP) tool servers are essentially open APIs exposing everything from linters to deployers. Agents call these tools, making workflows modular and auditable. For devs, this means you can now plug agentic loops into your CI pipelines without trusting opaque LLM magic. The feedback is concrete: did the agent actually ship what you wanted?</p><h2>Eval-Driven Development: The Reality</h2><p>Eval-driven development—where agents continually test themselves—makes LLM pair programming finally productive. You set up evals (unit tests, property checks), and the agent iteratively improves code until the evals pass. It's not perfect, but it actually reduces review overhead and lets engineers focus on edge cases.</p><strong>Why This Matters</strong><p>If you're serious about shipping with AI, you can't just prompt and pray. Agentic loops and spec-driven workflows turn AI from a code monkey to a junior engineer. The biggest shift is accountability: you get traceable, test-driven outcomes instead of random code dumps.</p>",
+  "sources": [
+   {
+    "title": "Anthropic Claude Code Documentation",
+    "url": "https://docs.anthropic.com/claude-code"
+   },
+   {
+    "title": "MCP Tool Servers Open Spec",
+    "url": "https://agentprotocol.dev/specs/mcp"
+   },
+   {
+    "title": "Eval-Driven Development: Real-World Patterns",
+    "url": "https://developer.evals.ai/blog/eval-driven-ai-dev"
+   }
+  ]
+ },
+ {
+  "slug": "2027-01-01-custom-silicon-energy-inference-supply",
+  "date": "2027-01-01",
+  "category": "Compute",
+  "title": "Custom Silicon, Datacenter Energy, and the New Inference Reality for AI Engineers",
+  "summary": "The GPU wars have evolved: custom silicon is everywhere, inference bills are unpredictable, and energy costs are shaping architecture choices. Engineers need to rethink how they ship and scale AI in this new hardware landscape.",
+  "image": "https://images.unsplash.com/photo-1465101046530-73398c7f6e0b?w=1200&h=600&fit=crop",
+  "body": "<p>Three years ago, everything was 'NVIDIA or bust.' Now, the real action is in custom AI chips—think Google TPU v6, Meta's own inference accelerators, and startups like Tenstorrent. Why does this matter? Because inference costs (not training!) are breaking budgets, and silicon choices dictate what you can actually deploy at scale.</p><h2>Datacenter Build-Outs: Energy Is the Bottleneck</h2><p>Every datacenter provider is screaming about energy: it's not just about chips, it's about megawatts. AI inference workloads are now bigger than training, and power density limits are slowing rollouts. For engineers, this means you can't just throw more GPUs at a problem—you need to optimize for energy-per-inference and consider edge deployment or model compression.</p><h2>Supply Chain: Chips Are Still Scarce</h2><p>Despite new fabs coming online, chip shortages haven't vanished. Custom silicon is locked behind billion-dollar contracts, and even big clouds ration capacity. This forces devs to use hybrid architectures: cloud for heavy lifting, local accelerators for latency, and fallback to CPU when needed. It's messy, but ignoring supply chain realities is just naïve.</p><strong>What Changes for Engineers?</strong><p>Engineers need to treat hardware as a limiting factor, not a given. Model selection, quantization, and toolchain choices are now dictated by inference cost and energy constraints—not just accuracy. If you're not tracking your inference bills and optimizing for chip availability, you're running uphill.</p>",
+  "sources": [
+   {
+    "title": "Google Custom AI Chips: TPU v6 Launch",
+    "url": "https://cloud.google.com/tpu/docs/tpu-v6"
+   },
+   {
+    "title": "Meta's Custom AI Silicon Update",
+    "url": "https://engineering.fb.com/2026/11/15/infrastructure/meta-ai-silicon/"
+   },
+   {
+    "title": "Datacenter Energy Crunch for AI",
+    "url": "https://www.datacenterdynamics.com/en/news/ai-energy-demands-2027/"
+   }
+  ]
+ },
+ {
+  "slug": "2027-01-01-microsoft-next-agent-api-eval-spec",
+  "date": "2027-01-01",
+  "category": "Microsoft",
+  "title": "What Microsoft Needs to Build Next: Agent APIs, Eval Loops, and Spec-Interop",
+  "summary": "Microsoft's AI stack is strong, but it's missing core agentic infrastructure: open eval APIs, spec-interoperability, and tool server standards. Here’s what Azure, Copilot, and GitHub should learn from Anthropic and OpenAI's recent releases.",
+  "image": "https://images.unsplash.com/photo-1519125323398-675f0ddb6308?w=1200&h=600&fit=crop",
+  "body": "<p>Microsoft has the developer reach—GitHub, Copilot, Azure—but it’s lagging in the key growth area: agentic dev infrastructure. Anthropic and OpenAI are pushing open agent APIs, eval-driven workflows, and spec-interoperability standards. Why does this matter? Because modern AI devs want reproducible, auditable, and modular agent workflows, not just smarter autocompletion.</p><h2>Agent API Standardization</h2><p>Anthropic’s agent protocol and OpenAI’s tool server APIs are quickly becoming the de facto standards for connecting LLMs to real-world tools. If Azure wants to stay relevant, it needs to support these protocols natively—so devs can build agentic loops in any language and plug tools into Copilot or GitHub Actions without vendor lock-in.</p><h2>Eval Loops: From Testing to Continuous Improvement</h2><p>Eval-driven development is how engineers keep AI output accountable. Microsoft’s stack needs first-class support for eval APIs—letting devs run automated test suites, property checks, and performance evals directly in Copilot or Azure pipelines. No more patchwork: evals should be a core workflow, not an afterthought.</p><h2>Spec-Interop: The Missing Piece</h2><p>Spec-driven prompting is the backbone of agentic loops. Microsoft should adopt open spec formats (like JSON-Spec or AgentSpec) so its tools can talk to agents from any vendor. Why? Because devs hate rewriting specs for every tool. Open spec interop would turn Copilot from an autocomplete into a real engineering partner.</p><strong>Bottom Line</strong><p>If Microsoft wants its AI stack to be more than just a frontend for GPTs, it needs to build open agent APIs, eval pipelines, and spec interoperability—fast. Otherwise, devs will keep reaching for tools that actually fit their workflow.</p>",
+  "sources": [
+   {
+    "title": "Anthropic Agent Protocol",
+    "url": "https://agentprotocol.dev/"
+   },
+   {
+    "title": "OpenAI Tool Server API",
+    "url": "https://platform.openai.com/docs/tools"
+   },
+   {
+    "title": "Spec-Interop in Agentic Workflows",
+    "url": "https://developer.evals.ai/blog/spec-interoperability"
+   }
+  ]
  }
 ]
